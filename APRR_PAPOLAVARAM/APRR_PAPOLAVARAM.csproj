@@ -1,0 +1,3443 @@
+﻿<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props" Condition="Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{C5EB3C28-55B4-42C6-8B36-F81DCD0534CD}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>APRR_PAPOLAVARAM</RootNamespace>
+    <AssemblyName>APRR_PAPOLAVARAM</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort>44370</IISExpressSSLPort>
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AjaxControlToolkit">
+      <HintPath>..\..\APRR\APRR\APRR\bin\AjaxControlToolkit.dll</HintPath>
+    </Reference>
+    <Reference Include="emBridgeDemo, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\APRR\APRR\APRR\bin\emBridgeDemo.dll</HintPath>
+    </Reference>
+    <Reference Include="emBridgeLib, Version=1.1.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\APRR\APRR\APRR\bin\emBridgeLib.dll</HintPath>
+    </Reference>
+    <Reference Include="itextsharp, Version=5.4.4.0, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\APRR\APRR\APRR\bin\itextsharp.dll</HintPath>
+    </Reference>
+    <Reference Include="itextsharp.pdfa, Version=5.4.4.0, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\APRR\APRR\APRR\bin\itextsharp.pdfa.dll</HintPath>
+    </Reference>
+    <Reference Include="itextsharp.xmlworker, Version=5.5.0.0, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\APRR\APRR\APRR\bin\itextsharp.xmlworker.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="Microsoft.ReportViewer.Common">
+      <HintPath>..\..\RDLC_Dlls\Microsoft.ReportViewer.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WebForms">
+      <HintPath>..\..\RDLC_Dlls\Microsoft.ReportViewer.WebForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WinForms">
+      <HintPath>..\..\RDLC_Dlls\Microsoft.ReportViewer.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=12.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\emBridgeDemo\Library\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="Pirate_Cell, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Pirate_Cell.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform">
+      <HintPath>..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="assets\assets\Bootstratp.css" />
+    <Content Include="assets\assets\css\app-dark.min.css" />
+    <Content Include="assets\assets\css\app-rtl.min.css" />
+    <Content Include="assets\assets\css\app.min.css" />
+    <Content Include="assets\assets\css\AppendexDoc.css" />
+    <Content Include="assets\assets\css\bootstrap.min.css" />
+    <Content Include="assets\assets\css\icons.min.css" />
+    <Content Include="assets\assets\css\jquery-ui.min.css" />
+    <Content Include="assets\assets\Datepicker.css" />
+    <Content Include="assets\assets\fonts\boxicons.html" />
+    <Content Include="assets\assets\fonts\boxiconsd41d.svg" />
+    <Content Include="assets\assets\fonts\dripicons-v2.svg" />
+    <Content Include="assets\assets\fonts\fa-brands-400.html" />
+    <Content Include="assets\assets\fonts\fa-brands-400.svg" />
+    <Content Include="assets\assets\fonts\fa-regular-400.html" />
+    <Content Include="assets\assets\fonts\fa-regular-400.svg" />
+    <Content Include="assets\assets\fonts\fa-solid-900.html" />
+    <Content Include="assets\assets\fonts\fa-solid-900.svg" />
+    <Content Include="assets\assets\fonts\materialdesignicons-webfonte910.html" />
+    <Content Include="assets\assets\images\amts-bg4.jpg" />
+    <Content Include="assets\assets\images\aphousingioc.jpeg" />
+    <Content Include="assets\assets\images\aplogo.svg" />
+    <Content Include="assets\assets\images\bg-auth-overlay.png" />
+    <Content Include="assets\assets\images\calendar.png" />
+    <Content Include="assets\assets\images\coming-soon.svg" />
+    <Content Include="assets\assets\images\directions.jpeg" />
+    <Content Include="assets\assets\images\error-img.png" />
+    <Content Include="assets\assets\images\Excel_15.png" />
+    <Content Include="assets\assets\images\favicon.png" />
+    <Content Include="assets\assets\images\headDirection.jpeg" />
+    <Content Include="assets\assets\images\Jagananna sampurna gruhahakku logo.jpeg" />
+    <Content Include="assets\assets\images\Jagananna sampurna gruhahakku logo4.jpeg" />
+    <Content Include="assets\assets\images\Jagananna sampurna gruhahakku logo5.jpeg" />
+    <Content Include="assets\assets\images\Jagananna sampurna gruhahakku_logo1.jpeg" />
+    <Content Include="assets\assets\images\Jagananna sampurna gruhahakku_logo2.jpeg" />
+    <Content Include="assets\assets\images\Jagananna sampurna gruhahakku_logo3.jpeg" />
+    <Content Include="assets\assets\images\Jagananna_sampurna_gruhahakku_logo-home.jpg" />
+    <Content Include="assets\assets\images\Jagananna_sampurna_gruhahakku_logo.jpg" />
+    <Content Include="assets\assets\images\jaganloanicon.jpeg" />
+    <Content Include="assets\assets\images\logo-dark.png" />
+    <Content Include="assets\assets\images\logo-l.png" />
+    <Content Include="assets\assets\images\logo-light - Copy.png" />
+    <Content Include="assets\assets\images\logo-light.png" />
+    <Content Include="assets\assets\images\logo-light.svg" />
+    <Content Include="assets\assets\images\logo.svg" />
+    <Content Include="assets\assets\images\logo1.png" />
+    <Content Include="assets\assets\images\maintenance.svg" />
+    <Content Include="assets\assets\images\megamenu-img.png" />
+    <Content Include="assets\assets\images\ofjs.png" />
+    <Content Include="assets\assets\images\ofjs1.jpeg" />
+    <Content Include="assets\assets\images\profile-img.png" />
+    <Content Include="assets\assets\images\qrcode.jpeg" />
+    <Content Include="assets\assets\images\tiranga.jpg" />
+    <Content Include="assets\assets\images\usericon%28backup%29.jpg" />
+    <Content Include="assets\assets\images\usericon%28backup2%29.jpg" />
+    <Content Include="assets\assets\images\usericon.jpg" />
+    <Content Include="assets\assets\images\users\avatar-1.jpg" />
+    <Content Include="assets\assets\images\verification-img.png" />
+    <Content Include="assets\assets\jquery-1.9.1.js" />
+    <Content Include="assets\assets\Jquery.js" />
+    <Content Include="assets\assets\jquery.ui.core.js" />
+    <Content Include="assets\assets\jquery.ui.datepicker.js" />
+    <Content Include="assets\assets\jquery.ui.widget.js" />
+    <Content Include="assets\assets\JqueryDatepicker.js" />
+    <Content Include="assets\assets\js\app.js" />
+    <Content Include="assets\assets\js\DashboardBeneficiaryData.js" />
+    <Content Include="assets\assets\js\jquery-1.10.2.min.js" />
+    <Content Include="assets\assets\js\jquery-1.11.3.min.js" />
+    <Content Include="assets\assets\js\jquery-1.9.1.min.js" />
+    <Content Include="assets\assets\js\jquery-2.2.0.min.js" />
+    <Content Include="assets\assets\js\jquery-3.6.0.min.js" />
+    <Content Include="assets\assets\js\jquery-3.6.0.slim.min.js" />
+    <Content Include="assets\assets\js\jquery-ui.js" />
+    <Content Include="assets\assets\js\jquery-ui.min.js" />
+    <Content Include="assets\assets\js\pages\apexcharts.init - Copy.js" />
+    <Content Include="assets\assets\js\pages\apexcharts.init.js" />
+    <Content Include="assets\assets\js\pages\auth-2-carousel.init.js" />
+    <Content Include="assets\assets\js\pages\calendar.init.js" />
+    <Content Include="assets\assets\js\pages\chartjs.init.js" />
+    <Content Include="assets\assets\js\pages\coming-soon.init.js" />
+    <Content Include="assets\assets\js\pages\crypto-dashboard.init.js" />
+    <Content Include="assets\assets\js\pages\crypto-exchange.init.js" />
+    <Content Include="assets\assets\js\pages\crypto-kyc-app.init.js" />
+    <Content Include="assets\assets\js\pages\crypto-orders.init.js" />
+    <Content Include="assets\assets\js\pages\crypto-wallet.init.js" />
+    <Content Include="assets\assets\js\pages\dashboard-blog.init.js" />
+    <Content Include="assets\assets\js\pages\dashboard.init.js" />
+    <Content Include="assets\assets\js\pages\datatables.init.js" />
+    <Content Include="assets\assets\js\pages\echarts.init.js" />
+    <Content Include="assets\assets\js\pages\ecommerce-cart.init.js" />
+    <Content Include="assets\assets\js\pages\ecommerce-select2.init.js" />
+    <Content Include="assets\assets\js\pages\email-editor.init.js" />
+    <Content Include="assets\assets\js\pages\file-manager.init.js" />
+    <Content Include="assets\assets\js\pages\flot.init.js" />
+    <Content Include="assets\assets\js\pages\fontawesome.init.js" />
+    <Content Include="assets\assets\js\pages\form-advanced.init.js" />
+    <Content Include="assets\assets\js\pages\form-editor.init.js" />
+    <Content Include="assets\assets\js\pages\form-mask.init.js" />
+    <Content Include="assets\assets\js\pages\form-repeater.int.js" />
+    <Content Include="assets\assets\js\pages\form-validation.init.js" />
+    <Content Include="assets\assets\js\pages\form-wizard.init.js" />
+    <Content Include="assets\assets\js\pages\form-xeditable.init.js" />
+    <Content Include="assets\assets\js\pages\gmaps.init.js" />
+    <Content Include="assets\assets\js\pages\ico-landing.init.js" />
+    <Content Include="assets\assets\js\pages\jquery-knob.init.js" />
+    <Content Include="assets\assets\js\pages\leaflet-map.init.js" />
+    <Content Include="assets\assets\js\pages\leaflet-us-states.js" />
+    <Content Include="assets\assets\js\pages\lightbox.init.js" />
+    <Content Include="assets\assets\js\pages\materialdesign.init.js" />
+    <Content Include="assets\assets\js\pages\product-filter-range.init.js" />
+    <Content Include="assets\assets\js\pages\profile.init.js" />
+    <Content Include="assets\assets\js\pages\project-overview.init.js" />
+    <Content Include="assets\assets\js\pages\range-sliders.init.js" />
+    <Content Include="assets\assets\js\pages\rating-init.js" />
+    <Content Include="assets\assets\js\pages\saas-dashboard.init.js" />
+    <Content Include="assets\assets\js\pages\session-timeout.init.js" />
+    <Content Include="assets\assets\js\pages\sparklines.init.js" />
+    <Content Include="assets\assets\js\pages\sweet-alerts.init.js" />
+    <Content Include="assets\assets\js\pages\table-editable.int.js" />
+    <Content Include="assets\assets\js\pages\table-responsive.init.js" />
+    <Content Include="assets\assets\js\pages\task-create.init.js" />
+    <Content Include="assets\assets\js\pages\task-form.init.js" />
+    <Content Include="assets\assets\js\pages\task-kanban.init.js" />
+    <Content Include="assets\assets\js\pages\tasklist.init.js" />
+    <Content Include="assets\assets\js\pages\timeline.init.js" />
+    <Content Include="assets\assets\js\pages\toastr.init.js" />
+    <Content Include="assets\assets\js\pages\tui-charts.init.js" />
+    <Content Include="assets\assets\js\pages\two-step-verification.init.js" />
+    <Content Include="assets\assets\js\pages\validation.init.js" />
+    <Content Include="assets\assets\js\pages\vector-maps.init.js" />
+    <Content Include="assets\assets\libs\%40chenfengyuan\datepicker\datepicker.min.css" />
+    <Content Include="assets\assets\libs\%40chenfengyuan\datepicker\datepicker.min.js" />
+    <Content Include="assets\assets\libs\%40curiosityx\bootstrap-session-timeout\index.js" />
+    <Content Include="assets\assets\libs\%40fullcalendar\bootstrap\main.min.css" />
+    <Content Include="assets\assets\libs\%40fullcalendar\bootstrap\main.min.js" />
+    <Content Include="assets\assets\libs\%40fullcalendar\core\main.min.css" />
+    <Content Include="assets\assets\libs\%40fullcalendar\core\main.min.js" />
+    <Content Include="assets\assets\libs\%40fullcalendar\daygrid\main.min.css" />
+    <Content Include="assets\assets\libs\%40fullcalendar\daygrid\main.min.js" />
+    <Content Include="assets\assets\libs\%40fullcalendar\interaction\main.min.js" />
+    <Content Include="assets\assets\libs\%40fullcalendar\timegrid\main.min.css" />
+    <Content Include="assets\assets\libs\%40fullcalendar\timegrid\main.min.js" />
+    <Content Include="assets\assets\libs\admin-resources\jquery.vectormap\jquery-jvectormap-1.2.2.css" />
+    <Content Include="assets\assets\libs\admin-resources\jquery.vectormap\jquery-jvectormap-1.2.2.min.js" />
+    <Content Include="assets\assets\libs\admin-resources\jquery.vectormap\maps\jquery-jvectormap-au-mill-en.js" />
+    <Content Include="assets\assets\libs\admin-resources\jquery.vectormap\maps\jquery-jvectormap-ca-lcc-en.js" />
+    <Content Include="assets\assets\libs\admin-resources\jquery.vectormap\maps\jquery-jvectormap-in-mill-en.js" />
+    <Content Include="assets\assets\libs\admin-resources\jquery.vectormap\maps\jquery-jvectormap-uk-mill-en.js" />
+    <Content Include="assets\assets\libs\admin-resources\jquery.vectormap\maps\jquery-jvectormap-us-il-chicago-mill-en.js" />
+    <Content Include="assets\assets\libs\admin-resources\jquery.vectormap\maps\jquery-jvectormap-us-merc-en.js" />
+    <Content Include="assets\assets\libs\admin-resources\jquery.vectormap\maps\jquery-jvectormap-world-mill-en.js" />
+    <Content Include="assets\assets\libs\admin-resources\rwd-table\rwd-table.min.css" />
+    <Content Include="assets\assets\libs\admin-resources\rwd-table\rwd-table.min.js" />
+    <Content Include="assets\assets\libs\apexcharts\apexcharts.min.js" />
+    <Content Include="assets\assets\libs\bootstrap-datepicker\css\bootstrap-datepicker.min.css" />
+    <Content Include="assets\assets\libs\bootstrap-datepicker\js\bootstrap-datepicker.min.js" />
+    <Content Include="assets\assets\libs\bootstrap-editable\css\bootstrap-editable.css" />
+    <Content Include="assets\assets\libs\bootstrap-editable\img\clear.png" />
+    <Content Include="assets\assets\libs\bootstrap-editable\img\loading.gif" />
+    <Content Include="assets\assets\libs\bootstrap-editable\js\index.js" />
+    <Content Include="assets\assets\libs\bootstrap-maxlength\bootstrap-maxlength.min.js" />
+    <Content Include="assets\assets\libs\bootstrap-rating\bootstrap-rating.css" />
+    <Content Include="assets\assets\libs\bootstrap-rating\bootstrap-rating.min.js" />
+    <Content Include="assets\assets\libs\bootstrap-timepicker\css\bootstrap-timepicker.min.css" />
+    <Content Include="assets\assets\libs\bootstrap-timepicker\js\bootstrap-timepicker.min.js" />
+    <Content Include="assets\assets\libs\bootstrap-touchspin\jquery.bootstrap-touchspin.min.css" />
+    <Content Include="assets\assets\libs\bootstrap-touchspin\jquery.bootstrap-touchspin.min.js" />
+    <Content Include="assets\assets\libs\bootstrap\js\bootstrap.bundle.min.js" />
+    <Content Include="assets\assets\libs\chart.js\Chart.bundle.min.js" />
+    <Content Include="assets\assets\libs\datatables.net-bs4\css\dataTables.bootstrap4.min.css" />
+    <Content Include="assets\assets\libs\datatables.net-bs4\js\dataTables.bootstrap4.min.js" />
+    <Content Include="assets\assets\libs\datatables.net-buttons-bs4\css\buttons.bootstrap4.min.css" />
+    <Content Include="assets\assets\libs\datatables.net-buttons-bs4\js\buttons.bootstrap4.min.js" />
+    <Content Include="assets\assets\libs\datatables.net-buttons\js\buttons.colVis.min.js" />
+    <Content Include="assets\assets\libs\datatables.net-buttons\js\buttons.html5.min.js" />
+    <Content Include="assets\assets\libs\datatables.net-buttons\js\buttons.print.min.js" />
+    <Content Include="assets\assets\libs\datatables.net-buttons\js\dataTables.buttons.min.js" />
+    <Content Include="assets\assets\libs\datatables.net-responsive-bs4\css\responsive.bootstrap4.min.css" />
+    <Content Include="assets\assets\libs\datatables.net-responsive-bs4\js\responsive.bootstrap4.min.js" />
+    <Content Include="assets\assets\libs\datatables.net-responsive\js\dataTables.responsive.min.js" />
+    <Content Include="assets\assets\libs\datatables.net\js\jquery.dataTables.min.js" />
+    <Content Include="assets\assets\libs\dragula\dragula.min.css" />
+    <Content Include="assets\assets\libs\dragula\dragula.min.js" />
+    <Content Include="assets\assets\libs\dropzone\min\dropzone.min.css" />
+    <Content Include="assets\assets\libs\dropzone\min\dropzone.min.js" />
+    <Content Include="assets\assets\libs\echarts\echarts.min.js" />
+    <Content Include="assets\assets\libs\flot-charts\jquery.flot.crosshair.js" />
+    <Content Include="assets\assets\libs\flot-charts\jquery.flot.js" />
+    <Content Include="assets\assets\libs\flot-charts\jquery.flot.pie.js" />
+    <Content Include="assets\assets\libs\flot-charts\jquery.flot.resize.js" />
+    <Content Include="assets\assets\libs\flot-charts\jquery.flot.selection.js" />
+    <Content Include="assets\assets\libs\flot-charts\jquery.flot.stack.js" />
+    <Content Include="assets\assets\libs\flot-charts\jquery.flot.time.js" />
+    <Content Include="assets\assets\libs\flot.curvedLines\curvedLines.html" />
+    <Content Include="assets\assets\libs\gmaps\gmaps.min.js" />
+    <Content Include="assets\assets\libs\inputmask\min\jquery.inputmask.bundle.min.js" />
+    <Content Include="assets\assets\libs\ion-rangeslider\css\ion.rangeSlider.min.css" />
+    <Content Include="assets\assets\libs\ion-rangeslider\js\ion.rangeSlider.min.js" />
+    <Content Include="assets\assets\libs\jquery-countdown\jquery.countdown.min.js" />
+    <Content Include="assets\assets\libs\jquery-knob\jquery.knob.min.js" />
+    <Content Include="assets\assets\libs\jquery-sparkline\jquery.sparkline.min.js" />
+    <Content Include="assets\assets\libs\jquery-steps\build\jquery.steps.min.js" />
+    <Content Include="assets\assets\libs\jquery-ui-dist\jquery-ui.min.js" />
+    <Content Include="assets\assets\libs\jquery-validation\jquery.validate.min.js" />
+    <Content Include="assets\assets\libs\jquery.easing\jquery.easing.min.js" />
+    <Content Include="assets\assets\libs\jquery.flot.tooltip\js\jquery.flot.tooltip.min.js" />
+    <Content Include="assets\assets\libs\jquery.repeater\jquery.repeater.min.js" />
+    <Content Include="assets\assets\libs\jquery\jquery.min.js" />
+    <Content Include="assets\assets\libs\jszip\jszip.min.js" />
+    <Content Include="assets\assets\libs\leaflet\images\layers-2x.png" />
+    <Content Include="assets\assets\libs\leaflet\images\layers.png" />
+    <Content Include="assets\assets\libs\leaflet\images\marker-icon.png" />
+    <Content Include="assets\assets\libs\leaflet\leaflet.css" />
+    <Content Include="assets\assets\libs\leaflet\leaflet.js" />
+    <Content Include="assets\assets\libs\magnific-popup\jquery.magnific-popup.min.js" />
+    <Content Include="assets\assets\libs\magnific-popup\magnific-popup.css" />
+    <Content Include="assets\assets\libs\metismenu\metisMenu.min.js" />
+    <Content Include="assets\assets\libs\moment\min\moment.min.js" />
+    <Content Include="assets\assets\libs\node-waves\waves.min.js" />
+    <Content Include="assets\assets\libs\owl.carousel\assets\owl.carousel.min.css" />
+    <Content Include="assets\assets\libs\owl.carousel\assets\owl.theme.default.min.css" />
+    <Content Include="assets\assets\libs\owl.carousel\assets\owl.video.play.png" />
+    <Content Include="assets\assets\libs\owl.carousel\owl.carousel.min.js" />
+    <Content Include="assets\assets\libs\parsleyjs\parsley.min.js" />
+    <Content Include="assets\assets\libs\pdfmake\build\pdfmake.min.js" />
+    <Content Include="assets\assets\libs\pdfmake\build\vfs_fonts.js" />
+    <Content Include="assets\assets\libs\select2\css\select2.min.css" />
+    <Content Include="assets\assets\libs\select2\js\select2.min.js" />
+    <Content Include="assets\assets\libs\simplebar\simplebar.min.js" />
+    <Content Include="assets\assets\libs\spectrum-colorpicker2\spectrum.min.css" />
+    <Content Include="assets\assets\libs\spectrum-colorpicker2\spectrum.min.js" />
+    <Content Include="assets\assets\libs\spectrum-colorpicker2\SwalContent.js" />
+    <Content Include="assets\assets\libs\spectrum-colorpicker2\sweetalert2.min.js" />
+    <Content Include="assets\assets\libs\sweetalert2\sweetalert2.min.css" />
+    <Content Include="assets\assets\libs\sweetalert2\sweetalert2.min.js" />
+    <Content Include="assets\assets\libs\table-edits\build\table-edits.min.js" />
+    <Content Include="assets\assets\libs\tinymce\tinymce.min.js" />
+    <Content Include="assets\assets\libs\toastr\build\toastr.min.css" />
+    <Content Include="assets\assets\libs\toastr\build\toastr.min.js" />
+    <Content Include="assets\assets\libs\tui-chart\maps\usa.js" />
+    <Content Include="assets\assets\libs\tui-chart\tui-chart-all.min.js" />
+    <Content Include="assets\assets\libs\tui-chart\tui-chart.min.css" />
+    <Content Include="assets\bootstrap.min.js" />
+    <Content Include="assets\bootstrap\bootstrap.bundle.min.js" />
+    <Content Include="assets\bootstrap\bootstrap.min.css" />
+    <Content Include="assets\bootstrap\font-awesome.min.css" />
+    <Content Include="assets\bootstrap\jquery.min.js" />
+    <Content Include="assets\calendar1.js" />
+    <Content Include="assets\canvas\bootstrap.min.css" />
+    <Content Include="assets\canvas\Calendar\DatePick.css" />
+    <Content Include="assets\canvas\Calendar\DatePikcer.js" />
+    <Content Include="assets\canvas\DatePicker.css" />
+    <Content Include="assets\canvas\jquery-3.6.0.min.js" />
+    <Content Include="assets\canvas\jquery.canvasjs.min.js" />
+    <Content Include="assets\css\all.min.css" />
+    <Content Include="assets\css\animate.min.css" />
+    <Content Include="assets\css\bootstrap-datepicker.css" />
+    <Content Include="assets\css\bootstrap.min.css" />
+    <Content Include="assets\css\buttons.dataTables.min.css" />
+    <Content Include="assets\css\Calendar.css" />
+    <Content Include="assets\css\color.css" />
+    <Content Include="assets\css\Datepicker.css" />
+    <Content Include="assets\css\Datepicker.js" />
+    <Content Include="assets\css\depot.apsbcl.ap.gov.in_depot_Styles_font-awesome.css" />
+    <Content Include="assets\css\flaticon.css" />
+    <Content Include="assets\css\fonts.googleapis.com_css_family=Poppins_300,400,500,600,700,800.css" />
+    <Content Include="assets\css\jquery.dataTables.min.css" />
+    <Content Include="assets\css\jquery.fancybox.min.css" />
+    <Content Include="assets\css\latest-style.css" />
+    <Content Include="assets\css\main.css" />
+    <Content Include="assets\css\pdfstyle.css" />
+    <Content Include="assets\css\perfect-scrollbar.css" />
+    <Content Include="assets\css\responsive.css" />
+    <Content Include="assets\css\slick.css" />
+    <Content Include="assets\css\style.css" />
+    <Content Include="assets\DataTables\DataTables-1.12.1\css\dataTables.bootstrap.css" />
+    <Content Include="assets\DataTables\DataTables-1.12.1\css\dataTables.bootstrap.min.css" />
+    <Content Include="assets\DataTables\DataTables-1.12.1\css\dataTables.bootstrap4.css" />
+    <Content Include="assets\DataTables\DataTables-1.12.1\css\dataTables.bootstrap4.min.css" />
+    <Content Include="assets\DataTables\DataTables-1.12.1\css\dataTables.bootstrap5.css" />
+    <Content Include="assets\DataTables\DataTables-1.12.1\css\dataTables.bootstrap5.min.css" />
+    <Content Include="assets\DataTables\DataTables-1.12.1\css\dataTables.bulma.css" />
+    <Content Include="assets\DataTables\DataTables-1.12.1\css\dataTables.bulma.min.css" />
+    <Content Include="assets\DataTables\DataTables-1.12.1\css\dataTables.dataTables.css" />
+    <Content Include="assets\DataTables\DataTables-1.12.1\css\dataTables.dataTables.min.css" />
+    <Content Include="assets\DataTables\DataTables-1.12.1\css\dataTables.foundation.css" />
+    <Content Include="assets\DataTables\DataTables-1.12.1\css\dataTables.foundation.min.css" />
+    <Content Include="assets\DataTables\DataTables-1.12.1\css\dataTables.jqueryui.css" />
+    <Content Include="assets\DataTables\DataTables-1.12.1\css\dataTables.jqueryui.min.css" />
+    <Content Include="assets\DataTables\DataTables-1.12.1\css\dataTables.semanticui.css" />
+    <Content Include="assets\DataTables\DataTables-1.12.1\css\dataTables.semanticui.min.css" />
+    <Content Include="assets\DataTables\DataTables-1.12.1\css\jquery.dataTables.css" />
+    <Content Include="assets\DataTables\DataTables-1.12.1\css\jquery.dataTables.min.css" />
+    <Content Include="assets\DataTables\DataTables-1.12.1\images\sort_asc.png" />
+    <Content Include="assets\DataTables\DataTables-1.12.1\images\sort_asc_disabled.png" />
+    <Content Include="assets\DataTables\DataTables-1.12.1\images\sort_both.png" />
+    <Content Include="assets\DataTables\DataTables-1.12.1\images\sort_desc.png" />
+    <Content Include="assets\DataTables\DataTables-1.12.1\images\sort_desc_disabled.png" />
+    <Content Include="assets\DataTables\DataTables-1.12.1\js\dataTables.bootstrap.js" />
+    <Content Include="assets\DataTables\DataTables-1.12.1\js\dataTables.bootstrap.min.js" />
+    <Content Include="assets\DataTables\DataTables-1.12.1\js\dataTables.bootstrap4.js" />
+    <Content Include="assets\DataTables\DataTables-1.12.1\js\dataTables.bootstrap4.min.js" />
+    <Content Include="assets\DataTables\DataTables-1.12.1\js\dataTables.bootstrap5.js" />
+    <Content Include="assets\DataTables\DataTables-1.12.1\js\dataTables.bootstrap5.min.js" />
+    <Content Include="assets\DataTables\DataTables-1.12.1\js\dataTables.bulma.js" />
+    <Content Include="assets\DataTables\DataTables-1.12.1\js\dataTables.bulma.min.js" />
+    <Content Include="assets\DataTables\DataTables-1.12.1\js\dataTables.dataTables.js" />
+    <Content Include="assets\DataTables\DataTables-1.12.1\js\dataTables.dataTables.min.js" />
+    <Content Include="assets\DataTables\DataTables-1.12.1\js\dataTables.foundation.js" />
+    <Content Include="assets\DataTables\DataTables-1.12.1\js\dataTables.foundation.min.js" />
+    <Content Include="assets\DataTables\DataTables-1.12.1\js\dataTables.jqueryui.js" />
+    <Content Include="assets\DataTables\DataTables-1.12.1\js\dataTables.jqueryui.min.js" />
+    <Content Include="assets\DataTables\DataTables-1.12.1\js\dataTables.semanticui.js" />
+    <Content Include="assets\DataTables\DataTables-1.12.1\js\dataTables.semanticui.min.js" />
+    <Content Include="assets\DataTables\DataTables-1.12.1\js\jquery.dataTables.js" />
+    <Content Include="assets\DataTables\DataTables-1.12.1\js\jquery.dataTables.min.js" />
+    <Content Include="assets\DataTables\datatables.css" />
+    <Content Include="assets\DataTables\datatables.js" />
+    <Content Include="assets\DataTables\datatables.min.css" />
+    <Content Include="assets\DataTables\datatables.min.js" />
+    <Content Include="assets\DatePicker.css" />
+    <Content Include="assets\font-awesome\font-awesome.css" />
+    <Content Include="assets\font-awesome\font-awesome.min.css" />
+    <Content Include="assets\font-awesome\fontawesome-webfont.svg" />
+    <Content Include="assets\fonts\fontawesome-webfont.svg" />
+    <Content Include="assets\images\1.png" />
+    <Content Include="assets\images\2.png" />
+    <Content Include="assets\images\3.png" />
+    <Content Include="assets\images\4.png" />
+    <Content Include="assets\images\5.png" />
+    <Content Include="assets\images\6.png" />
+    <Content Include="assets\images\abstract.png" />
+    <Content Include="assets\images\ap-logo.png" />
+    <Content Include="assets\images\apcm.png" />
+    <Content Include="assets\images\aplogo-shadow.png" />
+    <Content Include="assets\images\aplogo1.png" />
+    <Content Include="assets\images\aprr-new-footer-bg1.png" />
+    <Content Include="assets\images\aprr-qr.jpeg" />
+    <Content Include="assets\images\bg-5.png" />
+    <Content Include="assets\images\bg-shap1.jpg" />
+    <Content Include="assets\images\bg.png" />
+    <Content Include="assets\images\circle.svg" />
+    <Content Include="assets\images\cm-backup1.png" />
+    <Content Include="assets\images\cm-backup2.png" />
+    <Content Include="assets\images\cm-backup3.png" />
+    <Content Include="assets\images\cm.jpg" />
+    <Content Include="assets\images\cm.png" />
+    <Content Include="assets\images\contact-bg.jpg" />
+    <Content Include="assets\images\contact-bg1.jpg" />
+    <Content Include="assets\images\contact.jpg" />
+    <Content Include="assets\images\dashboardimg1.jpg" />
+    <Content Include="assets\images\dashboardimg2.jpg" />
+    <Content Include="assets\images\dashboardimg3.jpg" />
+    <Content Include="assets\images\dashboardimg4.jpg" />
+    <Content Include="assets\images\dd.jpg" />
+    <Content Include="assets\images\error.png" />
+    <Content Include="assets\images\errorpage.png" />
+    <Content Include="assets\images\favicon.png" />
+    <Content Include="assets\images\foobg1.png" />
+    <Content Include="assets\images\footer-bg-aprr.jpg" />
+    <Content Include="assets\images\Frame 6.png" />
+    <Content Include="assets\images\g20.png" />
+    <Content Include="assets\images\govtorders.png" />
+    <Content Include="assets\images\hands.png" />
+    <Content Include="assets\images\hscheme.jpg" />
+    <Content Include="assets\images\loader.gif" />
+    <Content Include="assets\images\login-bg.jpg" />
+    <Content Include="assets\images\login-bg2.jpg" />
+    <Content Include="assets\images\login.jpg" />
+    <Content Include="assets\images\login_bg%28backup1%29.jpg" />
+    <Content Include="assets\images\login_bg%28backup2%29.jpg" />
+    <Content Include="assets\images\login_bg%28backup3%29.jpg" />
+    <Content Include="assets\images\login_bg%28backup4%29.jpg" />
+    <Content Include="assets\images\login_bg%28backup5%29.jpg" />
+    <Content Include="assets\images\login_bg%28backup6%29.jpg" />
+    <Content Include="assets\images\login_bg%28backup7%29.jpg" />
+    <Content Include="assets\images\login_bg.jpg" />
+    <Content Include="assets\images\logo1-backup.png" />
+    <Content Include="assets\images\logo1-backup1.png" />
+    <Content Include="assets\images\logo1.jpg" />
+    <Content Include="assets\images\logo1.png" />
+    <Content Include="assets\images\MAUD.png" />
+    <Content Include="assets\images\ongram1.jpg" />
+    <Content Include="assets\images\ongram2.jpg" />
+    <Content Include="assets\images\ongram3.jpg" />
+    <Content Include="assets\images\parallax1.jpg" />
+    <Content Include="assets\images\parallax2.jpg" />
+    <Content Include="assets\images\parallax22.jpg" />
+    <Content Include="assets\images\parallax3.jpg" />
+    <Content Include="assets\images\pattern-bg1.png" />
+    <Content Include="assets\images\pattern-bg2.jpg" />
+    <Content Include="assets\images\refreshsymbol-b1.png" />
+    <Content Include="assets\images\refreshsymbol.png" />
+    <Content Include="assets\images\registration.jpg" />
+    <Content Include="assets\images\resources\about-image1.jpg" />
+    <Content Include="assets\images\resources\about-img.jpg" />
+    <Content Include="assets\images\resources\about-img.png" />
+    <Content Include="assets\images\resources\client-img1-1.png" />
+    <Content Include="assets\images\resources\client-img1-2.png" />
+    <Content Include="assets\images\resources\client-img1-3.png" />
+    <Content Include="assets\images\resources\client-img1-4.png" />
+    <Content Include="assets\images\resources\client-img1-5.png" />
+    <Content Include="assets\images\resources\client-img1-6.png" />
+    <Content Include="assets\images\resources\faq-mockup.png" />
+    <Content Include="assets\images\resources\other.png" />
+    <Content Include="assets\images\resources\post-img1-1.jpg" />
+    <Content Include="assets\images\resources\post-img1-11.jpg" />
+    <Content Include="assets\images\resources\post-img1-2.jpg" />
+    <Content Include="assets\images\resources\post-img1-22.jpg" />
+    <Content Include="assets\images\resources\post-img1-3.jpg" />
+    <Content Include="assets\images\resources\post-img1-33.jpg" />
+    <Content Include="assets\images\resources\post-img1-4.jpg" />
+    <Content Include="assets\images\resources\proj-img1-1.jpg" />
+    <Content Include="assets\images\resources\proj-img1-11.jpg" />
+    <Content Include="assets\images\resources\proj-img1-2.jpg" />
+    <Content Include="assets\images\resources\proj-img1-22.jpg" />
+    <Content Include="assets\images\resources\proj-img1-3.jpg" />
+    <Content Include="assets\images\resources\proj-img1-33.jpg" />
+    <Content Include="assets\images\resources\proj-img1-4.jpg" />
+    <Content Include="assets\images\resources\proj-img1-44.jpg" />
+    <Content Include="assets\images\resources\proj-img1-5.jpg" />
+    <Content Include="assets\images\resources\proj-img1-55.jpg" />
+    <Content Include="assets\images\resources\proj-img1-6.jpg" />
+    <Content Include="assets\images\resources\proj-img1-66.jpg" />
+    <Content Include="assets\images\resources\proj-img1-7.jpg" />
+    <Content Include="assets\images\resources\proj-img1-77.jpg" />
+    <Content Include="assets\images\resources\proj-img1-8.jpg" />
+    <Content Include="assets\images\resources\proj-img1-88.jpg" />
+    <Content Include="assets\images\resources\RRimg19.jpg" />
+    <Content Include="assets\images\resources\RRimg20.jpg" />
+    <Content Include="assets\images\resources\RRImghome1.jpeg" />
+    <Content Include="assets\images\resources\RRImghome2.jpeg" />
+    <Content Include="assets\images\resources\serv-bg1.jpg" />
+    <Content Include="assets\images\resources\serv-bg2.jpg" />
+    <Content Include="assets\images\resources\serv-bg3.jpg" />
+    <Content Include="assets\images\resources\serv-bg4.jpg" />
+    <Content Include="assets\images\resources\slide.jpg" />
+    <Content Include="assets\images\resources\slide1.jpg" />
+    <Content Include="assets\images\resources\slide2.jpg" />
+    <Content Include="assets\images\resources\slide3.jpg" />
+    <Content Include="assets\images\resources\slider-1%28b%29.jpg" />
+    <Content Include="assets\images\resources\slider-1.jpeg" />
+    <Content Include="assets\images\resources\slider-2%28b%29.jpg" />
+    <Content Include="assets\images\resources\slider-2.jpeg" />
+    <Content Include="assets\images\resources\slider-3%28b%29.jpg" />
+    <Content Include="assets\images\resources\slider-3.jpeg" />
+    <Content Include="assets\images\resources\slider-4%28b%29.jpg" />
+    <Content Include="assets\images\resources\slider-4.jpg" />
+    <Content Include="assets\images\resources\slider-5%28b%29.jpg" />
+    <Content Include="assets\images\resources\slider-5.jpeg" />
+    <Content Include="assets\images\resources\solutions-img.jpg" />
+    <Content Include="assets\images\resources\testi-img1-1.png" />
+    <Content Include="assets\images\resources\testi-img1-11.png" />
+    <Content Include="assets\images\resources\testi-img1-2.png" />
+    <Content Include="assets\images\resources\testi-img1-22.png" />
+    <Content Include="assets\images\resources\testi-img1-3.png" />
+    <Content Include="assets\images\stamp.png" />
+    <Content Include="assets\images\submit.png" />
+    <Content Include="assets\images\swachhbharat.png" />
+    <Content Include="assets\images\title-shp1.png" />
+    <Content Include="assets\images\title-shp2.png" />
+    <Content Include="assets\images\track.png" />
+    <Content Include="assets\images\user-3d.png" />
+    <Content Include="assets\images\Vector.png" />
+    <Content Include="assets\images\webportal.jpg" />
+    <Content Include="assets\images\welcome-APRR.jpg" />
+    <Content Include="assets\images\zeropoverty.png" />
+    <Content Include="assets\js\bootstrap-datepicker.js" />
+    <Content Include="assets\js\bootstrap.min.js" />
+    <Content Include="assets\js\calendar.init.js" />
+    <Content Include="assets\js\cdnjs.cloudflare.com_ajax_libs_font-awesome_5.11.2_js_all.min.js" />
+    <Content Include="assets\js\chartsJS.js" />
+    <Content Include="assets\js\counterup.min.js" />
+    <Content Include="assets\js\custom-scripts.js" />
+    <Content Include="assets\js\daterangepicker.js" />
+    <Content Include="assets\js\eSignR_R.js" />
+    <Content Include="assets\js\footer.js" />
+    <Content Include="assets\js\header.js" />
+    <Content Include="assets\js\html2canvas.js" />
+    <Content Include="assets\js\jquery-1.11.1.min.js" />
+    <Content Include="assets\js\jquery-ui.1.10.4.min.js" />
+    <Content Include="assets\js\jquery.3.6.0.min.js" />
+    <Content Include="assets\js\jquery.fancybox.min.js" />
+    <Content Include="assets\js\jquery.min.js" />
+    <Content Include="assets\js\jquery.mockjax.js" />
+    <Content Include="assets\js\jspdf.min.js" />
+    <Content Include="assets\js\jspdf.plugin.autotable.js" />
+    <Content Include="assets\js\login1_header.js" />
+    <Content Include="assets\js\login2_header.js" />
+    <Content Include="assets\js\login3_header.js" />
+    <Content Include="assets\js\login_footer.js" />
+    <Content Include="assets\js\main.js" />
+    <Content Include="assets\js\md5.js" />
+    <Content Include="assets\js\moment.min.js" />
+    <Content Include="assets\js\OwneSign.js" />
+    <Content Include="assets\js\particles.min.js" />
+    <Content Include="assets\js\perfect-scrollbar.min.js" />
+    <Content Include="assets\js\popper.min.js" />
+    <Content Include="assets\js\rasterizeHTML.js" />
+    <Content Include="assets\js\slick.min.js" />
+    <Content Include="assets\js\tableExport.js" />
+    <Content Include="assets\js\ValidationJScript.js" />
+    <Content Include="assets\js\webcam.min.js" />
+    <Content Include="assets\js\wow.min.js" />
+    <Content Include="assets\multiselect\css\demo-styles.css" />
+    <Content Include="assets\multiselect\css\example-styles.css" />
+    <Content Include="assets\multiselect\jquery.sumoselect.js" />
+    <Content Include="assets\multiselect\jquery.sumoselect.min.js" />
+    <Content Include="assets\multiselect\js\jquery-2.2.4.min.js" />
+    <Content Include="assets\multiselect\js\jquery.multi-select.js" />
+    <Content Include="assets\multiselect\js\jquery.multi-select.min.js" />
+    <Content Include="assets\multiselect\sumoselect.css" />
+    <Content Include="assets\multiselect\sumoselect.min.css" />
+    <Content Include="assets\NewJquery.js" />
+    <Content Include="bin\BAL.dll" />
+    <Content Include="bin\DAL.dll" />
+    <Content Include="bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll" />
+    <Content Include="bin\Newtonsoft.Json.dll" />
+    <Content Include="bin\Pirate_Cell.dll" />
+    <Content Include="fonts\glyphicons-halflings-regular.svg" />
+    <Content Include="Images\digitally-signed.png" />
+    <Content Include="Images\esigntop.png" />
+    <Content Include="Images\loading.gif" />
+    <Content Include="Images\refreshsymbol.png" />
+    <Content Include="Images\signverified-backup.png" />
+    <Content Include="Images\signverified-bc2.png" />
+    <Content Include="Images\signverified.png" />
+    <Content Include="Images\Vector.png" />
+    <Content Include="Library\Newtonsoft.Json.dll" />
+    <Content Include="obj\Debug\APRR_PAPOLAVARAM.csproj.FileListAbsolute.txt" />
+    <Content Include="obj\Debug\TempPE\Service References.SMSService.Reference1.cs.dll" />
+    <Content Include="obj\Debug\TempPE\Service References.SurveyService.Reference1.cs.dll" />
+    <Content Include="Plugins\accordian\accordcustomstyle.css" />
+    <Content Include="Plugins\accordian\Upload.js" />
+    <Content Include="Plugins\animate\animate.css" />
+    <Content Include="Plugins\animate\animsition.js" />
+    <Content Include="Plugins\animate\animsition.min.css" />
+    <Content Include="Plugins\animate\animsition.min.js" />
+    <Content Include="Plugins\animate\bootstrap.css" />
+    <Content Include="Plugins\Bootstrap-table\3.4.1.jquery.js" />
+    <Content Include="Plugins\Bootstrap-table\bootstrap-dialog.min.css" />
+    <Content Include="Plugins\Bootstrap-table\bootstrap-dialog.min.js" />
+    <Content Include="Plugins\Bootstrap-table\bootstrap-editable.css" />
+    <Content Include="Plugins\Bootstrap-table\bootstrap-editable.js" />
+    <Content Include="Plugins\Bootstrap-table\bootstrap-table-editable.js" />
+    <Content Include="Plugins\Bootstrap-table\bootstrap-table-export.js" />
+    <Content Include="Plugins\Bootstrap-table\bootstrap-table-filter.min.js" />
+    <Content Include="Plugins\Bootstrap-table\bootstrap-table-fixed-columns.css" />
+    <Content Include="Plugins\Bootstrap-table\bootstrap-table-fixed-columns.js" />
+    <Content Include="Plugins\Bootstrap-table\bootstrap-table.css" />
+    <Content Include="Plugins\Bootstrap-table\bootstrap-table.js" />
+    <Content Include="Plugins\Bootstrap-table\examples.css" />
+    <Content Include="Plugins\Bootstrap-table\ga.js" />
+    <Content Include="Plugins\Bootstrap-table\html2canvas.js" />
+    <Content Include="Plugins\Bootstrap-table\jquery.mockjax.js" />
+    <Content Include="Plugins\Bootstrap-table\jspdf.min.js" />
+    <Content Include="Plugins\Bootstrap-table\jspdf.plugin.autotable.js" />
+    <Content Include="Plugins\Bootstrap-table\rasterizeHTML.js" />
+    <Content Include="Plugins\Bootstrap-table\tableExport.js" />
+    <Content Include="Plugins\bootstrap\bootstrap.min - Copy.css" />
+    <Content Include="Plugins\bootstrap\bootstrap.min.css" />
+    <Content Include="Plugins\bootstrap\bootstrap.min.js" />
+    <Content Include="Plugins\Custom\canvasjs.js" />
+    <Content Include="Plugins\Custom\Customizedcntrlos.css" />
+    <Content Include="Plugins\Custom\customValidationsjs.js" />
+    <Content Include="Plugins\Custom\custom_styles.css" />
+    <Content Include="Plugins\Custom\EncryptDecrypt.js" />
+    <Content Include="Plugins\Custom\Formsentryvalidations.js" />
+    <Content Include="Plugins\Custom\Globalstyles.css" />
+    <Content Include="Plugins\Custom\ionicons.min.css" />
+    <Content Include="Plugins\Custom\jquery.canvasjs.js" />
+    <Content Include="Plugins\Custom\moment.min.js" />
+    <Content Include="Plugins\Custom\NewStyle.css" />
+    <Content Include="Plugins\Custom\raphael-min.js" />
+    <Content Include="Plugins\Custom\ValidationJScript.js" />
+    <Content Include="Plugins\datepicker\bootstrap-datepicker.js" />
+    <Content Include="Plugins\datepicker\datepicker3.css" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.ar.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.az.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.bg.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.ca.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.cs.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.cy.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.da.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.de.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.el.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.es.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.et.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.fa.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.fi.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.fr.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.gl.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.he.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.hr.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.hu.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.id.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.is.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.it.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.ja.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.ka.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.kk.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.kr.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.lt.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.lv.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.mk.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.ms.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.nb.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.nl-BE.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.nl.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.no.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.pl.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.pt-BR.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.pt.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.ro.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.rs-latin.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.rs.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.ru.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.sk.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.sl.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.sq.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.sv.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.sw.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.th.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.tr.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.ua.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.vi.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.zh-CN.js" />
+    <Content Include="Plugins\datepicker\locales\bootstrap-datepicker.zh-TW.js" />
+    <Content Include="Plugins\daterangepicker\daterangepicker-bs3.css" />
+    <Content Include="Plugins\daterangepicker\daterangepicker.css" />
+    <Content Include="Plugins\daterangepicker\daterangepicker.js" />
+    <Content Include="Plugins\daterangepicker\moment.js" />
+    <Content Include="Plugins\daterangepicker\moment.min.js" />
+    <Content Include="Plugins\datetimepicker\bootstrap-datetimepicker.js" />
+    <Content Include="Plugins\datetimepicker\bootstrap-datetimepicker.min.css" />
+    <Content Include="Plugins\datetimepicker\bootstrap-datetimepicker.min.js" />
+    <Content Include="Plugins\datetimepicker\v415\bootstrap-datetimepicker.min.js" />
+    <Content Include="Plugins\dropzone\dropzone.min.css" />
+    <Content Include="Plugins\dropzone\dropzone.min.js" />
+    <Content Include="Plugins\fastclick\fastclick.js" />
+    <Content Include="Plugins\fastclick\fastclick.min.js" />
+    <Content Include="Plugins\fonts\font-awesome.css" />
+    <Content Include="Plugins\fonts\font-awesome.min.css" />
+    <Content Include="Plugins\fonts\fontawesome-webfont.svg" />
+    <Content Include="Plugins\fonts\font\fontawesome-webfont.svg" />
+    <Content Include="Plugins\fonts\font\glyphicons-halflings-regular.svg" />
+    <Content Include="Plugins\fonts\glyphicons-halflings-regular.svg" />
+    <Content Include="Plugins\fonts\material-design-iconic-font.css" />
+    <Content Include="Plugins\fonts\material-design-iconic-font.min.css" />
+    <Content Include="Plugins\fonts\Material-Design-Iconic-Font.svg" />
+    <Content Include="Plugins\font\font-awesome.css" />
+    <Content Include="Plugins\font\font-awesome.min.css" />
+    <Content Include="Plugins\font\fontawesome-webfont.svg" />
+    <Content Include="Plugins\font\glyphicons-halflings-regular.svg" />
+    <Content Include="Plugins\hamburgers\hamburgers.css" />
+    <Content Include="Plugins\hamburgers\hamburgers.min.css" />
+    <Content Include="Plugins\iCheck\all.css" />
+    <Content Include="Plugins\iCheck\flat\aero%402x.png" />
+    <Content Include="Plugins\iCheck\flat\aero.css" />
+    <Content Include="Plugins\iCheck\flat\aero.png" />
+    <Content Include="Plugins\iCheck\flat\blue%402x.png" />
+    <Content Include="Plugins\iCheck\flat\blue.css" />
+    <Content Include="Plugins\iCheck\flat\blue.png" />
+    <Content Include="Plugins\iCheck\flat\flat%402x.png" />
+    <Content Include="Plugins\iCheck\flat\flat.css" />
+    <Content Include="Plugins\iCheck\flat\flat.png" />
+    <Content Include="Plugins\iCheck\flat\green%402x.png" />
+    <Content Include="Plugins\iCheck\flat\green.css" />
+    <Content Include="Plugins\iCheck\flat\green.png" />
+    <Content Include="Plugins\iCheck\flat\grey%402x.png" />
+    <Content Include="Plugins\iCheck\flat\grey.css" />
+    <Content Include="Plugins\iCheck\flat\grey.png" />
+    <Content Include="Plugins\iCheck\flat\orange%402x.png" />
+    <Content Include="Plugins\iCheck\flat\orange.css" />
+    <Content Include="Plugins\iCheck\flat\orange.png" />
+    <Content Include="Plugins\iCheck\flat\pink%402x.png" />
+    <Content Include="Plugins\iCheck\flat\pink.css" />
+    <Content Include="Plugins\iCheck\flat\pink.png" />
+    <Content Include="Plugins\iCheck\flat\purple%402x.png" />
+    <Content Include="Plugins\iCheck\flat\purple.css" />
+    <Content Include="Plugins\iCheck\flat\purple.png" />
+    <Content Include="Plugins\iCheck\flat\red%402x.png" />
+    <Content Include="Plugins\iCheck\flat\red.css" />
+    <Content Include="Plugins\iCheck\flat\red.png" />
+    <Content Include="Plugins\iCheck\flat\yellow%402x.png" />
+    <Content Include="Plugins\iCheck\flat\yellow.css" />
+    <Content Include="Plugins\iCheck\flat\yellow.png" />
+    <Content Include="Plugins\iCheck\flat\_all.css" />
+    <Content Include="Plugins\iCheck\futurico\futurico%402x.png" />
+    <Content Include="Plugins\iCheck\futurico\futurico.css" />
+    <Content Include="Plugins\iCheck\futurico\futurico.png" />
+    <Content Include="Plugins\iCheck\icheck.js" />
+    <Content Include="Plugins\iCheck\icheck.min.js" />
+    <Content Include="Plugins\iCheck\line\aero.css" />
+    <Content Include="Plugins\iCheck\line\blue.css" />
+    <Content Include="Plugins\iCheck\line\green.css" />
+    <Content Include="Plugins\iCheck\line\grey.css" />
+    <Content Include="Plugins\iCheck\line\line%402x.png" />
+    <Content Include="Plugins\iCheck\line\line.css" />
+    <Content Include="Plugins\iCheck\line\line.png" />
+    <Content Include="Plugins\iCheck\line\orange.css" />
+    <Content Include="Plugins\iCheck\line\pink.css" />
+    <Content Include="Plugins\iCheck\line\purple.css" />
+    <Content Include="Plugins\iCheck\line\red.css" />
+    <Content Include="Plugins\iCheck\line\yellow.css" />
+    <Content Include="Plugins\iCheck\line\_all.css" />
+    <Content Include="Plugins\iCheck\minimal\aero%402x.png" />
+    <Content Include="Plugins\iCheck\minimal\aero.css" />
+    <Content Include="Plugins\iCheck\minimal\aero.png" />
+    <Content Include="Plugins\iCheck\minimal\blue%402x.png" />
+    <Content Include="Plugins\iCheck\minimal\blue.css" />
+    <Content Include="Plugins\iCheck\minimal\blue.png" />
+    <Content Include="Plugins\iCheck\minimal\green%402x.png" />
+    <Content Include="Plugins\iCheck\minimal\green.css" />
+    <Content Include="Plugins\iCheck\minimal\green.png" />
+    <Content Include="Plugins\iCheck\minimal\grey%402x.png" />
+    <Content Include="Plugins\iCheck\minimal\grey.css" />
+    <Content Include="Plugins\iCheck\minimal\grey.png" />
+    <Content Include="Plugins\iCheck\minimal\minimal%402x.png" />
+    <Content Include="Plugins\iCheck\minimal\minimal.css" />
+    <Content Include="Plugins\iCheck\minimal\minimal.png" />
+    <Content Include="Plugins\iCheck\minimal\orange%402x.png" />
+    <Content Include="Plugins\iCheck\minimal\orange.css" />
+    <Content Include="Plugins\iCheck\minimal\orange.png" />
+    <Content Include="Plugins\iCheck\minimal\pink%402x.png" />
+    <Content Include="Plugins\iCheck\minimal\pink.css" />
+    <Content Include="Plugins\iCheck\minimal\pink.png" />
+    <Content Include="Plugins\iCheck\minimal\purple%402x.png" />
+    <Content Include="Plugins\iCheck\minimal\purple.css" />
+    <Content Include="Plugins\iCheck\minimal\purple.png" />
+    <Content Include="Plugins\iCheck\minimal\red%402x.png" />
+    <Content Include="Plugins\iCheck\minimal\red.css" />
+    <Content Include="Plugins\iCheck\minimal\red.png" />
+    <Content Include="Plugins\iCheck\minimal\yellow%402x.png" />
+    <Content Include="Plugins\iCheck\minimal\yellow.css" />
+    <Content Include="Plugins\iCheck\minimal\yellow.png" />
+    <Content Include="Plugins\iCheck\minimal\_all.css" />
+    <Content Include="Plugins\iCheck\polaris\polaris%402x.png" />
+    <Content Include="Plugins\iCheck\polaris\polaris.css" />
+    <Content Include="Plugins\iCheck\polaris\polaris.png" />
+    <Content Include="Plugins\iCheck\square\aero%402x.png" />
+    <Content Include="Plugins\iCheck\square\aero.css" />
+    <Content Include="Plugins\iCheck\square\aero.png" />
+    <Content Include="Plugins\iCheck\square\blue%402x.png" />
+    <Content Include="Plugins\iCheck\square\blue.css" />
+    <Content Include="Plugins\iCheck\square\blue.png" />
+    <Content Include="Plugins\iCheck\square\green%402x.png" />
+    <Content Include="Plugins\iCheck\square\green.css" />
+    <Content Include="Plugins\iCheck\square\green.png" />
+    <Content Include="Plugins\iCheck\square\grey%402x.png" />
+    <Content Include="Plugins\iCheck\square\grey.css" />
+    <Content Include="Plugins\iCheck\square\grey.png" />
+    <Content Include="Plugins\iCheck\square\orange%402x.png" />
+    <Content Include="Plugins\iCheck\square\orange.css" />
+    <Content Include="Plugins\iCheck\square\orange.png" />
+    <Content Include="Plugins\iCheck\square\pink%402x.png" />
+    <Content Include="Plugins\iCheck\square\pink.css" />
+    <Content Include="Plugins\iCheck\square\pink.png" />
+    <Content Include="Plugins\iCheck\square\purple%402x.png" />
+    <Content Include="Plugins\iCheck\square\purple.css" />
+    <Content Include="Plugins\iCheck\square\purple.png" />
+    <Content Include="Plugins\iCheck\square\red%402x.png" />
+    <Content Include="Plugins\iCheck\square\red.css" />
+    <Content Include="Plugins\iCheck\square\red.png" />
+    <Content Include="Plugins\iCheck\square\square%402x.png" />
+    <Content Include="Plugins\iCheck\square\square.css" />
+    <Content Include="Plugins\iCheck\square\square.png" />
+    <Content Include="Plugins\iCheck\square\yellow%402x.png" />
+    <Content Include="Plugins\iCheck\square\yellow.css" />
+    <Content Include="Plugins\iCheck\square\yellow.png" />
+    <Content Include="Plugins\iCheck\square\_all.css" />
+    <Content Include="Plugins\images\1.jpg" />
+    <Content Include="Plugins\images\2.jpg" />
+    <Content Include="Plugins\images\aponline-logo.png" />
+    <Content Include="Plugins\images\bg1.jpg" />
+    <Content Include="Plugins\images\bg11.jpg" />
+    <Content Include="Plugins\images\bg1_olsd.jpg" />
+    <Content Include="Plugins\images\crda-lcms-bg1.jpg" />
+    <Content Include="Plugins\images\crda-lcms-bg2.jpg" />
+    <Content Include="Plugins\images\crda-lcms-bg3.jpg" />
+    <Content Include="Plugins\images\crda-lcms.png" />
+    <Content Include="Plugins\images\fav1.png" />
+    <Content Include="Plugins\images\favicon%28backup%29.ico" />
+    <Content Include="Plugins\images\favicon.ico" />
+    <Content Include="Plugins\images\icons\favicon.ico" />
+    <Content Include="Plugins\images\image-slideshow.jpg" />
+    <Content Include="Plugins\images\login-logo.png" />
+    <Content Include="Plugins\images\login-logo1.png" />
+    <Content Include="Plugins\images\refreshsymbol.png" />
+    <Content Include="Plugins\images\Undo-icon_6.png" />
+    <Content Include="Plugins\images\user2-160x160%28backup1%29.png" />
+    <Content Include="Plugins\images\user2-160x160%28backup2%29.png" />
+    <Content Include="Plugins\images\user2-160x160%28backup3%29.png" />
+    <Content Include="Plugins\images\user2-160x160.png" />
+    <Content Include="Plugins\images\wallbg.jpg" />
+    <Content Include="Plugins\inputmask\jquery.inputmask.date.extensions.js" />
+    <Content Include="Plugins\inputmask\jquery.inputmask.extensions.js" />
+    <Content Include="Plugins\inputmask\jquery.inputmask.js" />
+    <Content Include="Plugins\inputmask\jquery.inputmask.numeric.extensions.js" />
+    <Content Include="Plugins\inputmask\jquery.inputmask.phone.extensions.js" />
+    <Content Include="Plugins\inputmask\jquery.inputmask.regex.extensions.js" />
+    <Content Include="Plugins\inputmask\phone-codes\readme.txt" />
+    <Content Include="Plugins\jquery-ui-js.js" />
+    <Content Include="Plugins\jquery-ui.css" />
+    <Content Include="Plugins\Jquery.1.8.2.js" />
+    <Content Include="Plugins\jquery.min.js" />
+    <Content Include="Plugins\jQuery\Aadharvalidation.js" />
+    <Content Include="Plugins\jQuery\jQuery-2.1.4.min.js" />
+    <Content Include="Plugins\jQuery\jquery-ui.css" />
+    <Content Include="Plugins\jQuery\jquery-ui.js" />
+    <Content Include="Plugins\jQuery\jquery-ui.min.js" />
+    <Content Include="Plugins\jQuery\jquery.md5.min.js" />
+    <Content Include="Plugins\jQuery\jQuery.min.js" />
+    <Content Include="Plugins\jQuery\jquery.printarea.css" />
+    <Content Include="Plugins\jQuery\jquery.slimscroll.js" />
+    <Content Include="Plugins\jQuery\jquery.slimscroll.min.js" />
+    <Content Include="Plugins\jQuery\jquery.sparkline.js" />
+    <Content Include="Plugins\jQuery\jquery.sparkline.min.js" />
+    <Content Include="Plugins\jQuery\md5.js" />
+    <Content Include="Plugins\jQuery\SearchableDropdown.js" />
+    <Content Include="Plugins\Login\avatar-01.jpg" />
+    <Content Include="Plugins\Login\img-01.jpg" />
+    <Content Include="Plugins\Login\main.css" />
+    <Content Include="Plugins\Login\main.js" />
+    <Content Include="Plugins\Login\util.css" />
+    <Content Include="Plugins\morris\morris.css" />
+    <Content Include="Plugins\morris\morris.js" />
+    <Content Include="Plugins\morris\morris.min.js" />
+    <Content Include="Plugins\obj\Debug\APSHCLPMUWorking.csproj.FileListAbsolute.txt" />
+    <Content Include="Plugins\obj\Debug\APSHCLPMUWorking.dll" />
+    <Content Include="Plugins\obj\Debug\APSHCLPMUWorking.pdb" />
+    <Content Include="Plugins\PDFAutotablejs\examples.js" />
+    <Content Include="Plugins\PDFAutotablejs\faker.min.js" />
+    <Content Include="Plugins\PDFAutotablejs\grids-responsive-min.css" />
+    <Content Include="Plugins\PDFAutotablejs\jspdf.debug.js" />
+    <Content Include="Plugins\PDFAutotablejs\jspdf.min.js" />
+    <Content Include="Plugins\PDFAutotablejs\jspdf.plugin.autotable.js" />
+    <Content Include="Plugins\PDFAutotablejs\pure-min.css" />
+    <Content Include="Plugins\Popper\popper.css" />
+    <Content Include="Plugins\Popper\popper.js" />
+    <Content Include="Plugins\Popper\popper.min.js" />
+    <Content Include="Plugins\select2\i18n\az.js" />
+    <Content Include="Plugins\select2\i18n\bg.js" />
+    <Content Include="Plugins\select2\i18n\ca.js" />
+    <Content Include="Plugins\select2\i18n\cs.js" />
+    <Content Include="Plugins\select2\i18n\da.js" />
+    <Content Include="Plugins\select2\i18n\de.js" />
+    <Content Include="Plugins\select2\i18n\en.js" />
+    <Content Include="Plugins\select2\i18n\es.js" />
+    <Content Include="Plugins\select2\i18n\et.js" />
+    <Content Include="Plugins\select2\i18n\eu.js" />
+    <Content Include="Plugins\select2\i18n\fa.js" />
+    <Content Include="Plugins\select2\i18n\fi.js" />
+    <Content Include="Plugins\select2\i18n\fr.js" />
+    <Content Include="Plugins\select2\i18n\gl.js" />
+    <Content Include="Plugins\select2\i18n\he.js" />
+    <Content Include="Plugins\select2\i18n\hi.js" />
+    <Content Include="Plugins\select2\i18n\hr.js" />
+    <Content Include="Plugins\select2\i18n\hu.js" />
+    <Content Include="Plugins\select2\i18n\id.js" />
+    <Content Include="Plugins\select2\i18n\is.js" />
+    <Content Include="Plugins\select2\i18n\it.js" />
+    <Content Include="Plugins\select2\i18n\ko.js" />
+    <Content Include="Plugins\select2\i18n\lt.js" />
+    <Content Include="Plugins\select2\i18n\lv.js" />
+    <Content Include="Plugins\select2\i18n\mk.js" />
+    <Content Include="Plugins\select2\i18n\nb.js" />
+    <Content Include="Plugins\select2\i18n\nl.js" />
+    <Content Include="Plugins\select2\i18n\pl.js" />
+    <Content Include="Plugins\select2\i18n\pt-BR.js" />
+    <Content Include="Plugins\select2\i18n\pt.js" />
+    <Content Include="Plugins\select2\i18n\ro.js" />
+    <Content Include="Plugins\select2\i18n\ru.js" />
+    <Content Include="Plugins\select2\i18n\sk.js" />
+    <Content Include="Plugins\select2\i18n\sr.js" />
+    <Content Include="Plugins\select2\i18n\sv.js" />
+    <Content Include="Plugins\select2\i18n\th.js" />
+    <Content Include="Plugins\select2\i18n\tr.js" />
+    <Content Include="Plugins\select2\i18n\uk.js" />
+    <Content Include="Plugins\select2\i18n\vi.js" />
+    <Content Include="Plugins\select2\i18n\zh-CN.js" />
+    <Content Include="Plugins\select2\i18n\zh-TW.js" />
+    <Content Include="Plugins\select2\select2.css" />
+    <Content Include="Plugins\select2\select2.full.js" />
+    <Content Include="Plugins\select2\select2.full.min.js" />
+    <Content Include="Plugins\select2\select2.js" />
+    <Content Include="Plugins\select2\select2.min.css" />
+    <Content Include="Plugins\select2\select2.min.js" />
+    <Content Include="Plugins\Theme\AdminLTE%28notuse%29.css" />
+    <Content Include="Plugins\Theme\AdminLTE.css" />
+    <Content Include="Plugins\Theme\AdminLTE.min%28notuse%29.css" />
+    <Content Include="Plugins\Theme\AdminLTE.min.css" />
+    <Content Include="Plugins\Theme\app.js" />
+    <Content Include="Plugins\Theme\app.min.js" />
+    <Content Include="Plugins\Theme\maincssfilesbackup\AdminLTE.css" />
+    <Content Include="Plugins\Theme\maincssfilesbackup\AdminLTE.min.css" />
+    <Content Include="Plugins\Theme\skins\skin-black-light.css" />
+    <Content Include="Plugins\Theme\skins\skin-black-light.min.css" />
+    <Content Include="Plugins\Theme\skins\skin-black.css" />
+    <Content Include="Plugins\Theme\skins\skin-black.min.css" />
+    <Content Include="Plugins\Theme\skins\skin-blue-light.css" />
+    <Content Include="Plugins\Theme\skins\skin-blue-light.min.css" />
+    <Content Include="Plugins\Theme\skins\skin-blue.css" />
+    <Content Include="Plugins\Theme\skins\skin-blue.min.css" />
+    <Content Include="Plugins\Theme\skins\skin-green-light.css" />
+    <Content Include="Plugins\Theme\skins\skin-green-light.min.css" />
+    <Content Include="Plugins\Theme\skins\skin-green.css" />
+    <Content Include="Plugins\Theme\skins\skin-green.min.css" />
+    <Content Include="Plugins\Theme\skins\skin-purple-light.css" />
+    <Content Include="Plugins\Theme\skins\skin-purple-light.min.css" />
+    <Content Include="Plugins\Theme\skins\skin-purple.css" />
+    <Content Include="Plugins\Theme\skins\skin-purple.min.css" />
+    <Content Include="Plugins\Theme\skins\skin-red-light.css" />
+    <Content Include="Plugins\Theme\skins\skin-red-light.min.css" />
+    <Content Include="Plugins\Theme\skins\skin-red.css" />
+    <Content Include="Plugins\Theme\skins\skin-red.min.css" />
+    <Content Include="Plugins\Theme\skins\skin-yellow-light.css" />
+    <Content Include="Plugins\Theme\skins\skin-yellow-light.min.css" />
+    <Content Include="Plugins\Theme\skins\skin-yellow.css" />
+    <Content Include="Plugins\Theme\skins\skin-yellow.min.css" />
+    <Content Include="Plugins\Theme\skins\_all-skins.css" />
+    <Content Include="Plugins\Theme\skins\_all-skins.min.css" />
+    <Content Include="Plugins\wysihtml5\bootstrap3-wysihtml5.all.js" />
+    <Content Include="Plugins\wysihtml5\bootstrap3-wysihtml5.all.min.js" />
+    <Content Include="Plugins\wysihtml5\bootstrap3-wysihtml5.css" />
+    <Content Include="Plugins\wysihtml5\bootstrap3-wysihtml5.min.css" />
+    <Content Include="Scripts\bootstrap.js" />
+    <Content Include="Scripts\bootstrap.min.js" />
+    <Content Include="obj\Debug\APRR_PAPOLAVARAM.csproj.AssemblyReference.cache" />
+    <Content Include="obj\Debug\APRR_PAPOLAVARAM.csproj.CoreCompileInputs.cache" />
+    <Content Include="obj\Debug\DesignTimeResolveAssemblyReferencesInput.cache" />
+    <None Include="Scripts\jquery-1.10.2.intellisense.js" />
+    <Content Include="Scripts\jquery-1.10.2.js" />
+    <Content Include="Scripts\jquery-1.10.2.min.js" />
+    <None Include="Scripts\jquery.validate-vsdoc.js" />
+    <Content Include="Scripts\jquery.validate.js" />
+    <Content Include="Scripts\jquery.validate.min.js" />
+    <Content Include="Scripts\jquery.validate.unobtrusive.js" />
+    <Content Include="Scripts\jquery.validate.unobtrusive.min.js" />
+    <Content Include="Scripts\modernizr-2.6.2.js" />
+    <Content Include="Styles\Ajaxfunctions.js" />
+    <Content Include="Styles\apexcharts-pie.init.js" />
+    <Content Include="Styles\apexcharts.min.js" />
+    <Content Include="Styles\app.js" />
+    <Content Include="Styles\bootstrap-dialog.min.css" />
+    <Content Include="Styles\bootstrap-dialog.min.js" />
+    <Content Include="Styles\bootstrap-table-export.js" />
+    <Content Include="Styles\bootstrap-table.css" />
+    <Content Include="Styles\bootstrap-table.js" />
+    <Content Include="Styles\bootstrap.min%28datatableonly%29.css" />
+    <Content Include="Styles\bootstrap.min.css" />
+    <Content Include="Styles\bootstrap.min.js" />
+    <Content Include="Styles\CSS\buttons.dataTables.min.css" />
+    <Content Include="Styles\CSS\font-awesome.min.css" />
+    <Content Include="Styles\CSS\jquery.dataTables.min.css" />
+    <Content Include="Styles\customValidationsjs.js" />
+    <Content Include="Styles\Dashboard.js" />
+    <Content Include="Styles\Datatables\buttons.colVis.min.js" />
+    <Content Include="Styles\Datatables\buttons.dataTables.min.css" />
+    <Content Include="Styles\Datatables\buttons.dataTables.min1.css" />
+    <Content Include="Styles\Datatables\buttons.flash.min.js" />
+    <Content Include="Styles\Datatables\buttons.html5.min.js" />
+    <Content Include="Styles\Datatables\buttons.print.min.js" />
+    <Content Include="Styles\Datatables\dataTables.buttons.min.js" />
+    <Content Include="Styles\Datatables\dataTables.fixedHeader.min.js" />
+    <Content Include="Styles\Datatables\fixedHeader.dataTables.min.css" />
+    <Content Include="Styles\Datatables\font-awesome.min.css" />
+    <Content Include="Styles\Datatables\jquery-3.5.1.js" />
+    <Content Include="Styles\Datatables\jquery.dataTables.min.css" />
+    <Content Include="Styles\Datatables\jquery.dataTables.min.js" />
+    <Content Include="Styles\Datatables\jquery.dataTables.min1.css" />
+    <Content Include="Styles\Datatables\jquery.min.js" />
+    <Content Include="Styles\Datatables\jquery.table2excel.min.js" />
+    <Content Include="Styles\Datatables\jszip.min.js" />
+    <Content Include="Styles\Datatables\pdfmake.min.js" />
+    <Content Include="Styles\Datatables\vfs_fonts.js" />
+    <Content Include="Styles\jQuery.min.js" />
+    <Content Include="Styles\jspdf.min.js" />
+    <Content Include="Styles\jspdf.plugin.autotable.js" />
+    <Content Include="Styles\JS\buttons.html5.min.js" />
+    <Content Include="Styles\JS\dataTables.buttons.min.js" />
+    <Content Include="Styles\JS\jquery-3.5.1.js" />
+    <Content Include="Styles\JS\jquery.dataTables.min.js" />
+    <Content Include="Styles\JS\pdfmake.min.js" />
+    <Content Include="Styles\JS\vfs_fonts.js" />
+    <Content Include="Styles\signstyle.css" />
+    <Content Include="Styles\tableExport.js" />
+    <Content Include="Styles\testjsnew.js" />
+    <Content Include="Utillities\Datepicker.css" />
+    <Content Include="Utillities\jquery-3.6.0.min.js" />
+    <Content Include="Utillities\NewPicker.js" />
+    <Content Include="Views\APIMasters.aspx" />
+    <Content Include="Views\AppendixDocuments.aspx" />
+    <Content Include="Views\ChangePassword.aspx" />
+    <Content Include="Views\ChangePWD.aspx" />
+    <Content Include="Views\CImage.aspx" />
+    <Content Include="Views\Contactus.aspx" />
+    <Content Include="Views\CustomJS\AjaxFunctions.js" />
+    <Content Include="Views\CustomJS\APIMaster.js" />
+    <Content Include="Views\CustomJS\Details.js" />
+    <Content Include="Views\CustomJS\EsignRR.js" />
+    <Content Include="Views\CustomJS\jquery-3.4.1.js" />
+    <Content Include="Views\CustomJS\jspdf.min1.js" />
+    <Content Include="Views\CustomJS\jspdf.plugin.autotable1.js" />
+    <Content Include="Views\CustomJS\LandParcelwiseFinalValuationJS.js" />
+    <Content Include="Views\CustomJS\OwneSign.js" />
+    <Content Include="Views\CustomJS\PdfTokenValidation.js" />
+    <Content Include="Views\CustomJS\SampleDashboard.js" />
+    <Content Include="Views\CustomJS\tableExport1.js" />
+    <Content Include="Views\CustomJS\TestSample.js" />
+    <Content Include="Views\CustomJS\Testvaluation.js" />
+    <Content Include="Views\CustomJS\TokenValidation.js" />
+    <Content Include="Views\CustomJS\TreesStructuresMobileData.js" />
+    <Content Include="Views\CustomJS\ValidateToken.js" />
+    <Content Include="Views\CustomJS\ValidatingToken.js" />
+    <Content Include="Views\CustomJS\Valuation.js" />
+    <Content Include="Views\CustomJS\WebForm1.js" />
+    <Content Include="Views\DataReceivedfromMobileApp.aspx" />
+    <Content Include="Views\FormXProfarmaGenaration.aspx" />
+    <Content Include="Views\Gos.aspx" />
+    <Content Include="Views\Grievance.aspx" />
+    <Content Include="Views\Home.aspx" />
+    <Content Include="Views\LATobeProcessed.aspx" />
+    <Content Include="Views\Login.aspx" />
+    <Content Include="Views\login.html" />
+    <Content Include="Views\LoginCheckRedirection.aspx" />
+    <Content Include="Views\Logout.aspx" />
+    <Content Include="Views\MessageForm.aspx" />
+    <Content Include="Views\Mobile.aspx" />
+    <Content Include="Views\Organogram.aspx" />
+    <Content Include="Views\Reports\AnnexureeI.aspx" />
+    <Content Include="Views\Reports\AnnexureeII.aspx" />
+    <Content Include="Views\Reports\AnnexureeIII.aspx" />
+    <Content Include="Views\Reports\AnnexureeIV.aspx" />
+    <Content Include="Views\Reports\AnnexureeV.aspx" />
+    <Content Include="Views\Reports\AnnexureeVI.aspx" />
+    <Content Include="Views\Reports\AnnexureeVII.aspx" />
+    <Content Include="Views\Reports\AnnexureeVIII.aspx" />
+    <Content Include="Views\Reports\FinalPatta.aspx" />
+    <Content Include="Views\Reports\PDFDownload.aspx" />
+    <Content Include="Views\Reports\RRList.aspx" />
+    <Content Include="Views\Reports\RRSchemeProforma.aspx" />
+    <Content Include="Views\Reports\RRSchemeProformaData.aspx" />
+    <Content Include="Views\Reports\RRSchemeProformaDataNew.aspx" />
+    <Content Include="Views\Reports\WebForm1.aspx" />
+    <Content Include="Views\Report\AnnexureeI.aspx" />
+    <Content Include="Views\Report\AnnexureeII.aspx" />
+    <Content Include="Views\Report\AnnexureeIII.aspx" />
+    <Content Include="Views\ResetUserPassword.aspx" />
+    <Content Include="Views\SesV2\Abstractofhabitationsocialstatus.aspx" />
+    <Content Include="Views\SesV2\AbstractofhabitationsocialstatusBenificaryEdit.aspx" />
+    <Content Include="Views\SesV2\AbstractofhabitationsocialstatusLatest.aspx" />
+    <Content Include="Views\SesV2\Clusterchange.aspx" />
+    <Content Include="Views\SesV2\ClusterWise_Master_HouseholdData.aspx" />
+    <Content Include="Views\SesV2\Costestimatesforaminities.aspx" />
+    <Content Include="Views\SesV2\Costestimates_T3T4.aspx" />
+    <Content Include="Views\SesV2\customJS\Ajaxfunctions.js" />
+    <Content Include="Views\SesV2\customJS\esignTokenValidation.js" />
+    <Content Include="Views\SesV2\customJS\HashInsertion.js" />
+    <Content Include="Views\SesV2\customJS\MROConfirmation.js" />
+    <Content Include="Views\SesV2\customJS\SesHHDetailsEsign.js" />
+    <Content Include="Views\SesV2\customJS\SesHHDetailsView.js" />
+    <Content Include="Views\SesV2\customJS\sesview.js" />
+    <Content Include="Views\SesV2\customJS\viewandeditcattle.js" />
+    <Content Include="Views\SesV2\Dashboard.aspx" />
+    <Content Include="Views\SesV2\DataReceivedfromMobileApplication.aspx" />
+    <Content Include="Views\SesV2\DownloadSchemaproforma.aspx" />
+    <Content Include="Views\SesV2\EditFamilyRelations.aspx" />
+    <Content Include="Views\SesV2\eSignConcept.aspx" />
+    <Content Include="Views\SesV2\GSWS_Master_Data.aspx" />
+    <Content Include="Views\SesV2\HabitationClusterWiseReport.aspx" />
+    <Content Include="Views\SesV2\HabitationWiseReport.aspx" />
+    <Content Include="Views\SesV2\HhsApprovedBenficiary.aspx" />
+    <Content Include="Views\SesV2\HHSfamilyConformation.aspx" />
+    <Content Include="Views\SesV2\HHS_Conformation.aspx" />
+    <Content Include="Views\SesV2\Images\digitally-signed.png" />
+    <Content Include="Views\SesV2\Images\esigntop.png" />
+    <Content Include="Views\SesV2\Images\signverified-backup.png" />
+    <Content Include="Views\SesV2\Images\signverified-bc2.png" />
+    <Content Include="Views\SesV2\Images\signverified.png" />
+    <Content Include="Views\SesV2\IntegrationHabitation.aspx" />
+    <Content Include="Views\SesV2\IntegrationTestonDocuments.aspx" />
+    <Content Include="Views\SesV2\IntegrationwithAmaravathi.aspx" />
+    <Content Include="Views\SesV2\IntegrationwithAmaravatiCattle.aspx" />
+    <Content Include="Views\SesV2\Menu_Options_Add.aspx" />
+    <Content Include="Views\SesV2\MROConfirmation.aspx" />
+    <Content Include="Views\SesV2\OldAminities.aspx" />
+    <Content Include="Views\SesV2\Polavaram_Data_Search.aspx" />
+    <Content Include="Views\SesV2\Polavaram_HHSID_InterRelationship.aspx" />
+    <Content Include="Views\SesV2\Polavaram_MasterData_ByHHSID.aspx" />
+    <Content Include="Views\SesV2\Polavaram_MasterData_DeleteRollback_ByHHSID.aspx" />
+    <Content Include="Views\SesV2\PrintNew.aspx" />
+    <Content Include="Views\SesV2\PrintTables.aspx" />
+    <Content Include="Views\SesV2\PrintWebform.aspx" />
+    <Content Include="Views\SesV2\PSDashboard.aspx" />
+    <Content Include="Views\SesV2\PS_HabitationEdit.aspx" />
+    <Content Include="Views\SesV2\Secretariat_Village_List.aspx" />
+    <Content Include="Views\SesV2\Remarkssubmission.aspx" />
+    <Content Include="Views\SesV2\RROView.aspx" />
+    <Content Include="Views\SesV2\RRO_List.aspx" />
+    <Content Include="Views\SesV2\RRO_Viewfamily.aspx" />
+    <Content Include="Views\SesV2\RRPackageDOC.aspx" />
+    <Content Include="Views\SesV2\SaveAminities.aspx" />
+    <Content Include="Views\SesV2\sesHHDetailsView.aspx" />
+    <Content Include="Views\SesV2\sesview.aspx" />
+    <Content Include="Views\SesV2\Ses_Survey_Ticket_Create.aspx" />
+    <Content Include="Views\SesV2\Ses_Survey_Ticket_Update.aspx" />
+    <Content Include="Views\SesV2\signDoc.aspx" />
+    <Content Include="Views\SesV2\TableIV.aspx" />
+    <Content Include="Views\SesV2\TestFamilyConfirmation.aspx" />
+    <Content Include="Views\SesV2\TimerDetails.aspx" />
+    <Content Include="Views\SesV2\UserLogin_Report.aspx" />
+    <Content Include="Views\SesV2\User_Status_Edit.aspx" />
+    <Content Include="Views\SesV2\viewandeditcattle.aspx" />
+    <Content Include="Views\SesV2\Webcam_Sample.aspx" />
+    <Content Include="Views\SesV2\WebFormTest.aspx" />
+    <Content Include="Views\SesV3\AbstractofhabitationsocialstatusBenificaryEdit_V3.aspx" />
+    <Content Include="Views\SesV3\AbstractofhabitationsocialstatusLatest_V3.aspx" />
+    <Content Include="Views\SesV3\AbstractofhabitationsocialstatusNew_V3.aspx" />
+    <Content Include="Views\SesV3\Abstractofhabitationsocialstatus_V3.aspx" />
+    <Content Include="Views\SesV3\AddHHSMember.aspx" />
+    <Content Include="Views\SesV3\AddHHSMember_GS.aspx" />
+    <Content Include="Views\SesV3\BrownDataDashboard.aspx" />
+    <Content Include="Views\SesV3\Browndatadashboardhabitationwise.aspx" />
+    <Content Include="Views\SesV3\BrownDataDayWiseCount.aspx" />
+    <Content Include="Views\SesV3\BrownDataForRandRModule.aspx" />
+    <Content Include="Views\SesV3\BrownDataForRandRModuleReport.aspx" />
+    <Content Include="Views\SesV3\BrownDataReport.aspx" />
+    <Content Include="Views\SesV3\ClusterWise_Master_HouseholdData_V3.aspx" />
+    <Content Include="Views\SesV3\Cluster_Details_Report.aspx" />
+    <Content Include="Views\SesV3\Costestimatesforaminities_V3.aspx" />
+    <Content Include="Views\SesV3\Costestimates_T3T4_V3.aspx" />
+    <Content Include="Views\SesV3\customJS\AddHHSMember.js" />
+    <Content Include="Views\SesV3\customJS\AddHHSMemberEsign.js" />
+    <Content Include="Views\SesV3\customJS\Ajaxfunctions.js" />
+    <Content Include="Views\SesV3\customJS\Esignrrobrowndata.js" />
+    <Content Include="Views\SesV3\customJS\esignTokenValidation.js" />
+    <Content Include="Views\SesV3\customJS\HashInsertion.js" />
+    <Content Include="Views\SesV3\customJS\MROConfirmation.js" />
+    <Content Include="Views\SesV3\customJS\MroEsign.js" />
+    <Content Include="Views\SesV3\customJS\MRO_Viewfamily_V3.js" />
+    <Content Include="Views\SesV3\customJS\RROEsign.js" />
+    <Content Include="Views\SesV3\customJS\RROEsignbrowndata.js" />
+    <Content Include="Views\SesV3\customJS\RRO_Viewfamily_V3.js" />
+    <Content Include="Views\SesV3\customJS\SesHHDetailsEsign.js" />
+    <Content Include="Views\SesV3\customJS\SesHHDetailsView.js" />
+    <Content Include="Views\SesV3\customJS\sesHHdetailsviewwithoutDS.js" />
+    <Content Include="Views\SesV3\customJS\sesview.js" />
+    <Content Include="Views\SesV3\DashBoard_Report.aspx" />
+    <Content Include="Views\SesV3\DataReceivedfromMobileApplication_V3.aspx" />
+    <Content Include="Views\SesV3\DocumentsExceptionRpt.aspx" />
+    <Content Include="Views\SesV3\DownloadSchemaproforma_V3.aspx" />
+    <Content Include="Views\SesV3\DTSchemeApproval.aspx" />
+    <Content Include="Views\SesV3\EditFamilyRelations_V3.aspx" />
+    <Content Include="Views\SesV3\EditPDFHeadDetails.aspx" />
+    <Content Include="Views\SesV3\eSignConcept_V3.aspx" />
+    <Content Include="Views\SesV3\fetchfamilydetailsGS.aspx" />
+    <Content Include="Views\SesV3\FormXEntry.aspx" />
+    <Content Include="Views\SesV3\FormXProfarmaGenaration.aspx" />
+    <Content Include="Views\SesV3\FormXProfarmaGenarationold.aspx" />
+    <Content Include="Views\SesV3\GSWS_Master_Data_V3.aspx" />
+    <Content Include="Views\SesV3\HabitationClusterWiseReport_V3.aspx" />
+    <Content Include="Views\SesV3\HabitationMasterReport.aspx" />
+    <Content Include="Views\SesV3\HabitationWiseReport_V3.aspx" />
+    <Content Include="Views\SesV3\HhsApprovedBenficiary_V3.aspx" />
+    <Content Include="Views\SesV3\HHSfamilyConformation_V3.aspx" />
+    <Content Include="Views\SesV3\HHSpetitionInvitation.aspx" />
+    <Content Include="Views\SesV3\HHSpetitionReport.aspx" />
+    <Content Include="Views\SesV3\HHS_Conformation_V3.aspx" />
+    <Content Include="Views\SesV3\Hourly_Report.aspx" />
+    <Content Include="Views\SesV3\InEligiblePDFReport.aspx" />
+    <Content Include="Views\SesV3\InEligiblePDFRptTest.aspx" />
+    <Content Include="Views\SesV3\IntegrationHabitation_V3.aspx" />
+    <Content Include="Views\SesV3\IntegrationTestonDocuments_V3.aspx" />
+    <Content Include="Views\SesV3\IntegrationwithAmaravathi_V3.aspx" />
+    <Content Include="Views\SesV3\IntegrationwithAmaravatiCattle_V3.aspx" />
+    <Content Include="Views\SesV3\LandRequirementForRR.aspx" />
+    <Content Include="Views\SesV3\LAO_TreeStructures_Abstract_Report.aspx" />
+    <Content Include="Views\SesV3\Menu_Options_Add_V3.aspx" />
+    <Content Include="Views\SesV3\Monitoring.aspx" />
+    <Content Include="Views\SesV3\MROConfirmation_V3.aspx" />
+    <Content Include="Views\SesV3\Mro_List_V3.aspx" />
+    <Content Include="Views\SesV3\MRO_Viewfamily_V3.aspx" />
+    <Content Include="Views\SesV3\OldAminities_V3.aspx" />
+    <Content Include="Views\SesV3\OldBrownDataDashboard.aspx" />
+    <Content Include="Views\SesV3\OldBrownDataDashboardAwardeesList.aspx" />
+    <Content Include="Views\SesV3\PADEO.aspx" />
+    <Content Include="Views\SesV3\PASchemeApproval.aspx" />
+    <Content Include="Views\SesV3\PA_BrownDataDashboard.aspx" />
+    <Content Include="Views\SesV3\PA_Browndatadashboardhabitationwise.aspx" />
+    <Content Include="Views\SesV3\PA_BrownDataForRandRModule.aspx" />
+    <Content Include="Views\SesV3\PDFEligibilityReport.aspx" />
+    <Content Include="Views\SesV3\Polavaram_Data_Search_V3.aspx" />
+    <Content Include="Views\SesV3\Polavaram_HHSID_InterRelationship_V3.aspx" />
+    <Content Include="Views\SesV3\Polavaram_MasterData_ByHHSID_V3.aspx" />
+    <Content Include="Views\SesV3\Polavaram_MasterData_DeleteRollback_ByHHSID_V3.aspx" />
+    <Content Include="Views\SesV3\PrintNew_V3.aspx" />
+    <Content Include="Views\SesV3\PrintTables_V3.aspx" />
+    <Content Include="Views\SesV3\PrintWebform_V3.aspx" />
+    <Content Include="Views\SesV3\PSWiseStatusReport_V3.aspx" />
+    <Content Include="Views\SesV3\PS_HabitationEdit_V3.aspx" />
+    <Content Include="Views\SesV3\PYS_Approve_NotForwardedReport.aspx" />
+    <Content Include="Views\SesV3\PYS_FAMILY_MEMBERS_DETAILS_EDIT.aspx" />
+    <Content Include="Views\SesV3\PYS_FAMILY_MEMBERS_DETAILS_EDIT_NEW.aspx" />
+    <Content Include="Views\SesV3\RandRSchemes.aspx" />
+    <Content Include="Views\SesV3\Registered_DigitalTokens_Report_V3.aspx" />
+    <Content Include="Views\SesV3\Remarkssubmission_V3.aspx" />
+    <Content Include="Views\SesV3\ResetPassword_V3.aspx" />
+    <Content Include="Views\SesV3\RRList.aspx" />
+    <Content Include="Views\SesV3\RRlistnew.aspx" />
+    <Content Include="Views\SesV3\RRODEO.aspx" />
+    <Content Include="Views\SesV3\RROfficerApproval.aspx" />
+    <Content Include="Views\SesV3\RROPdfEligibilityReport.aspx" />
+    <Content Include="Views\SesV3\RROSchemeApproval.aspx" />
+    <Content Include="Views\SesV3\RROView_V3.aspx" />
+    <Content Include="Views\SesV3\RRO_Colony_Map_PDF.aspx" />
+    <Content Include="Views\SesV3\RRO_List_V3.aspx" />
+    <Content Include="Views\SesV3\RRO_Viewfamily_V3.aspx" />
+    <Content Include="Views\SesV3\RRPackageDOC_V3.aspx" />
+    <Content Include="Views\SesV3\SaveAminities_V3.aspx" />
+    <Content Include="Views\SesV3\Secretariat_Village_List_V3.aspx" />
+    <Content Include="Views\SesV3\SecSuptSchemeApproval.aspx" />
+    <Content Include="Views\SesV3\SesDataforRROficerRPT.aspx" />
+    <Content Include="Views\SesV3\sesHHdetailsviewwithoutDS.aspx" />
+    <Content Include="Views\SesV3\sesHHDetailsView_V3.aspx" />
+    <Content Include="Views\SesV3\SesHHINDDetails_GS.aspx" />
+    <Content Include="Views\SesV3\SesTreesandStructuresDataRollback.aspx" />
+    <Content Include="Views\SesV3\SESUnavailableDataEntry.aspx" />
+    <Content Include="Views\SesV3\SESUnavailableDataEntryRRO.aspx" />
+    <Content Include="Views\SesV3\sesview_V3.aspx" />
+    <Content Include="Views\SesV3\Ses_HHS_Pending_Docs_Report.aspx" />
+    <Content Include="Views\SesV3\SES_LAO_RollBack.aspx" />
+    <Content Include="Views\SesV3\SES_MasterData_ByHHSID_V3.aspx" />
+    <Content Include="Views\SesV3\Ses_MasterData_RollBack.aspx" />
+    <Content Include="Views\SesV3\SES_PYS_AbstractData_V3.aspx" />
+    <Content Include="Views\SesV3\SES_PYS_FAMILY_MEMBERS_DETAILS_EDIT.aspx" />
+    <Content Include="Views\SesV3\SES_PYS_RemarksEdit.aspx" />
+    <Content Include="Views\SesV3\SES_Requested_Doc_Report.aspx" />
+    <Content Include="Views\SesV3\SES_RRO_AbstractData_V3.aspx" />
+    <Content Include="Views\SesV3\Ses_Survey_Ticket_Create_V3.aspx" />
+    <Content Include="Views\SesV3\Ses_Survey_Ticket_Update_V3.aspx" />
+    <Content Include="Views\SesV3\SES_TAH_AbstractData_V3.aspx" />
+    <Content Include="Views\SesV3\SES_TAH_HouseHolds_Report.aspx" />
+    <Content Include="Views\SesV3\signDoc_V3.aspx" />
+    <Content Include="Views\SesV3\TableSixEstimatesforRR.aspx" />
+    <Content Include="Views\SesV3\TAH_FamilyMembers_FileUploads.aspx" />
+    <Content Include="Views\SesV3\TAH_PetitionReport_Approve.aspx" />
+    <Content Include="Views\SesV3\TAH_RRO_Cluster_Detailed_Report.aspx" />
+    <Content Include="Views\SesV3\UpdatePYSApprovedData.aspx" />
+    <Content Include="Views\SesV3\Uploadlayoutmap.aspx" />
+    <Content Include="Views\SesV3\UploadRandRSchemes.aspx" />
+    <Content Include="Views\SesV3\UserLogin_Report_V3.aspx" />
+    <Content Include="Views\SesV3\User_Test.aspx" />
+    <Content Include="Views\SesV3\viewandeditcattle_V3.aspx" />
+    <Content Include="Views\SesV3\XFormGenaration.aspx" />
+    <Content Include="Views\SeS\Addrow.aspx" />
+    <Content Include="Views\SeS\Ajaxfunctions.js" />
+    <Content Include="Views\SeS\AmenitiesCostEstimate_TableVI.aspx" />
+    <Content Include="Views\SeS\AminitiesTable.aspx" />
+    <Content Include="Views\SeS\customJS\Dashboard.js" />
+    <Content Include="Views\SeS\customJS\jstable.js" />
+    <Content Include="Views\SeS\customJS\SesHHDetailsViewold.js" />
+    <Content Include="Views\SeS\Family.aspx" />
+    <Content Include="Views\SeS\Grid.aspx" />
+    <Content Include="Views\SeS\HHSfamilyConformation.aspx" />
+    <Content Include="Views\SeS\jstable.aspx" />
+    <Content Include="Views\SeS\JTable.aspx" />
+    <Content Include="Views\SeS\Mro_List.aspx" />
+    <Content Include="Views\SeS\MRO_Viewfamily.aspx" />
+    <Content Include="Views\SeS\NewT3T4.aspx" />
+    <Content Include="Views\SeS\PrintForm.aspx" />
+    <Content Include="Views\SeS\R_R_Component_Table3.aspx" />
+    <Content Include="Views\SeS\SesAdminCaliculation.aspx" />
+    <Content Include="Views\SeS\Sesadminformat.aspx" />
+    <Content Include="Views\SeS\SesHHDetailsView.aspx" />
+    <Content Include="Views\SeS\SesSurveyDetails.aspx" />
+    <Content Include="Views\SeS\Ses_Familytagging.aspx" />
+    <Content Include="Views\SeS\Tables.aspx" />
+    <Content Include="Views\SeS\TempDataTable.aspx" />
+    <Content Include="Views\SeS\Test.aspx" />
+    <Content Include="Views\SeS\Test1.aspx" />
+    <Content Include="Views\SeS\test2.aspx" />
+    <Content Include="Views\SeS\TestDrag.aspx" />
+    <Content Include="Views\SignService.asmx" />
+    <Content Include="Views\TokenReg.aspx" />
+    <Content Include="Views\TokenValidation.aspx" />
+    <Content Include="Views\TreesStructuresMobileData.aspx" />
+    <Content Include="Views\UserHome.aspx" />
+    <Content Include="Views\UserManual.aspx" />
+    <Content Include="Views\UserTokenRegistration.aspx" />
+    <Content Include="Views\User_Registration.html" />
+    <Content Include="Views\UsrHome.aspx" />
+    <Content Include="Views\ValidatingToken.aspx" />
+    <Content Include="Views\ViewSESSurveyData.aspx" />
+    <Content Include="Web.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="obj\Debug\.NETFramework,Version=v4.7.2.AssemblyAttributes.cs" />
+    <Compile Include="Plugins\obj\Debug\TemporaryGeneratedFile_036C0B5B-1481-4323-8D20-8F5ADCB23D92.cs" />
+    <Compile Include="Plugins\obj\Debug\TemporaryGeneratedFile_5937a670-0e60-4077-877b-f7221da3dda1.cs" />
+    <Compile Include="Plugins\obj\Debug\TemporaryGeneratedFile_E7A71F73-0F8D-4B9B-B56E-8E70B10BC5D3.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Utillities\AjaxRetquest.cs" />
+    <Compile Include="Utillities\APIMaster.cs" />
+    <Compile Include="Utillities\CFMSVM.cs" />
+    <Compile Include="Utillities\CommonUtility.cs" />
+    <Compile Include="Utillities\Decrypted.cs" />
+    <Compile Include="Utillities\Encrypted.cs" />
+    <Compile Include="Utillities\ErrorLog.cs" />
+    <Compile Include="Utillities\LogException.cs" />
+    <Compile Include="Utillities\LogTracer.cs" />
+    <Compile Include="Utillities\QStringEncDecrypt.cs" />
+    <Compile Include="Utillities\Sendmail.cs" />
+    <Compile Include="Utillities\UserLoginredirection.cs" />
+    <Compile Include="Views\APIMasters.aspx.cs">
+      <DependentUpon>APIMasters.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\APIMasters.aspx.designer.cs">
+      <DependentUpon>APIMasters.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\AppendixDocuments.aspx.cs">
+      <DependentUpon>AppendixDocuments.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\AppendixDocuments.aspx.designer.cs">
+      <DependentUpon>AppendixDocuments.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\APRR_PAPOLAVARAMMaster.Master.cs">
+      <DependentUpon>APRR_PAPOLAVARAMMaster.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\APRR_PAPOLAVARAMMaster.Master.designer.cs">
+      <DependentUpon>APRR_PAPOLAVARAMMaster.Master</DependentUpon>
+    </Compile>
+    <Compile Include="Views\ChangePassword.aspx.cs">
+      <DependentUpon>ChangePassword.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\ChangePassword.aspx.designer.cs">
+      <DependentUpon>ChangePassword.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\ChangePWD.aspx.cs">
+      <DependentUpon>ChangePWD.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\ChangePWD.aspx.designer.cs">
+      <DependentUpon>ChangePWD.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\CImage.aspx.cs">
+      <DependentUpon>CImage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\CImage.aspx.designer.cs">
+      <DependentUpon>CImage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Contactus.aspx.cs">
+      <DependentUpon>Contactus.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Contactus.aspx.designer.cs">
+      <DependentUpon>Contactus.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\DataReceivedfromMobileApp.aspx.cs">
+      <DependentUpon>DataReceivedfromMobileApp.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\DataReceivedfromMobileApp.aspx.designer.cs">
+      <DependentUpon>DataReceivedfromMobileApp.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\FormXProfarmaGenaration.aspx.cs">
+      <DependentUpon>FormXProfarmaGenaration.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\FormXProfarmaGenaration.aspx.designer.cs">
+      <DependentUpon>FormXProfarmaGenaration.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Gos.aspx.cs">
+      <DependentUpon>Gos.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Gos.aspx.designer.cs">
+      <DependentUpon>Gos.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Grievance.aspx.cs">
+      <DependentUpon>Grievance.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Grievance.aspx.designer.cs">
+      <DependentUpon>Grievance.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\HashPdfUpload.ashx.cs">
+      <DependentUpon>HashPdfUpload.ashx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Home.aspx.cs">
+      <DependentUpon>Home.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Home.aspx.designer.cs">
+      <DependentUpon>Home.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\iPdfDocument.cs" />
+    <Compile Include="Views\javascriptSerializer.cs" />
+    <Compile Include="Views\LATobeProcessed.aspx.cs">
+      <DependentUpon>LATobeProcessed.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\LATobeProcessed.aspx.designer.cs">
+      <DependentUpon>LATobeProcessed.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Login.aspx.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Login.aspx.designer.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\LoginCheckRedirection.aspx.cs">
+      <DependentUpon>LoginCheckRedirection.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\LoginCheckRedirection.aspx.designer.cs">
+      <DependentUpon>LoginCheckRedirection.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Logout.aspx.cs">
+      <DependentUpon>Logout.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Logout.aspx.designer.cs">
+      <DependentUpon>Logout.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\MessageForm.aspx.cs">
+      <DependentUpon>MessageForm.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\MessageForm.aspx.designer.cs">
+      <DependentUpon>MessageForm.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Mobile.aspx.cs">
+      <DependentUpon>Mobile.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Mobile.aspx.designer.cs">
+      <DependentUpon>Mobile.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Organogram.aspx.cs">
+      <DependentUpon>Organogram.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Organogram.aspx.designer.cs">
+      <DependentUpon>Organogram.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\PdfHandler.ashx.cs">
+      <DependentUpon>PdfHandler.ashx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Reports\AnnexureeI.aspx.cs">
+      <DependentUpon>AnnexureeI.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Reports\AnnexureeI.aspx.designer.cs">
+      <DependentUpon>AnnexureeI.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Reports\AnnexureeII.aspx.cs">
+      <DependentUpon>AnnexureeII.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Reports\AnnexureeII.aspx.designer.cs">
+      <DependentUpon>AnnexureeII.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Reports\AnnexureeIII.aspx.cs">
+      <DependentUpon>AnnexureeIII.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Reports\AnnexureeIII.aspx.designer.cs">
+      <DependentUpon>AnnexureeIII.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Reports\AnnexureeIV.aspx.cs">
+      <DependentUpon>AnnexureeIV.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Reports\AnnexureeIV.aspx.designer.cs">
+      <DependentUpon>AnnexureeIV.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Reports\AnnexureeV.aspx.cs">
+      <DependentUpon>AnnexureeV.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Reports\AnnexureeV.aspx.designer.cs">
+      <DependentUpon>AnnexureeV.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Reports\AnnexureeVI.aspx.cs">
+      <DependentUpon>AnnexureeVI.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Reports\AnnexureeVI.aspx.designer.cs">
+      <DependentUpon>AnnexureeVI.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Reports\AnnexureeVII.aspx.cs">
+      <DependentUpon>AnnexureeVII.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Reports\AnnexureeVII.aspx.designer.cs">
+      <DependentUpon>AnnexureeVII.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Reports\AnnexureeVIII.aspx.cs">
+      <DependentUpon>AnnexureeVIII.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Reports\AnnexureeVIII.aspx.designer.cs">
+      <DependentUpon>AnnexureeVIII.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Reports\FinalPatta.aspx.cs">
+      <DependentUpon>FinalPatta.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Reports\FinalPatta.aspx.designer.cs">
+      <DependentUpon>FinalPatta.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Reports\PDFDownload.aspx.cs">
+      <DependentUpon>PDFDownload.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Reports\PDFDownload.aspx.designer.cs">
+      <DependentUpon>PDFDownload.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Reports\RRList.aspx.cs">
+      <DependentUpon>RRList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Reports\RRList.aspx.designer.cs">
+      <DependentUpon>RRList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Reports\RRSchemeProforma.aspx.cs">
+      <DependentUpon>RRSchemeProforma.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Reports\RRSchemeProforma.aspx.designer.cs">
+      <DependentUpon>RRSchemeProforma.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Reports\RRSchemeProformaData.aspx.cs">
+      <DependentUpon>RRSchemeProformaData.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Reports\RRSchemeProformaData.aspx.designer.cs">
+      <DependentUpon>RRSchemeProformaData.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Reports\RRSchemeProformaDataNew.aspx.cs">
+      <DependentUpon>RRSchemeProformaDataNew.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Reports\RRSchemeProformaDataNew.aspx.designer.cs">
+      <DependentUpon>RRSchemeProformaDataNew.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Reports\WebForm1.aspx.cs">
+      <DependentUpon>WebForm1.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Reports\WebForm1.aspx.designer.cs">
+      <DependentUpon>WebForm1.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Report\AnnexureeI.aspx.cs">
+      <DependentUpon>AnnexureeI.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Report\AnnexureeI.aspx.designer.cs">
+      <DependentUpon>AnnexureeI.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Report\AnnexureeII.aspx.cs">
+      <DependentUpon>AnnexureeII.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Report\AnnexureeII.aspx.designer.cs">
+      <DependentUpon>AnnexureeII.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Report\AnnexureeIII.aspx.cs">
+      <DependentUpon>AnnexureeIII.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Report\AnnexureeIII.aspx.designer.cs">
+      <DependentUpon>AnnexureeIII.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\ResetUserPassword.aspx.cs">
+      <DependentUpon>ResetUserPassword.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\ResetUserPassword.aspx.designer.cs">
+      <DependentUpon>ResetUserPassword.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\Abstractofhabitationsocialstatus.aspx.cs">
+      <DependentUpon>Abstractofhabitationsocialstatus.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\Abstractofhabitationsocialstatus.aspx.designer.cs">
+      <DependentUpon>Abstractofhabitationsocialstatus.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\AbstractofhabitationsocialstatusBenificaryEdit.aspx.cs">
+      <DependentUpon>AbstractofhabitationsocialstatusBenificaryEdit.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\AbstractofhabitationsocialstatusBenificaryEdit.aspx.designer.cs">
+      <DependentUpon>AbstractofhabitationsocialstatusBenificaryEdit.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\AbstractofhabitationsocialstatusLatest.aspx.cs">
+      <DependentUpon>AbstractofhabitationsocialstatusLatest.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\AbstractofhabitationsocialstatusLatest.aspx.designer.cs">
+      <DependentUpon>AbstractofhabitationsocialstatusLatest.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\Clusterchange.aspx.cs">
+      <DependentUpon>Clusterchange.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\Clusterchange.aspx.designer.cs">
+      <DependentUpon>Clusterchange.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\ClusterWise_Master_HouseholdData.aspx.cs">
+      <DependentUpon>ClusterWise_Master_HouseholdData.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\ClusterWise_Master_HouseholdData.aspx.designer.cs">
+      <DependentUpon>ClusterWise_Master_HouseholdData.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\Costestimatesforaminities.aspx.cs">
+      <DependentUpon>Costestimatesforaminities.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\Costestimatesforaminities.aspx.designer.cs">
+      <DependentUpon>Costestimatesforaminities.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\Costestimates_T3T4.aspx.cs">
+      <DependentUpon>Costestimates_T3T4.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\Costestimates_T3T4.aspx.designer.cs">
+      <DependentUpon>Costestimates_T3T4.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\DataReceivedfromMobileApplication.aspx.cs">
+      <DependentUpon>DataReceivedfromMobileApplication.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\DataReceivedfromMobileApplication.aspx.designer.cs">
+      <DependentUpon>DataReceivedfromMobileApplication.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\DownloadSchemaproforma.aspx.cs">
+      <DependentUpon>DownloadSchemaproforma.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\DownloadSchemaproforma.aspx.designer.cs">
+      <DependentUpon>DownloadSchemaproforma.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\EditFamilyRelations.aspx.cs">
+      <DependentUpon>EditFamilyRelations.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\EditFamilyRelations.aspx.designer.cs">
+      <DependentUpon>EditFamilyRelations.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\eSignConcept.aspx.cs">
+      <DependentUpon>eSignConcept.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\eSignConcept.aspx.designer.cs">
+      <DependentUpon>eSignConcept.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\GSWS_Master_Data.aspx.cs">
+      <DependentUpon>GSWS_Master_Data.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\GSWS_Master_Data.aspx.designer.cs">
+      <DependentUpon>GSWS_Master_Data.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\HabitationClusterWiseReport.aspx.cs">
+      <DependentUpon>HabitationClusterWiseReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\HabitationClusterWiseReport.aspx.designer.cs">
+      <DependentUpon>HabitationClusterWiseReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\HabitationWiseReport.aspx.cs">
+      <DependentUpon>HabitationWiseReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\HabitationWiseReport.aspx.designer.cs">
+      <DependentUpon>HabitationWiseReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\HhsApprovedBenficiary.aspx.cs">
+      <DependentUpon>HhsApprovedBenficiary.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\HhsApprovedBenficiary.aspx.designer.cs">
+      <DependentUpon>HhsApprovedBenficiary.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\HHSfamilyConformation.aspx.cs">
+      <DependentUpon>HHSfamilyConformation.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\HHSfamilyConformation.aspx.designer.cs">
+      <DependentUpon>HHSfamilyConformation.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\HHS_Conformation.aspx.cs">
+      <DependentUpon>HHS_Conformation.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\HHS_Conformation.aspx.designer.cs">
+      <DependentUpon>HHS_Conformation.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\IntegrationHabitation.aspx.cs">
+      <DependentUpon>IntegrationHabitation.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\IntegrationHabitation.aspx.designer.cs">
+      <DependentUpon>IntegrationHabitation.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\IntegrationTestonDocuments.aspx.cs">
+      <DependentUpon>IntegrationTestonDocuments.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\IntegrationTestonDocuments.aspx.designer.cs">
+      <DependentUpon>IntegrationTestonDocuments.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\IntegrationwithAmaravathi.aspx.cs">
+      <DependentUpon>IntegrationwithAmaravathi.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\IntegrationwithAmaravathi.aspx.designer.cs">
+      <DependentUpon>IntegrationwithAmaravathi.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\IntegrationwithAmaravatiCattle.aspx.cs">
+      <DependentUpon>IntegrationwithAmaravatiCattle.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\IntegrationwithAmaravatiCattle.aspx.designer.cs">
+      <DependentUpon>IntegrationwithAmaravatiCattle.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\Menu_Options_Add.aspx.cs">
+      <DependentUpon>Menu_Options_Add.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\Menu_Options_Add.aspx.designer.cs">
+      <DependentUpon>Menu_Options_Add.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\MROConfirmation.aspx.cs">
+      <DependentUpon>MROConfirmation.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\MROConfirmation.aspx.designer.cs">
+      <DependentUpon>MROConfirmation.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\OldAminities.aspx.cs">
+      <DependentUpon>OldAminities.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\OldAminities.aspx.designer.cs">
+      <DependentUpon>OldAminities.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\Polavaram_Data_Search.aspx.cs">
+      <DependentUpon>Polavaram_Data_Search.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\Polavaram_Data_Search.aspx.designer.cs">
+      <DependentUpon>Polavaram_Data_Search.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\Polavaram_HHSID_InterRelationship.aspx.cs">
+      <DependentUpon>Polavaram_HHSID_InterRelationship.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\Polavaram_HHSID_InterRelationship.aspx.designer.cs">
+      <DependentUpon>Polavaram_HHSID_InterRelationship.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\Polavaram_MasterData_ByHHSID.aspx.cs">
+      <DependentUpon>Polavaram_MasterData_ByHHSID.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\Polavaram_MasterData_ByHHSID.aspx.designer.cs">
+      <DependentUpon>Polavaram_MasterData_ByHHSID.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\Polavaram_MasterData_DeleteRollback_ByHHSID.aspx.cs">
+      <DependentUpon>Polavaram_MasterData_DeleteRollback_ByHHSID.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\Polavaram_MasterData_DeleteRollback_ByHHSID.aspx.designer.cs">
+      <DependentUpon>Polavaram_MasterData_DeleteRollback_ByHHSID.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\PrintNew.aspx.cs">
+      <DependentUpon>PrintNew.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\PrintNew.aspx.designer.cs">
+      <DependentUpon>PrintNew.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\PrintTables.aspx.cs">
+      <DependentUpon>PrintTables.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\PrintTables.aspx.designer.cs">
+      <DependentUpon>PrintTables.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\PrintWebform.aspx.cs">
+      <DependentUpon>PrintWebform.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\PrintWebform.aspx.designer.cs">
+      <DependentUpon>PrintWebform.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\PSDashboard.aspx.cs">
+      <DependentUpon>PSDashboard.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\PSDashboard.aspx.designer.cs">
+      <DependentUpon>PSDashboard.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\PS_HabitationEdit.aspx.cs">
+      <DependentUpon>PS_HabitationEdit.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\PS_HabitationEdit.aspx.designer.cs">
+      <DependentUpon>PS_HabitationEdit.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\Secretariat_Village_List.aspx.cs">
+      <DependentUpon>Secretariat_Village_List.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\Secretariat_Village_List.aspx.designer.cs">
+      <DependentUpon>Secretariat_Village_List.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\Remarkssubmission.aspx.cs">
+      <DependentUpon>Remarkssubmission.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\Remarkssubmission.aspx.designer.cs">
+      <DependentUpon>Remarkssubmission.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\RROView.aspx.cs">
+      <DependentUpon>RROView.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\RROView.aspx.designer.cs">
+      <DependentUpon>RROView.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\RRO_List.aspx.cs">
+      <DependentUpon>RRO_List.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\RRO_List.aspx.designer.cs">
+      <DependentUpon>RRO_List.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\RRO_Viewfamily.aspx.cs">
+      <DependentUpon>RRO_Viewfamily.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\RRO_Viewfamily.aspx.designer.cs">
+      <DependentUpon>RRO_Viewfamily.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\RRPackageDOC.aspx.cs">
+      <DependentUpon>RRPackageDOC.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\RRPackageDOC.aspx.designer.cs">
+      <DependentUpon>RRPackageDOC.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\SaveAminities.aspx.cs">
+      <DependentUpon>SaveAminities.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\SaveAminities.aspx.designer.cs">
+      <DependentUpon>SaveAminities.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\sesHHDetailsView.aspx.cs">
+      <DependentUpon>sesHHDetailsView.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\sesHHDetailsView.aspx.designer.cs">
+      <DependentUpon>sesHHDetailsView.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\sesview.aspx.cs">
+      <DependentUpon>sesview.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\sesview.aspx.designer.cs">
+      <DependentUpon>sesview.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\Ses_Survey_Ticket_Create.aspx.cs">
+      <DependentUpon>Ses_Survey_Ticket_Create.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\Ses_Survey_Ticket_Create.aspx.designer.cs">
+      <DependentUpon>Ses_Survey_Ticket_Create.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\Ses_Survey_Ticket_Update.aspx.cs">
+      <DependentUpon>Ses_Survey_Ticket_Update.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\Ses_Survey_Ticket_Update.aspx.designer.cs">
+      <DependentUpon>Ses_Survey_Ticket_Update.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\signDoc.aspx.cs">
+      <DependentUpon>signDoc.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\signDoc.aspx.designer.cs">
+      <DependentUpon>signDoc.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\TableIV.aspx.cs">
+      <DependentUpon>TableIV.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\TableIV.aspx.designer.cs">
+      <DependentUpon>TableIV.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\TestFamilyConfirmation.aspx.cs">
+      <DependentUpon>TestFamilyConfirmation.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\TestFamilyConfirmation.aspx.designer.cs">
+      <DependentUpon>TestFamilyConfirmation.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\TimerDetails.aspx.cs">
+      <DependentUpon>TimerDetails.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\TimerDetails.aspx.designer.cs">
+      <DependentUpon>TimerDetails.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\UserLogin_Report.aspx.cs">
+      <DependentUpon>UserLogin_Report.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\UserLogin_Report.aspx.designer.cs">
+      <DependentUpon>UserLogin_Report.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\User_Status_Edit.aspx.cs">
+      <DependentUpon>User_Status_Edit.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\User_Status_Edit.aspx.designer.cs">
+      <DependentUpon>User_Status_Edit.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\viewandeditcattle.aspx.cs">
+      <DependentUpon>viewandeditcattle.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\viewandeditcattle.aspx.designer.cs">
+      <DependentUpon>viewandeditcattle.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\Webcam_Sample.aspx.cs">
+      <DependentUpon>Webcam_Sample.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\Webcam_Sample.aspx.designer.cs">
+      <DependentUpon>Webcam_Sample.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV2\WebFormTest.aspx.cs">
+      <DependentUpon>WebFormTest.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV2\WebFormTest.aspx.designer.cs">
+      <DependentUpon>WebFormTest.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\AbstractofhabitationsocialstatusBenificaryEdit_V3.aspx.cs">
+      <DependentUpon>AbstractofhabitationsocialstatusBenificaryEdit_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\AbstractofhabitationsocialstatusBenificaryEdit_V3.aspx.designer.cs">
+      <DependentUpon>AbstractofhabitationsocialstatusBenificaryEdit_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\AbstractofhabitationsocialstatusLatest_V3.aspx.cs">
+      <DependentUpon>AbstractofhabitationsocialstatusLatest_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\AbstractofhabitationsocialstatusLatest_V3.aspx.designer.cs">
+      <DependentUpon>AbstractofhabitationsocialstatusLatest_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\AbstractofhabitationsocialstatusNew_V3.aspx.cs">
+      <DependentUpon>AbstractofhabitationsocialstatusNew_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\AbstractofhabitationsocialstatusNew_V3.aspx.designer.cs">
+      <DependentUpon>AbstractofhabitationsocialstatusNew_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\Abstractofhabitationsocialstatus_V3.aspx.cs">
+      <DependentUpon>Abstractofhabitationsocialstatus_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\Abstractofhabitationsocialstatus_V3.aspx.designer.cs">
+      <DependentUpon>Abstractofhabitationsocialstatus_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\AddHHSMember.aspx.cs">
+      <DependentUpon>AddHHSMember.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\AddHHSMember.aspx.designer.cs">
+      <DependentUpon>AddHHSMember.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\AddHHSMember_GS.aspx.cs">
+      <DependentUpon>AddHHSMember_GS.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\AddHHSMember_GS.aspx.designer.cs">
+      <DependentUpon>AddHHSMember_GS.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\BrownDataDashboard.aspx.cs">
+      <DependentUpon>BrownDataDashboard.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\BrownDataDashboard.aspx.designer.cs">
+      <DependentUpon>BrownDataDashboard.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\Browndatadashboardhabitationwise.aspx.cs">
+      <DependentUpon>Browndatadashboardhabitationwise.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\Browndatadashboardhabitationwise.aspx.designer.cs">
+      <DependentUpon>Browndatadashboardhabitationwise.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\BrownDataDayWiseCount.aspx.cs">
+      <DependentUpon>BrownDataDayWiseCount.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\BrownDataDayWiseCount.aspx.designer.cs">
+      <DependentUpon>BrownDataDayWiseCount.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\BrownDataForRandRModule.aspx.cs">
+      <DependentUpon>BrownDataForRandRModule.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\BrownDataForRandRModule.aspx.designer.cs">
+      <DependentUpon>BrownDataForRandRModule.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\BrownDataForRandRModuleReport.aspx.cs">
+      <DependentUpon>BrownDataForRandRModuleReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\BrownDataForRandRModuleReport.aspx.designer.cs">
+      <DependentUpon>BrownDataForRandRModuleReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\BrownDataReport.aspx.cs">
+      <DependentUpon>BrownDataReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\BrownDataReport.aspx.designer.cs">
+      <DependentUpon>BrownDataReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\ClusterWise_Master_HouseholdData_V3.aspx.cs">
+      <DependentUpon>ClusterWise_Master_HouseholdData_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\ClusterWise_Master_HouseholdData_V3.aspx.designer.cs">
+      <DependentUpon>ClusterWise_Master_HouseholdData_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\Cluster_Details_Report.aspx.cs">
+      <DependentUpon>Cluster_Details_Report.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\Cluster_Details_Report.aspx.designer.cs">
+      <DependentUpon>Cluster_Details_Report.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\Costestimatesforaminities_V3.aspx.cs">
+      <DependentUpon>Costestimatesforaminities_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\Costestimatesforaminities_V3.aspx.designer.cs">
+      <DependentUpon>Costestimatesforaminities_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\Costestimates_T3T4_V3.aspx.cs">
+      <DependentUpon>Costestimates_T3T4_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\Costestimates_T3T4_V3.aspx.designer.cs">
+      <DependentUpon>Costestimates_T3T4_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\DashBoard_Report.aspx.cs">
+      <DependentUpon>DashBoard_Report.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\DashBoard_Report.aspx.designer.cs">
+      <DependentUpon>DashBoard_Report.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\DataReceivedfromMobileApplication_V3.aspx.cs">
+      <DependentUpon>DataReceivedfromMobileApplication_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\DataReceivedfromMobileApplication_V3.aspx.designer.cs">
+      <DependentUpon>DataReceivedfromMobileApplication_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\DocumentsExceptionRpt.aspx.cs">
+      <DependentUpon>DocumentsExceptionRpt.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\DocumentsExceptionRpt.aspx.designer.cs">
+      <DependentUpon>DocumentsExceptionRpt.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\DownloadSchemaproforma_V3.aspx.cs">
+      <DependentUpon>DownloadSchemaproforma_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\DownloadSchemaproforma_V3.aspx.designer.cs">
+      <DependentUpon>DownloadSchemaproforma_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\DTSchemeApproval.aspx.cs">
+      <DependentUpon>DTSchemeApproval.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\DTSchemeApproval.aspx.designer.cs">
+      <DependentUpon>DTSchemeApproval.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\EditFamilyRelations_V3.aspx.cs">
+      <DependentUpon>EditFamilyRelations_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\EditFamilyRelations_V3.aspx.designer.cs">
+      <DependentUpon>EditFamilyRelations_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\EditPDFHeadDetails.aspx.cs">
+      <DependentUpon>EditPDFHeadDetails.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\EditPDFHeadDetails.aspx.designer.cs">
+      <DependentUpon>EditPDFHeadDetails.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\eSignConcept_V3.aspx.cs">
+      <DependentUpon>eSignConcept_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\eSignConcept_V3.aspx.designer.cs">
+      <DependentUpon>eSignConcept_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\fetchfamilydetailsGS.aspx.cs">
+      <DependentUpon>fetchfamilydetailsGS.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\fetchfamilydetailsGS.aspx.designer.cs">
+      <DependentUpon>fetchfamilydetailsGS.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\FormXEntry.aspx.cs">
+      <DependentUpon>FormXEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\FormXEntry.aspx.designer.cs">
+      <DependentUpon>FormXEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\FormXProfarmaGenaration.aspx.cs">
+      <DependentUpon>FormXProfarmaGenaration.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\FormXProfarmaGenaration.aspx.designer.cs">
+      <DependentUpon>FormXProfarmaGenaration.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\FormXProfarmaGenarationold.aspx.cs">
+      <DependentUpon>FormXProfarmaGenarationold.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\FormXProfarmaGenarationold.aspx.designer.cs">
+      <DependentUpon>FormXProfarmaGenarationold.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\GSWS_Master_Data_V3.aspx.cs">
+      <DependentUpon>GSWS_Master_Data_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\GSWS_Master_Data_V3.aspx.designer.cs">
+      <DependentUpon>GSWS_Master_Data_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\HabitationClusterWiseReport_V3.aspx.cs">
+      <DependentUpon>HabitationClusterWiseReport_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\HabitationClusterWiseReport_V3.aspx.designer.cs">
+      <DependentUpon>HabitationClusterWiseReport_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\HabitationMasterReport.aspx.cs">
+      <DependentUpon>HabitationMasterReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\HabitationMasterReport.aspx.designer.cs">
+      <DependentUpon>HabitationMasterReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\HabitationWiseReport_V3.aspx.cs">
+      <DependentUpon>HabitationWiseReport_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\HabitationWiseReport_V3.aspx.designer.cs">
+      <DependentUpon>HabitationWiseReport_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\HhsApprovedBenficiary_V3.aspx.cs">
+      <DependentUpon>HhsApprovedBenficiary_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\HhsApprovedBenficiary_V3.aspx.designer.cs">
+      <DependentUpon>HhsApprovedBenficiary_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\HHSfamilyConformation_V3.aspx.cs">
+      <DependentUpon>HHSfamilyConformation_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\HHSfamilyConformation_V3.aspx.designer.cs">
+      <DependentUpon>HHSfamilyConformation_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\HHSpetitionInvitation.aspx.cs">
+      <DependentUpon>HHSpetitionInvitation.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\HHSpetitionInvitation.aspx.designer.cs">
+      <DependentUpon>HHSpetitionInvitation.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\HHSpetitionReport.aspx.cs">
+      <DependentUpon>HHSpetitionReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\HHSpetitionReport.aspx.designer.cs">
+      <DependentUpon>HHSpetitionReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\HHS_Conformation_V3.aspx.cs">
+      <DependentUpon>HHS_Conformation_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\HHS_Conformation_V3.aspx.designer.cs">
+      <DependentUpon>HHS_Conformation_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\Hourly_Report.aspx.cs">
+      <DependentUpon>Hourly_Report.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\Hourly_Report.aspx.designer.cs">
+      <DependentUpon>Hourly_Report.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\InEligiblePDFReport.aspx.cs">
+      <DependentUpon>InEligiblePDFReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\InEligiblePDFReport.aspx.designer.cs">
+      <DependentUpon>InEligiblePDFReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\InEligiblePDFRptTest.aspx.cs">
+      <DependentUpon>InEligiblePDFRptTest.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\InEligiblePDFRptTest.aspx.designer.cs">
+      <DependentUpon>InEligiblePDFRptTest.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\IntegrationHabitation_V3.aspx.cs">
+      <DependentUpon>IntegrationHabitation_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\IntegrationHabitation_V3.aspx.designer.cs">
+      <DependentUpon>IntegrationHabitation_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\IntegrationTestonDocuments_V3.aspx.cs">
+      <DependentUpon>IntegrationTestonDocuments_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\IntegrationTestonDocuments_V3.aspx.designer.cs">
+      <DependentUpon>IntegrationTestonDocuments_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\IntegrationwithAmaravathi_V3.aspx.cs">
+      <DependentUpon>IntegrationwithAmaravathi_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\IntegrationwithAmaravathi_V3.aspx.designer.cs">
+      <DependentUpon>IntegrationwithAmaravathi_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\IntegrationwithAmaravatiCattle_V3.aspx.cs">
+      <DependentUpon>IntegrationwithAmaravatiCattle_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\IntegrationwithAmaravatiCattle_V3.aspx.designer.cs">
+      <DependentUpon>IntegrationwithAmaravatiCattle_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\LandRequirementForRR.aspx.cs">
+      <DependentUpon>LandRequirementForRR.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\LandRequirementForRR.aspx.designer.cs">
+      <DependentUpon>LandRequirementForRR.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\LAO_TreeStructures_Abstract_Report.aspx.cs">
+      <DependentUpon>LAO_TreeStructures_Abstract_Report.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\LAO_TreeStructures_Abstract_Report.aspx.designer.cs">
+      <DependentUpon>LAO_TreeStructures_Abstract_Report.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\Menu_Options_Add_V3.aspx.cs">
+      <DependentUpon>Menu_Options_Add_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\Menu_Options_Add_V3.aspx.designer.cs">
+      <DependentUpon>Menu_Options_Add_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\Monitoring.aspx.cs">
+      <DependentUpon>Monitoring.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\Monitoring.aspx.designer.cs">
+      <DependentUpon>Monitoring.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\MROConfirmation_V3.aspx.cs">
+      <DependentUpon>MROConfirmation_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\MROConfirmation_V3.aspx.designer.cs">
+      <DependentUpon>MROConfirmation_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\Mro_List_V3.aspx.cs">
+      <DependentUpon>Mro_List_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\Mro_List_V3.aspx.designer.cs">
+      <DependentUpon>Mro_List_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\MRO_Viewfamily_V3.aspx.cs">
+      <DependentUpon>MRO_Viewfamily_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\MRO_Viewfamily_V3.aspx.designer.cs">
+      <DependentUpon>MRO_Viewfamily_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\OldAminities_V3.aspx.cs">
+      <DependentUpon>OldAminities_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\OldAminities_V3.aspx.designer.cs">
+      <DependentUpon>OldAminities_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\OldBrownDataDashboard.aspx.cs">
+      <DependentUpon>OldBrownDataDashboard.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\OldBrownDataDashboard.aspx.designer.cs">
+      <DependentUpon>OldBrownDataDashboard.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\OldBrownDataDashboardAwardeesList.aspx.cs">
+      <DependentUpon>OldBrownDataDashboardAwardeesList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\OldBrownDataDashboardAwardeesList.aspx.designer.cs">
+      <DependentUpon>OldBrownDataDashboardAwardeesList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\PADEO.aspx.cs">
+      <DependentUpon>PADEO.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\PADEO.aspx.designer.cs">
+      <DependentUpon>PADEO.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\PASchemeApproval.aspx.cs">
+      <DependentUpon>PASchemeApproval.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\PASchemeApproval.aspx.designer.cs">
+      <DependentUpon>PASchemeApproval.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\PA_BrownDataDashboard.aspx.cs">
+      <DependentUpon>PA_BrownDataDashboard.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\PA_BrownDataDashboard.aspx.designer.cs">
+      <DependentUpon>PA_BrownDataDashboard.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\PA_Browndatadashboardhabitationwise.aspx.cs">
+      <DependentUpon>PA_Browndatadashboardhabitationwise.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\PA_Browndatadashboardhabitationwise.aspx.designer.cs">
+      <DependentUpon>PA_Browndatadashboardhabitationwise.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\PA_BrownDataForRandRModule.aspx.cs">
+      <DependentUpon>PA_BrownDataForRandRModule.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\PA_BrownDataForRandRModule.aspx.designer.cs">
+      <DependentUpon>PA_BrownDataForRandRModule.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\PDFEligibilityReport.aspx.cs">
+      <DependentUpon>PDFEligibilityReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\PDFEligibilityReport.aspx.designer.cs">
+      <DependentUpon>PDFEligibilityReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\Polavaram_Data_Search_V3.aspx.cs">
+      <DependentUpon>Polavaram_Data_Search_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\Polavaram_Data_Search_V3.aspx.designer.cs">
+      <DependentUpon>Polavaram_Data_Search_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\Polavaram_HHSID_InterRelationship_V3.aspx.cs">
+      <DependentUpon>Polavaram_HHSID_InterRelationship_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\Polavaram_HHSID_InterRelationship_V3.aspx.designer.cs">
+      <DependentUpon>Polavaram_HHSID_InterRelationship_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\Polavaram_MasterData_ByHHSID_V3.aspx.cs">
+      <DependentUpon>Polavaram_MasterData_ByHHSID_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\Polavaram_MasterData_ByHHSID_V3.aspx.designer.cs">
+      <DependentUpon>Polavaram_MasterData_ByHHSID_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\Polavaram_MasterData_DeleteRollback_ByHHSID_V3.aspx.cs">
+      <DependentUpon>Polavaram_MasterData_DeleteRollback_ByHHSID_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\Polavaram_MasterData_DeleteRollback_ByHHSID_V3.aspx.designer.cs">
+      <DependentUpon>Polavaram_MasterData_DeleteRollback_ByHHSID_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\PrintNew_V3.aspx.cs">
+      <DependentUpon>PrintNew_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\PrintNew_V3.aspx.designer.cs">
+      <DependentUpon>PrintNew_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\PrintTables_V3.aspx.cs">
+      <DependentUpon>PrintTables_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\PrintTables_V3.aspx.designer.cs">
+      <DependentUpon>PrintTables_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\PrintWebform_V3.aspx.cs">
+      <DependentUpon>PrintWebform_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\PrintWebform_V3.aspx.designer.cs">
+      <DependentUpon>PrintWebform_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\PSWiseStatusReport_V3.aspx.cs">
+      <DependentUpon>PSWiseStatusReport_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\PSWiseStatusReport_V3.aspx.designer.cs">
+      <DependentUpon>PSWiseStatusReport_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\PS_HabitationEdit_V3.aspx.cs">
+      <DependentUpon>PS_HabitationEdit_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\PS_HabitationEdit_V3.aspx.designer.cs">
+      <DependentUpon>PS_HabitationEdit_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\PYS_Approve_NotForwardedReport.aspx.cs">
+      <DependentUpon>PYS_Approve_NotForwardedReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\PYS_Approve_NotForwardedReport.aspx.designer.cs">
+      <DependentUpon>PYS_Approve_NotForwardedReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\PYS_FAMILY_MEMBERS_DETAILS_EDIT.aspx.cs">
+      <DependentUpon>PYS_FAMILY_MEMBERS_DETAILS_EDIT.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\PYS_FAMILY_MEMBERS_DETAILS_EDIT.aspx.designer.cs">
+      <DependentUpon>PYS_FAMILY_MEMBERS_DETAILS_EDIT.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\PYS_FAMILY_MEMBERS_DETAILS_EDIT_NEW.aspx.cs">
+      <DependentUpon>PYS_FAMILY_MEMBERS_DETAILS_EDIT_NEW.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\PYS_FAMILY_MEMBERS_DETAILS_EDIT_NEW.aspx.designer.cs">
+      <DependentUpon>PYS_FAMILY_MEMBERS_DETAILS_EDIT_NEW.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\RandRSchemes.aspx.cs">
+      <DependentUpon>RandRSchemes.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\RandRSchemes.aspx.designer.cs">
+      <DependentUpon>RandRSchemes.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\Registered_DigitalTokens_Report_V3.aspx.cs">
+      <DependentUpon>Registered_DigitalTokens_Report_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\Registered_DigitalTokens_Report_V3.aspx.designer.cs">
+      <DependentUpon>Registered_DigitalTokens_Report_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\Remarkssubmission_V3.aspx.cs">
+      <DependentUpon>Remarkssubmission_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\Remarkssubmission_V3.aspx.designer.cs">
+      <DependentUpon>Remarkssubmission_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\ResetPassword_V3.aspx.cs">
+      <DependentUpon>ResetPassword_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\ResetPassword_V3.aspx.designer.cs">
+      <DependentUpon>ResetPassword_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\RRList.aspx.cs">
+      <DependentUpon>RRList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\RRList.aspx.designer.cs">
+      <DependentUpon>RRList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\RRlistnew.aspx.cs">
+      <DependentUpon>RRlistnew.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\RRlistnew.aspx.designer.cs">
+      <DependentUpon>RRlistnew.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\RRODEO.aspx.cs">
+      <DependentUpon>RRODEO.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\RRODEO.aspx.designer.cs">
+      <DependentUpon>RRODEO.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\RROfficerApproval.aspx.cs">
+      <DependentUpon>RROfficerApproval.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\RROfficerApproval.aspx.designer.cs">
+      <DependentUpon>RROfficerApproval.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\RROPdfEligibilityReport.aspx.cs">
+      <DependentUpon>RROPdfEligibilityReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\RROPdfEligibilityReport.aspx.designer.cs">
+      <DependentUpon>RROPdfEligibilityReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\RROSchemeApproval.aspx.cs">
+      <DependentUpon>RROSchemeApproval.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\RROSchemeApproval.aspx.designer.cs">
+      <DependentUpon>RROSchemeApproval.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\RROView_V3.aspx.cs">
+      <DependentUpon>RROView_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\RROView_V3.aspx.designer.cs">
+      <DependentUpon>RROView_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\RRO_Colony_Map_PDF.aspx.cs">
+      <DependentUpon>RRO_Colony_Map_PDF.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\RRO_Colony_Map_PDF.aspx.designer.cs">
+      <DependentUpon>RRO_Colony_Map_PDF.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\RRO_List_V3.aspx.cs">
+      <DependentUpon>RRO_List_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\RRO_List_V3.aspx.designer.cs">
+      <DependentUpon>RRO_List_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\RRO_Viewfamily_V3.aspx.cs">
+      <DependentUpon>RRO_Viewfamily_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\RRO_Viewfamily_V3.aspx.designer.cs">
+      <DependentUpon>RRO_Viewfamily_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\RRPackageDOC_V3.aspx.cs">
+      <DependentUpon>RRPackageDOC_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\RRPackageDOC_V3.aspx.designer.cs">
+      <DependentUpon>RRPackageDOC_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\SaveAminities_V3.aspx.cs">
+      <DependentUpon>SaveAminities_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\SaveAminities_V3.aspx.designer.cs">
+      <DependentUpon>SaveAminities_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\Secretariat_Village_List_V3.aspx.cs">
+      <DependentUpon>Secretariat_Village_List_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\Secretariat_Village_List_V3.aspx.designer.cs">
+      <DependentUpon>Secretariat_Village_List_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\SecSuptSchemeApproval.aspx.cs">
+      <DependentUpon>SecSuptSchemeApproval.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\SecSuptSchemeApproval.aspx.designer.cs">
+      <DependentUpon>SecSuptSchemeApproval.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\SesDataforRROficerRPT.aspx.cs">
+      <DependentUpon>SesDataforRROficerRPT.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\SesDataforRROficerRPT.aspx.designer.cs">
+      <DependentUpon>SesDataforRROficerRPT.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\SESFileUpload.ashx.cs">
+      <DependentUpon>SESFileUpload.ashx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\sesHHdetailsviewwithoutDS.aspx.cs">
+      <DependentUpon>sesHHdetailsviewwithoutDS.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\sesHHdetailsviewwithoutDS.aspx.designer.cs">
+      <DependentUpon>sesHHdetailsviewwithoutDS.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\sesHHDetailsView_V3.aspx.cs">
+      <DependentUpon>sesHHDetailsView_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\sesHHDetailsView_V3.aspx.designer.cs">
+      <DependentUpon>sesHHDetailsView_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\SesHHINDDetails_GS.aspx.cs">
+      <DependentUpon>SesHHINDDetails_GS.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\SesHHINDDetails_GS.aspx.designer.cs">
+      <DependentUpon>SesHHINDDetails_GS.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\SesTreesandStructuresDataRollback.aspx.cs">
+      <DependentUpon>SesTreesandStructuresDataRollback.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\SesTreesandStructuresDataRollback.aspx.designer.cs">
+      <DependentUpon>SesTreesandStructuresDataRollback.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\SESUnavailableDataEntry.aspx.cs">
+      <DependentUpon>SESUnavailableDataEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\SESUnavailableDataEntry.aspx.designer.cs">
+      <DependentUpon>SESUnavailableDataEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\SESUnavailableDataEntryRRO.aspx.cs">
+      <DependentUpon>SESUnavailableDataEntryRRO.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\SESUnavailableDataEntryRRO.aspx.designer.cs">
+      <DependentUpon>SESUnavailableDataEntryRRO.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\sesview_V3.aspx.cs">
+      <DependentUpon>sesview_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\sesview_V3.aspx.designer.cs">
+      <DependentUpon>sesview_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\Ses_HHS_Pending_Docs_Report.aspx.cs">
+      <DependentUpon>Ses_HHS_Pending_Docs_Report.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\Ses_HHS_Pending_Docs_Report.aspx.designer.cs">
+      <DependentUpon>Ses_HHS_Pending_Docs_Report.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\SES_LAO_RollBack.aspx.cs">
+      <DependentUpon>SES_LAO_RollBack.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\SES_LAO_RollBack.aspx.designer.cs">
+      <DependentUpon>SES_LAO_RollBack.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\SES_MasterData_ByHHSID_V3.aspx.cs">
+      <DependentUpon>SES_MasterData_ByHHSID_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\SES_MasterData_ByHHSID_V3.aspx.designer.cs">
+      <DependentUpon>SES_MasterData_ByHHSID_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\Ses_MasterData_RollBack.aspx.cs">
+      <DependentUpon>Ses_MasterData_RollBack.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\Ses_MasterData_RollBack.aspx.designer.cs">
+      <DependentUpon>Ses_MasterData_RollBack.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\SES_PYS_AbstractData_V3.aspx.cs">
+      <DependentUpon>SES_PYS_AbstractData_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\SES_PYS_AbstractData_V3.aspx.designer.cs">
+      <DependentUpon>SES_PYS_AbstractData_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\SES_PYS_FAMILY_MEMBERS_DETAILS_EDIT.aspx.cs">
+      <DependentUpon>SES_PYS_FAMILY_MEMBERS_DETAILS_EDIT.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\SES_PYS_FAMILY_MEMBERS_DETAILS_EDIT.aspx.designer.cs">
+      <DependentUpon>SES_PYS_FAMILY_MEMBERS_DETAILS_EDIT.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\SES_PYS_RemarksEdit.aspx.cs">
+      <DependentUpon>SES_PYS_RemarksEdit.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\SES_PYS_RemarksEdit.aspx.designer.cs">
+      <DependentUpon>SES_PYS_RemarksEdit.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\SES_Requested_Doc_Report.aspx.cs">
+      <DependentUpon>SES_Requested_Doc_Report.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\SES_Requested_Doc_Report.aspx.designer.cs">
+      <DependentUpon>SES_Requested_Doc_Report.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\SES_RRO_AbstractData_V3.aspx.cs">
+      <DependentUpon>SES_RRO_AbstractData_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\SES_RRO_AbstractData_V3.aspx.designer.cs">
+      <DependentUpon>SES_RRO_AbstractData_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\Ses_Survey_Ticket_Create_V3.aspx.cs">
+      <DependentUpon>Ses_Survey_Ticket_Create_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\Ses_Survey_Ticket_Create_V3.aspx.designer.cs">
+      <DependentUpon>Ses_Survey_Ticket_Create_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\Ses_Survey_Ticket_Update_V3.aspx.cs">
+      <DependentUpon>Ses_Survey_Ticket_Update_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\Ses_Survey_Ticket_Update_V3.aspx.designer.cs">
+      <DependentUpon>Ses_Survey_Ticket_Update_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\SES_TAH_AbstractData_V3.aspx.cs">
+      <DependentUpon>SES_TAH_AbstractData_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\SES_TAH_AbstractData_V3.aspx.designer.cs">
+      <DependentUpon>SES_TAH_AbstractData_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\SES_TAH_HouseHolds_Report.aspx.cs">
+      <DependentUpon>SES_TAH_HouseHolds_Report.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\SES_TAH_HouseHolds_Report.aspx.designer.cs">
+      <DependentUpon>SES_TAH_HouseHolds_Report.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\signDoc_V3.aspx.cs">
+      <DependentUpon>signDoc_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\signDoc_V3.aspx.designer.cs">
+      <DependentUpon>signDoc_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\TableSixEstimatesforRR.aspx.cs">
+      <DependentUpon>TableSixEstimatesforRR.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\TableSixEstimatesforRR.aspx.designer.cs">
+      <DependentUpon>TableSixEstimatesforRR.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\TAH_FamilyMembers_FileUploads.aspx.cs">
+      <DependentUpon>TAH_FamilyMembers_FileUploads.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\TAH_FamilyMembers_FileUploads.aspx.designer.cs">
+      <DependentUpon>TAH_FamilyMembers_FileUploads.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\TAH_PetitionReport_Approve.aspx.cs">
+      <DependentUpon>TAH_PetitionReport_Approve.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\TAH_PetitionReport_Approve.aspx.designer.cs">
+      <DependentUpon>TAH_PetitionReport_Approve.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\TAH_RRO_Cluster_Detailed_Report.aspx.cs">
+      <DependentUpon>TAH_RRO_Cluster_Detailed_Report.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\TAH_RRO_Cluster_Detailed_Report.aspx.designer.cs">
+      <DependentUpon>TAH_RRO_Cluster_Detailed_Report.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\UpdatePYSApprovedData.aspx.cs">
+      <DependentUpon>UpdatePYSApprovedData.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\UpdatePYSApprovedData.aspx.designer.cs">
+      <DependentUpon>UpdatePYSApprovedData.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\Uploadlayoutmap.aspx.cs">
+      <DependentUpon>Uploadlayoutmap.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\Uploadlayoutmap.aspx.designer.cs">
+      <DependentUpon>Uploadlayoutmap.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\UploadRandRSchemes.aspx.cs">
+      <DependentUpon>UploadRandRSchemes.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\UploadRandRSchemes.aspx.designer.cs">
+      <DependentUpon>UploadRandRSchemes.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\UserLogin_Report_V3.aspx.cs">
+      <DependentUpon>UserLogin_Report_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\UserLogin_Report_V3.aspx.designer.cs">
+      <DependentUpon>UserLogin_Report_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\User_Test.aspx.cs">
+      <DependentUpon>User_Test.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\User_Test.aspx.designer.cs">
+      <DependentUpon>User_Test.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\viewandeditcattle_V3.aspx.cs">
+      <DependentUpon>viewandeditcattle_V3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\viewandeditcattle_V3.aspx.designer.cs">
+      <DependentUpon>viewandeditcattle_V3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SesV3\XFormGenaration.aspx.cs">
+      <DependentUpon>XFormGenaration.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SesV3\XFormGenaration.aspx.designer.cs">
+      <DependentUpon>XFormGenaration.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SeS\Addrow.aspx.cs">
+      <DependentUpon>Addrow.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SeS\Addrow.aspx.designer.cs">
+      <DependentUpon>Addrow.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SeS\AmenitiesCostEstimate_TableVI.aspx.cs">
+      <DependentUpon>AmenitiesCostEstimate_TableVI.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SeS\AmenitiesCostEstimate_TableVI.aspx.designer.cs">
+      <DependentUpon>AmenitiesCostEstimate_TableVI.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SeS\AminitiesTable.aspx.cs">
+      <DependentUpon>AminitiesTable.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SeS\AminitiesTable.aspx.designer.cs">
+      <DependentUpon>AminitiesTable.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SeS\Family.aspx.cs">
+      <DependentUpon>Family.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SeS\Family.aspx.designer.cs">
+      <DependentUpon>Family.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SeS\Grid.aspx.cs">
+      <DependentUpon>Grid.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SeS\Grid.aspx.designer.cs">
+      <DependentUpon>Grid.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SeS\HHSfamilyConformation.aspx.cs">
+      <DependentUpon>HHSfamilyConformation.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SeS\HHSfamilyConformation.aspx.designer.cs">
+      <DependentUpon>HHSfamilyConformation.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SeS\jstable.aspx.cs">
+      <DependentUpon>jstable.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SeS\jstable.aspx.designer.cs">
+      <DependentUpon>jstable.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SeS\JTable.aspx.cs">
+      <DependentUpon>JTable.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SeS\JTable.aspx.designer.cs">
+      <DependentUpon>JTable.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SeS\Mro_List.aspx.cs">
+      <DependentUpon>Mro_List.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SeS\Mro_List.aspx.designer.cs">
+      <DependentUpon>Mro_List.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SeS\MRO_Viewfamily.aspx.cs">
+      <DependentUpon>MRO_Viewfamily.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SeS\MRO_Viewfamily.aspx.designer.cs">
+      <DependentUpon>MRO_Viewfamily.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SeS\NewT3T4.aspx.cs">
+      <DependentUpon>NewT3T4.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SeS\NewT3T4.aspx.designer.cs">
+      <DependentUpon>NewT3T4.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SeS\PrintForm.aspx.cs">
+      <DependentUpon>PrintForm.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SeS\PrintForm.aspx.designer.cs">
+      <DependentUpon>PrintForm.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SeS\R_R_Component_Table3.aspx.cs">
+      <DependentUpon>R_R_Component_Table3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SeS\R_R_Component_Table3.aspx.designer.cs">
+      <DependentUpon>R_R_Component_Table3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SeS\SesAdminCaliculation.aspx.cs">
+      <DependentUpon>SesAdminCaliculation.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SeS\SesAdminCaliculation.aspx.designer.cs">
+      <DependentUpon>SesAdminCaliculation.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SeS\Sesadminformat.aspx.cs">
+      <DependentUpon>Sesadminformat.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SeS\Sesadminformat.aspx.designer.cs">
+      <DependentUpon>Sesadminformat.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SeS\SESfileupload.ashx.cs">
+      <DependentUpon>SESfileupload.ashx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SeS\SesHHDetailsView.aspx.cs">
+      <DependentUpon>SesHHDetailsView.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SeS\SesHHDetailsView.aspx.designer.cs">
+      <DependentUpon>SesHHDetailsView.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SeS\SesSurveyDetails.aspx.cs">
+      <DependentUpon>SesSurveyDetails.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SeS\SesSurveyDetails.aspx.designer.cs">
+      <DependentUpon>SesSurveyDetails.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SeS\Ses_Familytagging.aspx.cs">
+      <DependentUpon>Ses_Familytagging.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SeS\Ses_Familytagging.aspx.designer.cs">
+      <DependentUpon>Ses_Familytagging.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SeS\Tables.aspx.cs">
+      <DependentUpon>Tables.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SeS\Tables.aspx.designer.cs">
+      <DependentUpon>Tables.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SeS\TempDataTable.aspx.cs">
+      <DependentUpon>TempDataTable.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SeS\TempDataTable.aspx.designer.cs">
+      <DependentUpon>TempDataTable.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SeS\Test.aspx.cs">
+      <DependentUpon>Test.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SeS\Test.aspx.designer.cs">
+      <DependentUpon>Test.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SeS\Test1.aspx.cs">
+      <DependentUpon>Test1.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SeS\Test1.aspx.designer.cs">
+      <DependentUpon>Test1.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SeS\test2.aspx.cs">
+      <DependentUpon>test2.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SeS\test2.aspx.designer.cs">
+      <DependentUpon>test2.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SeS\TestDrag.aspx.cs">
+      <DependentUpon>TestDrag.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\SeS\TestDrag.aspx.designer.cs">
+      <DependentUpon>TestDrag.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SignService.asmx.cs">
+      <DependentUpon>SignService.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Views\TokenReg.aspx.cs">
+      <DependentUpon>TokenReg.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\TokenReg.aspx.designer.cs">
+      <DependentUpon>TokenReg.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\TokenValidation.aspx.cs">
+      <DependentUpon>TokenValidation.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\TokenValidation.aspx.designer.cs">
+      <DependentUpon>TokenValidation.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\TreesStructuresMobileData.aspx.cs">
+      <DependentUpon>TreesStructuresMobileData.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\TreesStructuresMobileData.aspx.designer.cs">
+      <DependentUpon>TreesStructuresMobileData.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\UserHome.aspx.cs">
+      <DependentUpon>UserHome.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\UserHome.aspx.designer.cs">
+      <DependentUpon>UserHome.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\UserManual.aspx.cs">
+      <DependentUpon>UserManual.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\UserManual.aspx.designer.cs">
+      <DependentUpon>UserManual.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\UserTokenRegistration.aspx.cs">
+      <DependentUpon>UserTokenRegistration.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\UserTokenRegistration.aspx.designer.cs">
+      <DependentUpon>UserTokenRegistration.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\UsrHome.aspx.cs">
+      <DependentUpon>UsrHome.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\UsrHome.aspx.designer.cs">
+      <DependentUpon>UsrHome.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\ValidatingToken.aspx.cs">
+      <DependentUpon>ValidatingToken.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\ValidatingToken.aspx.designer.cs">
+      <DependentUpon>ValidatingToken.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\ViewSESSurveyData.aspx.cs">
+      <DependentUpon>ViewSESSurveyData.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\ViewSESSurveyData.aspx.designer.cs">
+      <DependentUpon>ViewSESSurveyData.aspx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="assets\202211116538924_Apoorva.ttf" />
+    <Content Include="assets\assets\fonts\boxicons.eot" />
+    <Content Include="assets\assets\fonts\boxicons.ttf" />
+    <Content Include="assets\assets\fonts\boxicons.woff" />
+    <Content Include="assets\assets\fonts\digital-7.ttf" />
+    <Content Include="assets\assets\fonts\dripicons-v2.eot" />
+    <Content Include="assets\assets\fonts\dripicons-v2.ttf" />
+    <Content Include="assets\assets\fonts\dripicons-v2.woff" />
+    <Content Include="assets\assets\fonts\dripicons-v2d41d.eot" />
+    <Content Include="assets\assets\fonts\fa-brands-400.eot" />
+    <Content Include="assets\assets\fonts\fa-brands-400.ttf" />
+    <Content Include="assets\assets\fonts\fa-brands-400.woff" />
+    <Content Include="assets\assets\fonts\fa-brands-400d41d.eot" />
+    <Content Include="assets\assets\fonts\fa-regular-400.eot" />
+    <Content Include="assets\assets\fonts\fa-regular-400.ttf" />
+    <Content Include="assets\assets\fonts\fa-regular-400.woff" />
+    <Content Include="assets\assets\fonts\fa-regular-400d41d.eot" />
+    <Content Include="assets\assets\fonts\fa-solid-900.eot" />
+    <Content Include="assets\assets\fonts\fa-solid-900.ttf" />
+    <Content Include="assets\assets\fonts\fa-solid-900.woff" />
+    <Content Include="assets\assets\fonts\fa-solid-900d41d.eot" />
+    <Content Include="assets\assets\fonts\materialdesignicons-webfontd41d.eot" />
+    <Content Include="assets\assets\fonts\materialdesignicons-webfonte910.eot" />
+    <Content Include="assets\assets\fonts\materialdesignicons-webfonte910.ttf" />
+    <Content Include="assets\assets\fonts\materialdesignicons-webfonte910.woff" />
+    <Content Include="assets\assets\images\images - Shortcut.lnk" />
+    <Content Include="assets\DataTables.zip" />
+    <Content Include="assets\files\DPR.pdf" />
+    <Content Include="assets\font-awesome\font-awesome.css.map" />
+    <Content Include="assets\font-awesome\fontawesome-webfont.eot" />
+    <Content Include="assets\font-awesome\fontawesome-webfont.ttf" />
+    <Content Include="assets\font-awesome\fontawesome-webfont.woff" />
+    <Content Include="assets\font-awesome\fontawesome-webfont.woff2" />
+    <Content Include="assets\font-awesome\FontAwesome.otf" />
+    <Content Include="assets\fonts\DSDIGI.eot" />
+    <Content Include="assets\fonts\DSDIGI.ttf" />
+    <Content Include="assets\fonts\Flaticon.woff2" />
+    <Content Include="assets\fonts\font-awesome.css.map" />
+    <Content Include="assets\fonts\fontawesome-webfont.eot" />
+    <Content Include="assets\fonts\fontawesome-webfont.ttf" />
+    <Content Include="assets\fonts\fontawesome-webfont.woff" />
+    <Content Include="assets\fonts\fontawesome-webfont.woff2" />
+    <Content Include="assets\fonts\FontAwesome.otf" />
+    <Content Include="assets\fonts\free3of9.ttf" />
+    <Content Include="assets\images\logo1.psd" />
+    <Content Include="assets\images\poster1.psd" />
+    <Content Include="assets\images\slider.psd" />
+    <Content Include="assets\webfonts\fa-brands-400.woff2" />
+    <Content Include="assets\webfonts\fa-regular-400.woff2" />
+    <Content Include="assets\webfonts\fa-solid-900.woff2" />
+    <Content Include="Files\API_Structure.xlsx" />
+    <Content Include="Files\PN2023138009.pdf" />
+    <Content Include="Files\SignedDocument.pdf" />
+    <Content Include="Files\Signthedocument.pdf" />
+    <Content Include="fonts\glyphicons-halflings-regular.eot" />
+    <Content Include="fonts\glyphicons-halflings-regular.ttf" />
+    <Content Include="fonts\glyphicons-halflings-regular.woff" />
+    <None Include="packages.config" />
+    <Content Include="Plugins\fonts\fontawesome-webfont%28backup%29.woff" />
+    <Content Include="Plugins\fonts\fontawesome-webfont.eot" />
+    <Content Include="Plugins\fonts\fontawesome-webfont.ttf" />
+    <Content Include="Plugins\fonts\fontawesome-webfont.woff" />
+    <Content Include="Plugins\fonts\fontawesome-webfont.woff2" />
+    <Content Include="Plugins\fonts\FontAwesome.otf" />
+    <Content Include="Plugins\fonts\font\fontawesome-webfont.eot" />
+    <Content Include="Plugins\fonts\font\fontawesome-webfont.ttf" />
+    <Content Include="Plugins\fonts\font\fontawesome-webfont.woff" />
+    <Content Include="Plugins\fonts\font\fontawesome-webfont.woff2" />
+    <Content Include="Plugins\fonts\font\FontAwesome.otf" />
+    <Content Include="Plugins\fonts\font\glyphicons-halflings-regular.eot" />
+    <Content Include="Plugins\fonts\font\glyphicons-halflings-regular.ttf" />
+    <Content Include="Plugins\fonts\font\glyphicons-halflings-regular.woff" />
+    <Content Include="Plugins\fonts\font\glyphicons-halflings-regular.woff2" />
+    <Content Include="Plugins\fonts\glyphicons-halflings-regular.eot" />
+    <Content Include="Plugins\fonts\glyphicons-halflings-regular.ttf" />
+    <Content Include="Plugins\fonts\glyphicons-halflings-regular.woff" />
+    <Content Include="Plugins\fonts\glyphicons-halflings-regular.woff2" />
+    <Content Include="Plugins\fonts\Material-Design-Iconic-Font.eot" />
+    <Content Include="Plugins\fonts\Material-Design-Iconic-Font.ttf" />
+    <Content Include="Plugins\fonts\Material-Design-Iconic-Font.woff" />
+    <Content Include="Plugins\fonts\Material-Design-Iconic-Font.woff2" />
+    <Content Include="Plugins\fonts\poppins\Poppins-Black.ttf" />
+    <Content Include="Plugins\fonts\poppins\Poppins-BlackItalic.ttf" />
+    <Content Include="Plugins\fonts\poppins\Poppins-Bold.ttf" />
+    <Content Include="Plugins\fonts\poppins\Poppins-BoldItalic.ttf" />
+    <Content Include="Plugins\fonts\poppins\Poppins-ExtraBold.ttf" />
+    <Content Include="Plugins\fonts\poppins\Poppins-ExtraBoldItalic.ttf" />
+    <Content Include="Plugins\fonts\poppins\Poppins-ExtraLight.ttf" />
+    <Content Include="Plugins\fonts\poppins\Poppins-ExtraLightItalic.ttf" />
+    <Content Include="Plugins\fonts\poppins\Poppins-Italic.ttf" />
+    <Content Include="Plugins\fonts\poppins\Poppins-Light.ttf" />
+    <Content Include="Plugins\fonts\poppins\Poppins-LightItalic.ttf" />
+    <Content Include="Plugins\fonts\poppins\Poppins-Medium.ttf" />
+    <Content Include="Plugins\fonts\poppins\Poppins-MediumItalic.ttf" />
+    <Content Include="Plugins\fonts\poppins\Poppins-Regular.ttf" />
+    <Content Include="Plugins\fonts\poppins\Poppins-SemiBold.ttf" />
+    <Content Include="Plugins\fonts\poppins\Poppins-SemiBoldItalic.ttf" />
+    <Content Include="Plugins\fonts\poppins\Poppins-Thin.ttf" />
+    <Content Include="Plugins\fonts\poppins\Poppins-ThinItalic.ttf" />
+    <Content Include="Plugins\font\fontawesome-webfont%28backup%29.woff" />
+    <Content Include="Plugins\font\fontawesome-webfont.eot" />
+    <Content Include="Plugins\font\fontawesome-webfont.ttf" />
+    <Content Include="Plugins\font\fontawesome-webfont.woff" />
+    <Content Include="Plugins\font\fontawesome-webfont.woff%40v=3.2.1" />
+    <Content Include="Plugins\font\fontawesome-webfont.woff2" />
+    <Content Include="Plugins\font\FontAwesome.otf" />
+    <Content Include="Plugins\font\glyphicons-halflings-regular.eot" />
+    <Content Include="Plugins\font\glyphicons-halflings-regular.ttf" />
+    <Content Include="Plugins\font\glyphicons-halflings-regular.woff" />
+    <Content Include="Plugins\font\glyphicons-halflings-regular.woff2" />
+    <Content Include="Plugins\images\Run... - Shortcut.lnk" />
+    <Content Include="Plugins\inputmask\phone-codes\phone-be.json" />
+    <Content Include="Plugins\inputmask\phone-codes\phone-codes.json" />
+    <Content Include="Plugins\obj\Debug\APSHCLPMUWorking.csprojResolveAssemblyReference.cache" />
+    <Content Include="Plugins\obj\Debug\DesignTimeResolveAssemblyReferences.cache" />
+    <Content Include="Plugins\obj\Debug\DesignTimeResolveAssemblyReferencesInput.cache" />
+    <Content Include="Scripts\jquery-1.10.2.min.map" />
+    <Content Include="Views\HashPdfUpload.ashx" />
+    <Content Include="Views\SeS\SESfileupload.ashx" />
+    <Content Include="Views\APRR_PAPOLAVARAMMaster.Master" />
+    <Content Include="Views\SesV3\SESFileUpload.ashx" />
+    <Content Include="Views\PdfHandler.ashx" />
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Controller\" />
+    <Folder Include="dashboard\assets\css\" />
+    <Folder Include="dashboard\assets\fonts\" />
+    <Folder Include="dashboard\assets\images\users\" />
+    <Folder Include="dashboard\assets\js\pages\" />
+    <Folder Include="dashboard\assets\libs\%40chenfengyuan\datepicker\" />
+    <Folder Include="dashboard\assets\libs\%40curiosityx\bootstrap-session-timeout\" />
+    <Folder Include="dashboard\assets\libs\%40fullcalendar\bootstrap\" />
+    <Folder Include="dashboard\assets\libs\%40fullcalendar\core\" />
+    <Folder Include="dashboard\assets\libs\%40fullcalendar\daygrid\" />
+    <Folder Include="dashboard\assets\libs\%40fullcalendar\interaction\" />
+    <Folder Include="dashboard\assets\libs\%40fullcalendar\timegrid\" />
+    <Folder Include="dashboard\assets\libs\admin-resources\jquery.vectormap\maps\" />
+    <Folder Include="dashboard\assets\libs\admin-resources\rwd-table\" />
+    <Folder Include="dashboard\assets\libs\apexcharts\" />
+    <Folder Include="dashboard\assets\libs\Autocomplete\" />
+    <Folder Include="dashboard\assets\libs\bootstrap-datepicker\css\" />
+    <Folder Include="dashboard\assets\libs\bootstrap-datepicker\js\" />
+    <Folder Include="dashboard\assets\libs\bootstrap-editable\css\" />
+    <Folder Include="dashboard\assets\libs\bootstrap-editable\img\" />
+    <Folder Include="dashboard\assets\libs\bootstrap-editable\js\" />
+    <Folder Include="dashboard\assets\libs\bootstrap-maxlength\" />
+    <Folder Include="dashboard\assets\libs\bootstrap-rating\" />
+    <Folder Include="dashboard\assets\libs\bootstrap-timepicker\css\" />
+    <Folder Include="dashboard\assets\libs\bootstrap-timepicker\js\" />
+    <Folder Include="dashboard\assets\libs\bootstrap-touchspin\" />
+    <Folder Include="dashboard\assets\libs\bootstrap\js\" />
+    <Folder Include="dashboard\assets\libs\chart.js\" />
+    <Folder Include="dashboard\assets\libs\datatables.net-bs4\css\" />
+    <Folder Include="dashboard\assets\libs\datatables.net-bs4\js\" />
+    <Folder Include="dashboard\assets\libs\datatables.net-buttons-bs4\css\" />
+    <Folder Include="dashboard\assets\libs\datatables.net-buttons-bs4\js\" />
+    <Folder Include="dashboard\assets\libs\datatables.net-buttons\js\" />
+    <Folder Include="dashboard\assets\libs\datatables.net-responsive-bs4\css\" />
+    <Folder Include="dashboard\assets\libs\datatables.net-responsive-bs4\js\" />
+    <Folder Include="dashboard\assets\libs\datatables.net-responsive\js\" />
+    <Folder Include="dashboard\assets\libs\datatables.net\js\" />
+    <Folder Include="dashboard\assets\libs\dragula\" />
+    <Folder Include="dashboard\assets\libs\dropzone\min\" />
+    <Folder Include="dashboard\assets\libs\echarts\" />
+    <Folder Include="dashboard\assets\libs\flot-charts\" />
+    <Folder Include="dashboard\assets\libs\flot.curvedLines\" />
+    <Folder Include="dashboard\assets\libs\gmaps\" />
+    <Folder Include="dashboard\assets\libs\inputmask\min\" />
+    <Folder Include="dashboard\assets\libs\ion-rangeslider\css\" />
+    <Folder Include="dashboard\assets\libs\ion-rangeslider\js\" />
+    <Folder Include="dashboard\assets\libs\jquery-countdown\" />
+    <Folder Include="dashboard\assets\libs\jquery-knob\" />
+    <Folder Include="dashboard\assets\libs\jquery-sparkline\" />
+    <Folder Include="dashboard\assets\libs\jquery-steps\build\" />
+    <Folder Include="dashboard\assets\libs\jquery-ui-dist\" />
+    <Folder Include="dashboard\assets\libs\jquery-validation\" />
+    <Folder Include="dashboard\assets\libs\jquery.easing\" />
+    <Folder Include="dashboard\assets\libs\jquery.flot.tooltip\js\" />
+    <Folder Include="dashboard\assets\libs\jquery.repeater\" />
+    <Folder Include="dashboard\assets\libs\jquery\" />
+    <Folder Include="dashboard\assets\libs\jszip\" />
+    <Folder Include="dashboard\assets\libs\leaflet\images\" />
+    <Folder Include="dashboard\assets\libs\magnific-popup\" />
+    <Folder Include="dashboard\assets\libs\metismenu\" />
+    <Folder Include="dashboard\assets\libs\moment\min\" />
+    <Folder Include="dashboard\assets\libs\node-waves\" />
+    <Folder Include="dashboard\assets\libs\owl.carousel\assets\" />
+    <Folder Include="dashboard\assets\libs\parsleyjs\" />
+    <Folder Include="dashboard\assets\libs\pdfmake\build\" />
+    <Folder Include="dashboard\assets\libs\select2\css\" />
+    <Folder Include="dashboard\assets\libs\select2\js\" />
+    <Folder Include="dashboard\assets\libs\simplebar\" />
+    <Folder Include="dashboard\assets\libs\spectrum-colorpicker2\" />
+    <Folder Include="dashboard\assets\libs\sweetalert2\" />
+    <Folder Include="dashboard\assets\libs\table-edits\build\" />
+    <Folder Include="dashboard\assets\libs\tinymce\" />
+    <Folder Include="dashboard\assets\libs\toastr\build\" />
+    <Folder Include="dashboard\assets\libs\tui-chart\maps\" />
+    <Folder Include="Files\Signthedocument_1.pdf\" />
+    <Folder Include="Models\" />
+    <Folder Include="obj\Release\Package\PackageTmp\Views\SesV2\" />
+    <Folder Include="obj\Release\Package\PackageTmp\Views\SesV3\" />
+    <Folder Include="Plugins\obj\Debug\TempPE\" />
+    <Folder Include="Resources\AppendixII\" />
+    <Folder Include="Resources\FormV\" />
+    <Folder Include="Views\EsignCipher\" />
+    <Folder Include="Views\SesV3\Images\" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BAL\BAL.csproj">
+      <Project>{0160D13A-7A56-4CFB-822A-ED2A08A736CD}</Project>
+      <Name>BAL</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DAL\DAL.csproj">
+      <Project>{4B34A931-9D8F-4D44-8171-F09ECB3E1688}</Project>
+      <Name>DAL</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Connected Services\" />
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <PropertyGroup>
+    <AutoGenerateBindingRedirects>false</AutoGenerateBindingRedirects>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>64638</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>https://localhost:44370/APRRPACK/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

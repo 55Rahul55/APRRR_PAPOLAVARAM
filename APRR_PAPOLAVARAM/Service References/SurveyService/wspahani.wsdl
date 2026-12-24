@@ -1,0 +1,3108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://localhost/uatwebland/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" targetNamespace="http://localhost/uatwebland/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://localhost/uatwebland/">
+      <s:element name="GetWebLandBankLoanDetails">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="Dcode" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="Mcode" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="Vcode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="uid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pwd" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetWebLandBankLoanDetailsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetWebLandBankLoanDetailsResult" type="tns:ArrayOfWebLandBank" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfWebLandBank">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="webLandBank" type="tns:webLandBank" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="webLandBank">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="VillCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="vill_name" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SurveyNo" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="KhataNo" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="KhataSrNo" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="RegNo" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="BankName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="BranchName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="LoanAcctNo" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="AcctName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="AcctFatherName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="PattadarName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="PatFatherName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="OccupantName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="OccFatherName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="TotalExtent" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CropName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CropSeason" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CropExtent" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="LoanAmount" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="LoanPurpose" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="TypeOfCharge" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="IntRate" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="DisbursedDate" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="DueDate" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SubsidyAmt" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SubsidyAgency" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="AadharNo" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ApprovedOn" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="EnteredOn" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="OcupantAadharNo" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SancationDate" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="OtherAgency" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="RepaymentSchedule" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="NoOfInstallment" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="MarketValue" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="RationCardNo" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="TermLoanPurpose" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="status" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="BranchCode" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GetPahaniDetailsAadharLatLong">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="Dcode" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="Mcode" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="VCode" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="year" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="uid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pwd" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetPahaniDetailsAadharLatLongResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetPahaniDetailsAadharLatLongResult" type="tns:ArrayOfPahaniAadharLatLong" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfPahaniAadharLatLong">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="pahaniAadharLatLong" type="tns:pahaniAadharLatLong" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="pahaniAadharLatLong">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="pSerialNo" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="pSurvey_no" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="pTotal_Extent" type="s:decimal" />
+          <s:element minOccurs="1" maxOccurs="1" name="pUncultivated_Land" type="s:decimal" />
+          <s:element minOccurs="1" maxOccurs="1" name="pCultivatable_Land" type="s:decimal" />
+          <s:element minOccurs="0" maxOccurs="1" name="pLand_Nature" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="pTax" type="s:decimal" />
+          <s:element minOccurs="0" maxOccurs="1" name="pLand_Classification" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="pWater_Resource" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="pAyakat_Extent" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="pKhata_Number" type="s:long" />
+          <s:element minOccurs="0" maxOccurs="1" name="pPattadar_Name" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="pOccupant_Name" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="pOccupant_Extent" type="s:decimal" />
+          <s:element minOccurs="0" maxOccurs="1" name="pEnjoyment_Nature" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="pTARHACODE" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="pTotalextent" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="pCR_TR_I_EXT" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="pcr_season" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="pMonthName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="pCRPNAME" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="pcr_sow_type" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="pwater_source_desc" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="pcr_1st_ext" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="pcr_2nd_3rd_ext" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="pcr_yield" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="pcr_vao_ri_rem" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="pcr_mro_rem" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="premarks" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="psingle_joint_occupant" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="pBase_Survey_No" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="pAadharNo" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="plongitude" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="platitude" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="pVillage_Name" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="pVillage_Code" type="s:decimal" />
+          <s:element minOccurs="0" maxOccurs="1" name="pfasali_year" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ppahani_year" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GetCurrentPahaniDetails">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="Dcode" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="Mcode" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="VCode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="sur_No" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="year" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="uid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pwd" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetCurrentPahaniDetailsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetCurrentPahaniDetailsResult" type="tns:ArrayOfPahani" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfPahani">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="pahani" type="tns:pahani" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="pahani">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="PreviousTranDesc" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="transactionid" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="pSerialNo" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="pSurvey_no" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="pTotal_Extent" type="s:decimal" />
+          <s:element minOccurs="1" maxOccurs="1" name="pUncultivated_Land" type="s:decimal" />
+          <s:element minOccurs="1" maxOccurs="1" name="pCultivatable_Land" type="s:decimal" />
+          <s:element minOccurs="0" maxOccurs="1" name="pLand_Nature" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="pTax" type="s:decimal" />
+          <s:element minOccurs="0" maxOccurs="1" name="pLand_Classification" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="pWater_Resource" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="pAyakat_Extent" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="pKhata_Number" type="s:long" />
+          <s:element minOccurs="0" maxOccurs="1" name="pPattadar_Name" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="pOccupant_Name" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="pOccupant_Extent" type="s:decimal" />
+          <s:element minOccurs="0" maxOccurs="1" name="pEnjoyment_Nature" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="pOccupant_Father_Name" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="pPattadar_Father_Name" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="pVillage_Name" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="pVillage_Code" type="s:decimal" />
+          <s:element minOccurs="0" maxOccurs="1" name="pDelete_Flag" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="pMutated_Date" type="s:dateTime" />
+          <s:element minOccurs="0" maxOccurs="1" name="pBase_Survey_No" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="pSignature" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="pSignatureChecked" type="s:boolean" />
+          <s:element minOccurs="0" maxOccurs="1" name="pLand_Extent_Units" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="pPassbook_Number" type="s:long" />
+          <s:element minOccurs="0" maxOccurs="1" name="AadharNo" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="fasali_year" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="pahani_year" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="pVerifiedBy" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Psellerdetails" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="poldsurveyno" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GetSurveyNumberDetails">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Dcode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Mcode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="VCode" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="year" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="userid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pwd" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetSurveyNumberDetailsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetSurveyNumberDetailsResult" type="tns:ArrayOfSurvey_No_str" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfSurvey_No_str">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="Survey_No_str" type="tns:Survey_No_str" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="Survey_No_str">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="dist_code" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="mand_code" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="vill_code" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="survey_No" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GetRORDetails">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="Dcode" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="Mcode" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="VCode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="KhataNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="uid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pwd" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetRORDetailsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetRORDetailsResult" type="tns:ArrayOfROR_Str" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfROR_Str">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="ROR_Str" type="tns:ROR_Str" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ROR_Str">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="pSerialNo" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="pSurvey_no" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="pTotal_Extent" type="s:decimal" />
+          <s:element minOccurs="1" maxOccurs="1" name="pUncultivated_Land" type="s:decimal" />
+          <s:element minOccurs="1" maxOccurs="1" name="pCultivatable_Land" type="s:decimal" />
+          <s:element minOccurs="0" maxOccurs="1" name="pLand_Nature" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="pTax" type="s:decimal" />
+          <s:element minOccurs="0" maxOccurs="1" name="pLand_Classification" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="pWater_Resource" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="pAyakat_Extent" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="pKhata_Number" type="s:long" />
+          <s:element minOccurs="0" maxOccurs="1" name="pPattadar_Name" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="pOccupant_Name" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="pOccupant_Extent" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="pEnjoyment_Nature" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="pOccupant_Father_Name" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="pPattadar_Father_Name" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="pVillage_Name" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="pVillage_Code" type="s:decimal" />
+          <s:element minOccurs="0" maxOccurs="1" name="pDelete_Flag" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="pMutated_Date" type="s:dateTime" />
+          <s:element minOccurs="0" maxOccurs="1" name="pBase_Survey_No" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="pSignature" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="pSignatureChecked" type="s:boolean" />
+          <s:element minOccurs="0" maxOccurs="1" name="pAcquiredReason" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="pLand_Extent_Units" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="pPassbook_Number" type="s:long" />
+          <s:element minOccurs="0" maxOccurs="1" name="Aadhar_no" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Col9" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Col10" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Col11" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Col12" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Col13" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Col14" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GetAADHARBasedLandDetails">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="fromDate" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="toDate" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Dcode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="userid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pwd" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAADHARBasedLandDetailsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetAADHARBasedLandDetailsResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetMutationStatusdetails">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Dcode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="MeesevaTransNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="uid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pwd" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetMutationStatusdetailsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetMutationStatusdetailsResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetRevokedSurveyNoInfo">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="villCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="fromDate" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="toDate" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="userid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pwd" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetRevokedSurveyNoInfoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetRevokedSurveyNoInfoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAdangalCorrectionsCountInfo">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="Dcode" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="Mcode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="uid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pwd" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAdangalCorrectionsCountInfoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetAdangalCorrectionsCountInfoResult" type="tns:ArrayOfCorrectionsInfo" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfCorrectionsInfo">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="CorrectionsInfo" type="tns:CorrectionsInfo" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="CorrectionsInfo">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="vill_code" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="vill_name" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="GSTotal" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="GSPending" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="GSApproved" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="GSRejected" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="MBTotal" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="MBPending" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="MBApproved" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="MBRejected" type="s:int" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GetAdangalCorrectionSummary">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="uid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pwd" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAdangalCorrectionSummaryResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetAdangalCorrectionSummaryResult" type="tns:AdangalCorrectionList" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="AdangalCorrectionList">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="AdangalCorrection" type="tns:ArrayOfAdangalCorrection" />
+          <s:element minOccurs="0" maxOccurs="1" name="ErrorCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ErrorDescription" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfAdangalCorrection">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="AdangalCorrection" nillable="true" type="tns:AdangalCorrection" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="AdangalCorrection">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="DistrictName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="DistrictCode" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="TodayTotal" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="CumilativeTotal" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="TodayApproved" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="CumilativeApproved" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="TodayRejected" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="CumilativeRejected" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="TodayPending" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="CumilativePending" type="s:int" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GetMIMBPetitions">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="uid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pwd" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetMIMBPetitionsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetMIMBPetitionsResult" type="tns:MIMBPetitionList" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="MIMBPetitionList">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="AdangalCorrection" type="tns:ArrayOfMIMBPetition" />
+          <s:element minOccurs="0" maxOccurs="1" name="ErrorCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ErrorDescription" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfMIMBPetition">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="MIMBPetition" nillable="true" type="tns:MIMBPetition" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="MIMBPetition">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="DistrictCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="DistrictName" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="MandalCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="MandalName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="VillageCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="VillageName" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="Received_Cumilative" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="Received_Today" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="Accepted_Cumilative" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="Accepted_Today" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="For_Survey_Today" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="For_Survey_Cumilative" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="For_Mutation_Today" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="For_Mutation_Cumilative" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="Rejected_Today" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="Rejected_Cumilative" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="Pending_Today" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="Pending_Cumilative" type="s:int" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GetMIMBPetitionsDistrict">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="uid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pwd" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="DistrctCode" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetMIMBPetitionsDistrictResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetMIMBPetitionsDistrictResult" type="tns:MIMBPetitionList" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetMIMBPetitionsDistrictRejectedReasons">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="uid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pwd" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="DistrctCode" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetMIMBPetitionsDistrictRejectedReasonsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetMIMBPetitionsDistrictRejectedReasonsResult" type="tns:MIMBPetitionRejectedList" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="MIMBPetitionRejectedList">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="AdangalCorrection" type="tns:ArrayOfMIMBPetitionRejected" />
+          <s:element minOccurs="0" maxOccurs="1" name="ErrorCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ErrorDescription" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfMIMBPetitionRejected">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="MIMBPetitionRejected" nillable="true" type="tns:MIMBPetitionRejected" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="MIMBPetitionRejected">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="RefNo" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Survey_no" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="total_exetent" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Cul_land" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Un_cul_land" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Land_nature" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Tax" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="classif_nature" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="water_source" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="khatano" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Pattadar_Name" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Occupant_Name" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Occupant_Extent" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Enjoyment_Nature" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="occupant_fname" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="pattadar_fname" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="vill_name" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Village_Code" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Tahsildar" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="tahsildarremarks" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="RDO_Status" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="AAdhar" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="id" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="correctiontype" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="correctionDesc" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="dist_name" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="mand_name" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GetMIMBPetitionsMandalRejectedReasons">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="uid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pwd" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="DistrctCode" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="MandCode" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetMIMBPetitionsMandalRejectedReasonsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetMIMBPetitionsMandalRejectedReasonsResult" type="tns:MIMBPetitionRejectedList" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetMIMBPetitionsVillageRejectedReasons">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="uid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pwd" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="DistrctCode" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="Mandcode" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="VillCode" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetMIMBPetitionsVillageRejectedReasonsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetMIMBPetitionsVillageRejectedReasonsResult" type="tns:MIMBPetitionRejectedList" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetMIMBPetitionsDistricts">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="uid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pwd" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetMIMBPetitionsDistrictsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetMIMBPetitionsDistrictsResult" type="tns:MIMBPetitionList" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetMIMBPetitionsMandals">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="uid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pwd" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="DistrctCode" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetMIMBPetitionsMandalsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetMIMBPetitionsMandalsResult" type="tns:MIMBPetitionList" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetMIMBPetitionsVillages">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="uid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pwd" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="DistrctCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="MandalCode" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetMIMBPetitionsVillagesResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetMIMBPetitionsVillagesResult" type="tns:MIMBPetitionList" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetMIMBPetitionsByApplNumber">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="uid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pwd" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="DistrctCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="VillageCode" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetMIMBPetitionsByApplNumberResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetMIMBPetitionsByApplNumberResult" type="tns:MIMBPetitionListVillage" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="MIMBPetitionListVillage">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="AdangalCorrection" type="tns:ArrayOfMIMBPetitionVillage" />
+          <s:element minOccurs="0" maxOccurs="1" name="ErrorCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ErrorDescription" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfMIMBPetitionVillage">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="MIMBPetitionVillage" nillable="true" type="tns:MIMBPetitionVillage" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="MIMBPetitionVillage">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="DistrictName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="MandalName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="VillageName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ApplicantName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="RefNo" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="khataNo" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SurveyNo" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Tahsildhar" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Reason" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ModifiedColumns" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CorrectionDescription" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GetCropImage">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="year" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="distcode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="mandalcode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="image" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="userid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pwd" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetCropImageResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetCropImageResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetBankFinancialYearTotals">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="uid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pwd" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="FinancialYear" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetBankFinancialYearTotalsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetBankFinancialYearTotalsResult" type="tns:BankFinancialYearTotals" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="BankFinancialYearTotals">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="AdangalCorrection" type="tns:ArrayOfBankTotals" />
+          <s:element minOccurs="0" maxOccurs="1" name="ErrorCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ErrorDescription" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfBankTotals">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="BankTotals" nillable="true" type="tns:BankTotals" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="BankTotals">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="Bankcode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="BankName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="BranchCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="BranchName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="DistCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="DistName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Mandcode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="MandName" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="NoofCharges" type="s:long" />
+          <s:element minOccurs="1" maxOccurs="1" name="amount" type="s:decimal" />
+          <s:element minOccurs="1" maxOccurs="1" name="NoofSurveynos" type="s:long" />
+          <s:element minOccurs="1" maxOccurs="1" name="NoofPattadars" type="s:long" />
+          <s:element minOccurs="1" maxOccurs="1" name="Extent" type="s:decimal" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GetBankFinancialYearTotalsWithMandals">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="uid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pwd" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="FinancialYear" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetBankFinancialYearTotalsWithMandalsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetBankFinancialYearTotalsWithMandalsResult" type="tns:BankFinancialYearTotals" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetBankFinancialYearTotalsWithParticularDistMandals">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="uid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pwd" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="FinancialYear" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="DistCode" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetBankFinancialYearTotalsWithParticularDistMandalsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetBankFinancialYearTotalsWithParticularDistMandalsResult" type="tns:BankFinancialYearTotals" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetBankFinancialYearTotalsWithParticularDistMandalBanks">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="uid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pwd" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="FinancialYear" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="DistCode" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="mandalcode" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetBankFinancialYearTotalsWithParticularDistMandalBanksResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetBankFinancialYearTotalsWithParticularDistMandalBanksResult" type="tns:BankFinancialYearTotals" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetBankFinancialYearTotalsWithParticularDistMandalBankBranches">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="uid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pwd" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="FinancialYear" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="DistCode" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="mandalcode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="bankcode" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetBankFinancialYearTotalsWithParticularDistMandalBankBranchesResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetBankFinancialYearTotalsWithParticularDistMandalBankBranchesResult" type="tns:BankFinancialYearTotals" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetBankFinancialYearTotalsWithLoanDetails">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="uid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pwd" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="FinancialYear" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="DistCode" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="mandalcode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="bankcode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="branchcode" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetBankFinancialYearTotalsWithLoanDetailsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetBankFinancialYearTotalsWithLoanDetailsResult" type="tns:LoanFinancialYearTotals" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="LoanFinancialYearTotals">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="AdangalCorrection" type="tns:ArrayOfLoanTotals" />
+          <s:element minOccurs="0" maxOccurs="1" name="ErrorCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ErrorDescription" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfLoanTotals">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="LoanTotals" nillable="true" type="tns:LoanTotals" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="LoanTotals">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="LoanAcctNo" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="AcctName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="AcctFatherName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="PattadarName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="PatFatherName" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="KhataNo" type="s:long" />
+          <s:element minOccurs="0" maxOccurs="1" name="SurveyNo" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="OccupantName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="OccFatherName" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="TotalExtent" type="s:decimal" />
+          <s:element minOccurs="0" maxOccurs="1" name="CropName" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="LoanAmount" type="s:decimal" />
+          <s:element minOccurs="0" maxOccurs="1" name="DisbursedDate" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="DueDate" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="BankCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="BankName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="BranchCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="BranchName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ApprovedOn" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="BranchDistcode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="BranchMandcode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="PatadarVillName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="PatadarMandName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="PatadarDistName" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GetDeemedMutation">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="distcode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="mandcode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="villcode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="status" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="uid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pwd" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetDeemedMutationResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetDeemedMutationResult" type="tns:ArrayOfDeemedDetails" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfDeemedDetails">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="DeemedDetails" nillable="true" type="tns:DeemedDetails" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="DeemedDetails">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="DistName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="DistCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="MandCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="MandName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="VillCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="VIllName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="DeemedApproval" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="DeemedRejected" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Totcnt" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Appl_no" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Appl_slno" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Appl_syno" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Status_type" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="status" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="CheckUser">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="dcode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="usrid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pwdhash" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CheckUserResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="CheckUserResult" type="s:boolean" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="InsertDetailsUser">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Usrid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="CaseId" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="PDFBytecode" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="InsertDetailsUserResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="InsertDetailsUserResult" type="s:boolean" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetRSRSAbstractDistricts">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="uid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pwd" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetRSRSAbstractDistrictsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetRSRSAbstractDistrictsResult" type="tns:RSRSAbstractList" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="RSRSAbstractList">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="AdangalCorrection" type="tns:ArrayOfRSRSAbstract" />
+          <s:element minOccurs="0" maxOccurs="1" name="ErrorCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ErrorDescription" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfRSRSAbstract">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="RSRSAbstract" nillable="true" type="tns:RSRSAbstract" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="RSRSAbstract">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="DistrictCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="DistrictName" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="MandalCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="MandalName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="VillageCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="VillageName" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="RSRS_Total" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="RSRS_Pending" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="RSRS_Approved" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="RSRS_Rejected" type="s:int" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GetRSRSAbstractMandals">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="uid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pwd" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="DistrctCode" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetRSRSAbstractMandalsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetRSRSAbstractMandalsResult" type="tns:RSRSAbstractList" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetRSRSAbstractVillages">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="uid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pwd" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="DistrctCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="MandalCode" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetRSRSAbstractVillagesResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetRSRSAbstractVillagesResult" type="tns:RSRSAbstractList" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetRSRSByApplNumber">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="uid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pwd" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="DistrctCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="VillageCode" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetRSRSByApplNumberResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetRSRSByApplNumberResult" type="tns:RSRSListVillage" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="RSRSListVillage">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="AdangalCorrection" type="tns:ArrayOfRSRSVillage" />
+          <s:element minOccurs="0" maxOccurs="1" name="ErrorCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ErrorDescription" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfRSRSVillage">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="RSRSVillage" nillable="true" type="tns:RSRSVillage" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="RSRSVillage">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="DistrictCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="DistrictName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="MandalCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="MandalName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="VillageCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="VillageName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ApplicantName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="RefNo" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="khataNo" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SurveyNo" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Tahsildhar" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Reason" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CorrectionDescription" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GetLECAbstractDistricts">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="uid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pwd" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="prooftenancy" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetLECAbstractDistrictsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetLECAbstractDistrictsResult" type="tns:LECAbstractList" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="LECAbstractList">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="AdangalCorrection" type="tns:ArrayOfLECAbstract" />
+          <s:element minOccurs="0" maxOccurs="1" name="ErrorCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ErrorDescription" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfLECAbstract">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="LECAbstract" nillable="true" type="tns:LECAbstract" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="LECAbstract">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="DistrictCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="DistrictName" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="MandalCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="MandalName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="BankCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="BankName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="BranchCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="BranchName" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="NoOfCharges" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="Amount" type="s:decimal" />
+          <s:element minOccurs="1" maxOccurs="1" name="NoOfSurveynos" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="NoOfPattadars" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="Extent" type="s:decimal" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GetLECAbstractMandals">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="uid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pwd" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="DistrctCode" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="prooftenancy" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetLECAbstractMandalsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetLECAbstractMandalsResult" type="tns:LECAbstractList" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetLECAbstractBanks">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="uid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pwd" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="DistrctCode" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="MandalCode" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="prooftenancy" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetLECAbstractBanksResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetLECAbstractBanksResult" type="tns:LECAbstractList" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetLECAbstractBranches">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="uid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pwd" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="DistrctCode" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="MandalCode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="bankcode" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="prooftenancy" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetLECAbstractBranchesResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetLECAbstractBranchesResult" type="tns:LECAbstractList" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetLECAbsrtacLoanDetails">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="uid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pwd" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="DistCode" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="mandalcode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="bankcode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="branchcode" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="prooftenancy" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetLECAbsrtacLoanDetailsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetLECAbsrtacLoanDetailsResult" type="tns:LoanFinancialYearTotals" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetETitleDeed">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="uid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pwd" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetETitleDeedResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetETitleDeedResult" type="tns:EtitleDeedLIst" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="EtitleDeedLIst">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="EtitleDeed" type="tns:ArrayOfEtitleDeed" />
+          <s:element minOccurs="0" maxOccurs="1" name="ErrorCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ErrorDescription" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfEtitleDeed">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="EtitleDeed" nillable="true" type="tns:EtitleDeed" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="EtitleDeed">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="DistrictCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="DistrictName" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="TotalETitleDeed" type="s:int" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="isVROUserIdExistsXML">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="Dcode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="VuserId" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Vpwd" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="uid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="upwd" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="isVROUserIdExistsXMLResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="isVROUserIdExistsXMLResult" type="tns:ArrayOfIsVROUserIdExistsXL" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfIsVROUserIdExistsXL">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="isVROUserIdExistsXL" type="tns:isVROUserIdExistsXL" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="isVROUserIdExistsXL">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="dist_name" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="mand_name" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="vill_name" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="user_name" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="usr_id" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Credentials" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GetLandHoldingsCount">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="DistCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="MandCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="VillCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="UserName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetLandHoldingsCountResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetLandHoldingsCountResult" type="tns:ArrayOfLandHoldings" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfLandHoldings">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="LandHoldings" nillable="true" type="tns:LandHoldings" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="LandHoldings">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="ErrorCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ErrorMessage" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SURVEYCOUNT" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="CheckUserLogin">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="DistCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="UserId" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="PasswordHash" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="UserName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CheckUserLoginResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="CheckUserLoginResult" type="tns:Login" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="Login">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="DistCensusCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="MandCensusCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Status" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Designation" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ErrorCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ErrorMessage" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GetLandDetailsRTG">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="fromDate" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="toDate" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Dcode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="uid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pwd" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetLandDetailsRTGResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetLandDetailsRTGResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CardGenerationAltDoc">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="distcode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="mandcode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="villagecode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="khatano" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="userid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pwd" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CardGenerationAltDocResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="CardGenerationAltDocResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CensusToWebland_code">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="DistCensuscode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="MandCensuscode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="VillCensuscode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="uid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pwd" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CensusToWebland_codeResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="CensusToWebland_codeResult" type="tns:ArrayOfCensusToWeblandcode" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfCensusToWeblandcode">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="CensusToWeblandcode" nillable="true" type="tns:CensusToWeblandcode" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="CensusToWeblandcode">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="Distcode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="mandalcode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="villagecode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="status" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="AppStatusDetails">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Distcode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Villcode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="applicationno" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="userid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pwd" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="AppStatusDetailsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="AppStatusDetailsResult" type="tns:ArrayOfApplicationStatusDetails" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfApplicationStatusDetails">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="ApplicationStatusDetails" nillable="true" type="tns:ApplicationStatusDetails" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ApplicationStatusDetails">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="ApplicationNo" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ApplicantName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SurveyNo" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ApplicationDate" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Form8Noticed" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="MutationApproved" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="PresentStatus" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="PbProceedingDate" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="PbPresentStatus" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="BulkUpdateByReqId">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="DistrictCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="RequestId" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="userid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pwd" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="BulkUpdateByReqIdResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="BulkUpdateByReqIdResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CardGenerationAltDoc_revised">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="distcode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="mandcode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="villagecode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="khatano" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="mobileno" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="userid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pwd" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CardGenerationAltDoc_revisedResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="CardGenerationAltDoc_revisedResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SadabainamaSROIndex">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="dcode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="villcode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="ApplNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="IndexStatus" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SadabainamaSROIndexResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="SadabainamaSROIndexResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Uidinfo">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="userid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="AaHash" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="UidinfoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="UidinfoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SmsOtp">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Mobile" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="otpvalue" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Userid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SmsOtpResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="SmsOtpResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="MeeSevaPhotoUpdation">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="distcode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="ApplNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="uid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pwd" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="MeeSevaPhotoUpdationResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="MeeSevaPhotoUpdationResult" type="tns:ArrayOfMeeSevaPhotoNUpdation" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfMeeSevaPhotoNUpdation">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="MeeSevaPhotoNUpdation" nillable="true" type="tns:MeeSevaPhotoNUpdation" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="MeeSevaPhotoNUpdation">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="SurveyNo" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Photo" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="status" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="MeeSevaMissingPhotoUpdationinWebland">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="distcode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="mandcode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="villcode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="ApplNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Appl_slno" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="photo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="uid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pwd" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="MeeSevaMissingPhotoUpdationinWeblandResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="MeeSevaMissingPhotoUpdationinWeblandResult" type="tns:ArrayOfMeeSevaMissingPhotoUpdation" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfMeeSevaMissingPhotoUpdation">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="MeeSevaMissingPhotoUpdation" nillable="true" type="tns:MeeSevaMissingPhotoUpdation" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="MeeSevaMissingPhotoUpdation">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="status" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="GetWebLandBankLoanDetailsSoapIn">
+    <wsdl:part name="parameters" element="tns:GetWebLandBankLoanDetails" />
+  </wsdl:message>
+  <wsdl:message name="GetWebLandBankLoanDetailsSoapOut">
+    <wsdl:part name="parameters" element="tns:GetWebLandBankLoanDetailsResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetPahaniDetailsAadharLatLongSoapIn">
+    <wsdl:part name="parameters" element="tns:GetPahaniDetailsAadharLatLong" />
+  </wsdl:message>
+  <wsdl:message name="GetPahaniDetailsAadharLatLongSoapOut">
+    <wsdl:part name="parameters" element="tns:GetPahaniDetailsAadharLatLongResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetCurrentPahaniDetailsSoapIn">
+    <wsdl:part name="parameters" element="tns:GetCurrentPahaniDetails" />
+  </wsdl:message>
+  <wsdl:message name="GetCurrentPahaniDetailsSoapOut">
+    <wsdl:part name="parameters" element="tns:GetCurrentPahaniDetailsResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetSurveyNumberDetailsSoapIn">
+    <wsdl:part name="parameters" element="tns:GetSurveyNumberDetails" />
+  </wsdl:message>
+  <wsdl:message name="GetSurveyNumberDetailsSoapOut">
+    <wsdl:part name="parameters" element="tns:GetSurveyNumberDetailsResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetRORDetailsSoapIn">
+    <wsdl:part name="parameters" element="tns:GetRORDetails" />
+  </wsdl:message>
+  <wsdl:message name="GetRORDetailsSoapOut">
+    <wsdl:part name="parameters" element="tns:GetRORDetailsResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetAADHARBasedLandDetailsSoapIn">
+    <wsdl:part name="parameters" element="tns:GetAADHARBasedLandDetails" />
+  </wsdl:message>
+  <wsdl:message name="GetAADHARBasedLandDetailsSoapOut">
+    <wsdl:part name="parameters" element="tns:GetAADHARBasedLandDetailsResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetMutationStatusdetailsSoapIn">
+    <wsdl:part name="parameters" element="tns:GetMutationStatusdetails" />
+  </wsdl:message>
+  <wsdl:message name="GetMutationStatusdetailsSoapOut">
+    <wsdl:part name="parameters" element="tns:GetMutationStatusdetailsResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetRevokedSurveyNoInfoSoapIn">
+    <wsdl:part name="parameters" element="tns:GetRevokedSurveyNoInfo" />
+  </wsdl:message>
+  <wsdl:message name="GetRevokedSurveyNoInfoSoapOut">
+    <wsdl:part name="parameters" element="tns:GetRevokedSurveyNoInfoResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetAdangalCorrectionsCountInfoSoapIn">
+    <wsdl:part name="parameters" element="tns:GetAdangalCorrectionsCountInfo" />
+  </wsdl:message>
+  <wsdl:message name="GetAdangalCorrectionsCountInfoSoapOut">
+    <wsdl:part name="parameters" element="tns:GetAdangalCorrectionsCountInfoResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetAdangalCorrectionSummarySoapIn">
+    <wsdl:part name="parameters" element="tns:GetAdangalCorrectionSummary" />
+  </wsdl:message>
+  <wsdl:message name="GetAdangalCorrectionSummarySoapOut">
+    <wsdl:part name="parameters" element="tns:GetAdangalCorrectionSummaryResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetMIMBPetitionsSoapIn">
+    <wsdl:part name="parameters" element="tns:GetMIMBPetitions" />
+  </wsdl:message>
+  <wsdl:message name="GetMIMBPetitionsSoapOut">
+    <wsdl:part name="parameters" element="tns:GetMIMBPetitionsResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetMIMBPetitionsDistrictSoapIn">
+    <wsdl:part name="parameters" element="tns:GetMIMBPetitionsDistrict" />
+  </wsdl:message>
+  <wsdl:message name="GetMIMBPetitionsDistrictSoapOut">
+    <wsdl:part name="parameters" element="tns:GetMIMBPetitionsDistrictResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetMIMBPetitionsDistrictRejectedReasonsSoapIn">
+    <wsdl:part name="parameters" element="tns:GetMIMBPetitionsDistrictRejectedReasons" />
+  </wsdl:message>
+  <wsdl:message name="GetMIMBPetitionsDistrictRejectedReasonsSoapOut">
+    <wsdl:part name="parameters" element="tns:GetMIMBPetitionsDistrictRejectedReasonsResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetMIMBPetitionsMandalRejectedReasonsSoapIn">
+    <wsdl:part name="parameters" element="tns:GetMIMBPetitionsMandalRejectedReasons" />
+  </wsdl:message>
+  <wsdl:message name="GetMIMBPetitionsMandalRejectedReasonsSoapOut">
+    <wsdl:part name="parameters" element="tns:GetMIMBPetitionsMandalRejectedReasonsResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetMIMBPetitionsVillageRejectedReasonsSoapIn">
+    <wsdl:part name="parameters" element="tns:GetMIMBPetitionsVillageRejectedReasons" />
+  </wsdl:message>
+  <wsdl:message name="GetMIMBPetitionsVillageRejectedReasonsSoapOut">
+    <wsdl:part name="parameters" element="tns:GetMIMBPetitionsVillageRejectedReasonsResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetMIMBPetitionsDistrictsSoapIn">
+    <wsdl:part name="parameters" element="tns:GetMIMBPetitionsDistricts" />
+  </wsdl:message>
+  <wsdl:message name="GetMIMBPetitionsDistrictsSoapOut">
+    <wsdl:part name="parameters" element="tns:GetMIMBPetitionsDistrictsResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetMIMBPetitionsMandalsSoapIn">
+    <wsdl:part name="parameters" element="tns:GetMIMBPetitionsMandals" />
+  </wsdl:message>
+  <wsdl:message name="GetMIMBPetitionsMandalsSoapOut">
+    <wsdl:part name="parameters" element="tns:GetMIMBPetitionsMandalsResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetMIMBPetitionsVillagesSoapIn">
+    <wsdl:part name="parameters" element="tns:GetMIMBPetitionsVillages" />
+  </wsdl:message>
+  <wsdl:message name="GetMIMBPetitionsVillagesSoapOut">
+    <wsdl:part name="parameters" element="tns:GetMIMBPetitionsVillagesResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetMIMBPetitionsByApplNumberSoapIn">
+    <wsdl:part name="parameters" element="tns:GetMIMBPetitionsByApplNumber" />
+  </wsdl:message>
+  <wsdl:message name="GetMIMBPetitionsByApplNumberSoapOut">
+    <wsdl:part name="parameters" element="tns:GetMIMBPetitionsByApplNumberResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetCropImageSoapIn">
+    <wsdl:part name="parameters" element="tns:GetCropImage" />
+  </wsdl:message>
+  <wsdl:message name="GetCropImageSoapOut">
+    <wsdl:part name="parameters" element="tns:GetCropImageResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetBankFinancialYearTotalsSoapIn">
+    <wsdl:part name="parameters" element="tns:GetBankFinancialYearTotals" />
+  </wsdl:message>
+  <wsdl:message name="GetBankFinancialYearTotalsSoapOut">
+    <wsdl:part name="parameters" element="tns:GetBankFinancialYearTotalsResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetBankFinancialYearTotalsWithMandalsSoapIn">
+    <wsdl:part name="parameters" element="tns:GetBankFinancialYearTotalsWithMandals" />
+  </wsdl:message>
+  <wsdl:message name="GetBankFinancialYearTotalsWithMandalsSoapOut">
+    <wsdl:part name="parameters" element="tns:GetBankFinancialYearTotalsWithMandalsResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetBankFinancialYearTotalsWithParticularDistMandalsSoapIn">
+    <wsdl:part name="parameters" element="tns:GetBankFinancialYearTotalsWithParticularDistMandals" />
+  </wsdl:message>
+  <wsdl:message name="GetBankFinancialYearTotalsWithParticularDistMandalsSoapOut">
+    <wsdl:part name="parameters" element="tns:GetBankFinancialYearTotalsWithParticularDistMandalsResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetBankFinancialYearTotalsWithParticularDistMandalBanksSoapIn">
+    <wsdl:part name="parameters" element="tns:GetBankFinancialYearTotalsWithParticularDistMandalBanks" />
+  </wsdl:message>
+  <wsdl:message name="GetBankFinancialYearTotalsWithParticularDistMandalBanksSoapOut">
+    <wsdl:part name="parameters" element="tns:GetBankFinancialYearTotalsWithParticularDistMandalBanksResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetBankFinancialYearTotalsWithParticularDistMandalBankBranchesSoapIn">
+    <wsdl:part name="parameters" element="tns:GetBankFinancialYearTotalsWithParticularDistMandalBankBranches" />
+  </wsdl:message>
+  <wsdl:message name="GetBankFinancialYearTotalsWithParticularDistMandalBankBranchesSoapOut">
+    <wsdl:part name="parameters" element="tns:GetBankFinancialYearTotalsWithParticularDistMandalBankBranchesResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetBankFinancialYearTotalsWithLoanDetailsSoapIn">
+    <wsdl:part name="parameters" element="tns:GetBankFinancialYearTotalsWithLoanDetails" />
+  </wsdl:message>
+  <wsdl:message name="GetBankFinancialYearTotalsWithLoanDetailsSoapOut">
+    <wsdl:part name="parameters" element="tns:GetBankFinancialYearTotalsWithLoanDetailsResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetDeemedMutationSoapIn">
+    <wsdl:part name="parameters" element="tns:GetDeemedMutation" />
+  </wsdl:message>
+  <wsdl:message name="GetDeemedMutationSoapOut">
+    <wsdl:part name="parameters" element="tns:GetDeemedMutationResponse" />
+  </wsdl:message>
+  <wsdl:message name="CheckUserSoapIn">
+    <wsdl:part name="parameters" element="tns:CheckUser" />
+  </wsdl:message>
+  <wsdl:message name="CheckUserSoapOut">
+    <wsdl:part name="parameters" element="tns:CheckUserResponse" />
+  </wsdl:message>
+  <wsdl:message name="InsertDetailsUserSoapIn">
+    <wsdl:part name="parameters" element="tns:InsertDetailsUser" />
+  </wsdl:message>
+  <wsdl:message name="InsertDetailsUserSoapOut">
+    <wsdl:part name="parameters" element="tns:InsertDetailsUserResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetRSRSAbstractDistrictsSoapIn">
+    <wsdl:part name="parameters" element="tns:GetRSRSAbstractDistricts" />
+  </wsdl:message>
+  <wsdl:message name="GetRSRSAbstractDistrictsSoapOut">
+    <wsdl:part name="parameters" element="tns:GetRSRSAbstractDistrictsResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetRSRSAbstractMandalsSoapIn">
+    <wsdl:part name="parameters" element="tns:GetRSRSAbstractMandals" />
+  </wsdl:message>
+  <wsdl:message name="GetRSRSAbstractMandalsSoapOut">
+    <wsdl:part name="parameters" element="tns:GetRSRSAbstractMandalsResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetRSRSAbstractVillagesSoapIn">
+    <wsdl:part name="parameters" element="tns:GetRSRSAbstractVillages" />
+  </wsdl:message>
+  <wsdl:message name="GetRSRSAbstractVillagesSoapOut">
+    <wsdl:part name="parameters" element="tns:GetRSRSAbstractVillagesResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetRSRSByApplNumberSoapIn">
+    <wsdl:part name="parameters" element="tns:GetRSRSByApplNumber" />
+  </wsdl:message>
+  <wsdl:message name="GetRSRSByApplNumberSoapOut">
+    <wsdl:part name="parameters" element="tns:GetRSRSByApplNumberResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetLECAbstractDistrictsSoapIn">
+    <wsdl:part name="parameters" element="tns:GetLECAbstractDistricts" />
+  </wsdl:message>
+  <wsdl:message name="GetLECAbstractDistrictsSoapOut">
+    <wsdl:part name="parameters" element="tns:GetLECAbstractDistrictsResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetLECAbstractMandalsSoapIn">
+    <wsdl:part name="parameters" element="tns:GetLECAbstractMandals" />
+  </wsdl:message>
+  <wsdl:message name="GetLECAbstractMandalsSoapOut">
+    <wsdl:part name="parameters" element="tns:GetLECAbstractMandalsResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetLECAbstractBanksSoapIn">
+    <wsdl:part name="parameters" element="tns:GetLECAbstractBanks" />
+  </wsdl:message>
+  <wsdl:message name="GetLECAbstractBanksSoapOut">
+    <wsdl:part name="parameters" element="tns:GetLECAbstractBanksResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetLECAbstractBranchesSoapIn">
+    <wsdl:part name="parameters" element="tns:GetLECAbstractBranches" />
+  </wsdl:message>
+  <wsdl:message name="GetLECAbstractBranchesSoapOut">
+    <wsdl:part name="parameters" element="tns:GetLECAbstractBranchesResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetLECAbsrtacLoanDetailsSoapIn">
+    <wsdl:part name="parameters" element="tns:GetLECAbsrtacLoanDetails" />
+  </wsdl:message>
+  <wsdl:message name="GetLECAbsrtacLoanDetailsSoapOut">
+    <wsdl:part name="parameters" element="tns:GetLECAbsrtacLoanDetailsResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetETitleDeedSoapIn">
+    <wsdl:part name="parameters" element="tns:GetETitleDeed" />
+  </wsdl:message>
+  <wsdl:message name="GetETitleDeedSoapOut">
+    <wsdl:part name="parameters" element="tns:GetETitleDeedResponse" />
+  </wsdl:message>
+  <wsdl:message name="isVROUserIdExistsXMLSoapIn">
+    <wsdl:part name="parameters" element="tns:isVROUserIdExistsXML" />
+  </wsdl:message>
+  <wsdl:message name="isVROUserIdExistsXMLSoapOut">
+    <wsdl:part name="parameters" element="tns:isVROUserIdExistsXMLResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetLandHoldingsCountSoapIn">
+    <wsdl:part name="parameters" element="tns:GetLandHoldingsCount" />
+  </wsdl:message>
+  <wsdl:message name="GetLandHoldingsCountSoapOut">
+    <wsdl:part name="parameters" element="tns:GetLandHoldingsCountResponse" />
+  </wsdl:message>
+  <wsdl:message name="CheckUserLoginSoapIn">
+    <wsdl:part name="parameters" element="tns:CheckUserLogin" />
+  </wsdl:message>
+  <wsdl:message name="CheckUserLoginSoapOut">
+    <wsdl:part name="parameters" element="tns:CheckUserLoginResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetLandDetailsRTGSoapIn">
+    <wsdl:part name="parameters" element="tns:GetLandDetailsRTG" />
+  </wsdl:message>
+  <wsdl:message name="GetLandDetailsRTGSoapOut">
+    <wsdl:part name="parameters" element="tns:GetLandDetailsRTGResponse" />
+  </wsdl:message>
+  <wsdl:message name="CardGenerationAltDocSoapIn">
+    <wsdl:part name="parameters" element="tns:CardGenerationAltDoc" />
+  </wsdl:message>
+  <wsdl:message name="CardGenerationAltDocSoapOut">
+    <wsdl:part name="parameters" element="tns:CardGenerationAltDocResponse" />
+  </wsdl:message>
+  <wsdl:message name="CensusToWebland_codeSoapIn">
+    <wsdl:part name="parameters" element="tns:CensusToWebland_code" />
+  </wsdl:message>
+  <wsdl:message name="CensusToWebland_codeSoapOut">
+    <wsdl:part name="parameters" element="tns:CensusToWebland_codeResponse" />
+  </wsdl:message>
+  <wsdl:message name="AppStatusDetailsSoapIn">
+    <wsdl:part name="parameters" element="tns:AppStatusDetails" />
+  </wsdl:message>
+  <wsdl:message name="AppStatusDetailsSoapOut">
+    <wsdl:part name="parameters" element="tns:AppStatusDetailsResponse" />
+  </wsdl:message>
+  <wsdl:message name="BulkUpdateByReqIdSoapIn">
+    <wsdl:part name="parameters" element="tns:BulkUpdateByReqId" />
+  </wsdl:message>
+  <wsdl:message name="BulkUpdateByReqIdSoapOut">
+    <wsdl:part name="parameters" element="tns:BulkUpdateByReqIdResponse" />
+  </wsdl:message>
+  <wsdl:message name="CardGenerationAltDoc_revisedSoapIn">
+    <wsdl:part name="parameters" element="tns:CardGenerationAltDoc_revised" />
+  </wsdl:message>
+  <wsdl:message name="CardGenerationAltDoc_revisedSoapOut">
+    <wsdl:part name="parameters" element="tns:CardGenerationAltDoc_revisedResponse" />
+  </wsdl:message>
+  <wsdl:message name="SadabainamaSROIndexSoapIn">
+    <wsdl:part name="parameters" element="tns:SadabainamaSROIndex" />
+  </wsdl:message>
+  <wsdl:message name="SadabainamaSROIndexSoapOut">
+    <wsdl:part name="parameters" element="tns:SadabainamaSROIndexResponse" />
+  </wsdl:message>
+  <wsdl:message name="UidinfoSoapIn">
+    <wsdl:part name="parameters" element="tns:Uidinfo" />
+  </wsdl:message>
+  <wsdl:message name="UidinfoSoapOut">
+    <wsdl:part name="parameters" element="tns:UidinfoResponse" />
+  </wsdl:message>
+  <wsdl:message name="SmsOtpSoapIn">
+    <wsdl:part name="parameters" element="tns:SmsOtp" />
+  </wsdl:message>
+  <wsdl:message name="SmsOtpSoapOut">
+    <wsdl:part name="parameters" element="tns:SmsOtpResponse" />
+  </wsdl:message>
+  <wsdl:message name="MeeSevaPhotoUpdationSoapIn">
+    <wsdl:part name="parameters" element="tns:MeeSevaPhotoUpdation" />
+  </wsdl:message>
+  <wsdl:message name="MeeSevaPhotoUpdationSoapOut">
+    <wsdl:part name="parameters" element="tns:MeeSevaPhotoUpdationResponse" />
+  </wsdl:message>
+  <wsdl:message name="MeeSevaMissingPhotoUpdationinWeblandSoapIn">
+    <wsdl:part name="parameters" element="tns:MeeSevaMissingPhotoUpdationinWebland" />
+  </wsdl:message>
+  <wsdl:message name="MeeSevaMissingPhotoUpdationinWeblandSoapOut">
+    <wsdl:part name="parameters" element="tns:MeeSevaMissingPhotoUpdationinWeblandResponse" />
+  </wsdl:message>
+  <wsdl:portType name="WSPahaniSoap">
+    <wsdl:operation name="GetWebLandBankLoanDetails">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Returns Loan Details  as an XML array for Given Village Code.</wsdl:documentation>
+      <wsdl:input message="tns:GetWebLandBankLoanDetailsSoapIn" />
+      <wsdl:output message="tns:GetWebLandBankLoanDetailsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetPahaniDetailsAadharLatLong">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Returns pahani with Aadhar No, Longitude, Latittude as an XML array for Given year.</wsdl:documentation>
+      <wsdl:input message="tns:GetPahaniDetailsAadharLatLongSoapIn" />
+      <wsdl:output message="tns:GetPahaniDetailsAadharLatLongSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetCurrentPahaniDetails">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Returns pahani as an XML array for current year.</wsdl:documentation>
+      <wsdl:input message="tns:GetCurrentPahaniDetailsSoapIn" />
+      <wsdl:output message="tns:GetCurrentPahaniDetailsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetSurveyNumberDetails">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Returns an XML Array of survey numbers for the selected village</wsdl:documentation>
+      <wsdl:input message="tns:GetSurveyNumberDetailsSoapIn" />
+      <wsdl:output message="tns:GetSurveyNumberDetailsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetRORDetails">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Returns R.O.R(1B) as an XML Array for given Khata Number</wsdl:documentation>
+      <wsdl:input message="tns:GetRORDetailsSoapIn" />
+      <wsdl:output message="tns:GetRORDetailsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAADHARBasedLandDetails">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Returns  Pattadar Details of Given AADHAR No. for a given dates</wsdl:documentation>
+      <wsdl:input message="tns:GetAADHARBasedLandDetailsSoapIn" />
+      <wsdl:output message="tns:GetAADHARBasedLandDetailsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetMutationStatusdetails">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Returns Mutation Status Details</wsdl:documentation>
+      <wsdl:input message="tns:GetMutationStatusdetailsSoapIn" />
+      <wsdl:output message="tns:GetMutationStatusdetailsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetRevokedSurveyNoInfo">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Returns Revoked Survey Numbers Information for  given dates</wsdl:documentation>
+      <wsdl:input message="tns:GetRevokedSurveyNoInfoSoapIn" />
+      <wsdl:output message="tns:GetRevokedSurveyNoInfoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAdangalCorrectionsCountInfo">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Returns Adangal Corrections Counts</wsdl:documentation>
+      <wsdl:input message="tns:GetAdangalCorrectionsCountInfoSoapIn" />
+      <wsdl:output message="tns:GetAdangalCorrectionsCountInfoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAdangalCorrectionSummary">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">District wise adangal correction summary</wsdl:documentation>
+      <wsdl:input message="tns:GetAdangalCorrectionSummarySoapIn" />
+      <wsdl:output message="tns:GetAdangalCorrectionSummarySoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetMIMBPetitions">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Report on MIMB Petitions received in Webland</wsdl:documentation>
+      <wsdl:input message="tns:GetMIMBPetitionsSoapIn" />
+      <wsdl:output message="tns:GetMIMBPetitionsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetMIMBPetitionsDistrict">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Report on MIMB Petitions received in Webland</wsdl:documentation>
+      <wsdl:input message="tns:GetMIMBPetitionsDistrictSoapIn" />
+      <wsdl:output message="tns:GetMIMBPetitionsDistrictSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetMIMBPetitionsDistrictRejectedReasons">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Report on MIMB Petitions received in Webland District Rejected Reasons</wsdl:documentation>
+      <wsdl:input message="tns:GetMIMBPetitionsDistrictRejectedReasonsSoapIn" />
+      <wsdl:output message="tns:GetMIMBPetitionsDistrictRejectedReasonsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetMIMBPetitionsMandalRejectedReasons">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Report on MIMB Petitions received in Webland Mandal Rejected Reasons</wsdl:documentation>
+      <wsdl:input message="tns:GetMIMBPetitionsMandalRejectedReasonsSoapIn" />
+      <wsdl:output message="tns:GetMIMBPetitionsMandalRejectedReasonsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetMIMBPetitionsVillageRejectedReasons">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Report on MIMB Petitions received in Webland Village Rejected Reasons</wsdl:documentation>
+      <wsdl:input message="tns:GetMIMBPetitionsVillageRejectedReasonsSoapIn" />
+      <wsdl:output message="tns:GetMIMBPetitionsVillageRejectedReasonsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetMIMBPetitionsDistricts">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Report on MIMB Petitions received in Webland District</wsdl:documentation>
+      <wsdl:input message="tns:GetMIMBPetitionsDistrictsSoapIn" />
+      <wsdl:output message="tns:GetMIMBPetitionsDistrictsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetMIMBPetitionsMandals">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Report on MIMB Petitions received in Webland Mandals</wsdl:documentation>
+      <wsdl:input message="tns:GetMIMBPetitionsMandalsSoapIn" />
+      <wsdl:output message="tns:GetMIMBPetitionsMandalsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetMIMBPetitionsVillages">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Report on MIMB Petitions received in Webland Villages</wsdl:documentation>
+      <wsdl:input message="tns:GetMIMBPetitionsVillagesSoapIn" />
+      <wsdl:output message="tns:GetMIMBPetitionsVillagesSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetMIMBPetitionsByApplNumber">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Report on MIMB Petitions received in Webland Villages By Application Number</wsdl:documentation>
+      <wsdl:input message="tns:GetMIMBPetitionsByApplNumberSoapIn" />
+      <wsdl:output message="tns:GetMIMBPetitionsByApplNumberSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetCropImage">
+      <wsdl:input message="tns:GetCropImageSoapIn" />
+      <wsdl:output message="tns:GetCropImageSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetBankFinancialYearTotals">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Report on Banks Approved Loans Districts </wsdl:documentation>
+      <wsdl:input message="tns:GetBankFinancialYearTotalsSoapIn" />
+      <wsdl:output message="tns:GetBankFinancialYearTotalsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetBankFinancialYearTotalsWithMandals">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Report on Banks Approved Loans With Districts Mandals</wsdl:documentation>
+      <wsdl:input message="tns:GetBankFinancialYearTotalsWithMandalsSoapIn" />
+      <wsdl:output message="tns:GetBankFinancialYearTotalsWithMandalsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetBankFinancialYearTotalsWithParticularDistMandals">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Report on Banks Approved Loans With Particular District Mandals</wsdl:documentation>
+      <wsdl:input message="tns:GetBankFinancialYearTotalsWithParticularDistMandalsSoapIn" />
+      <wsdl:output message="tns:GetBankFinancialYearTotalsWithParticularDistMandalsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetBankFinancialYearTotalsWithParticularDistMandalBanks">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Report on Banks Approved Loans With Particular Districtcode, Mandalcode, Bankcode </wsdl:documentation>
+      <wsdl:input message="tns:GetBankFinancialYearTotalsWithParticularDistMandalBanksSoapIn" />
+      <wsdl:output message="tns:GetBankFinancialYearTotalsWithParticularDistMandalBanksSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetBankFinancialYearTotalsWithParticularDistMandalBankBranches">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Report on Banks Approved Loans With Particular District Code, Mandal Code, Bankcode, Branchcode </wsdl:documentation>
+      <wsdl:input message="tns:GetBankFinancialYearTotalsWithParticularDistMandalBankBranchesSoapIn" />
+      <wsdl:output message="tns:GetBankFinancialYearTotalsWithParticularDistMandalBankBranchesSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetBankFinancialYearTotalsWithLoanDetails">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Report on Banks Approved Loans With Particular District Code, Mandal Code, Bankcode, Branchcode,  Loan Details </wsdl:documentation>
+      <wsdl:input message="tns:GetBankFinancialYearTotalsWithLoanDetailsSoapIn" />
+      <wsdl:output message="tns:GetBankFinancialYearTotalsWithLoanDetailsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetDeemedMutation">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">GetDeemedMutation</wsdl:documentation>
+      <wsdl:input message="tns:GetDeemedMutationSoapIn" />
+      <wsdl:output message="tns:GetDeemedMutationSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CheckUser">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Checking User Valid or not</wsdl:documentation>
+      <wsdl:input message="tns:CheckUserSoapIn" />
+      <wsdl:output message="tns:CheckUserSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="InsertDetailsUser">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Inserting Pdf File</wsdl:documentation>
+      <wsdl:input message="tns:InsertDetailsUserSoapIn" />
+      <wsdl:output message="tns:InsertDetailsUserSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetRSRSAbstractDistricts">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Report on RSRS Absrtact in Webland District</wsdl:documentation>
+      <wsdl:input message="tns:GetRSRSAbstractDistrictsSoapIn" />
+      <wsdl:output message="tns:GetRSRSAbstractDistrictsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetRSRSAbstractMandals">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Report on RSRS Absrtact in Webland Mandals</wsdl:documentation>
+      <wsdl:input message="tns:GetRSRSAbstractMandalsSoapIn" />
+      <wsdl:output message="tns:GetRSRSAbstractMandalsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetRSRSAbstractVillages">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Report on RSRS Absrtact in Webland Villages</wsdl:documentation>
+      <wsdl:input message="tns:GetRSRSAbstractVillagesSoapIn" />
+      <wsdl:output message="tns:GetRSRSAbstractVillagesSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetRSRSByApplNumber">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Report on RSRS in Webland Villages By Application Number</wsdl:documentation>
+      <wsdl:input message="tns:GetRSRSByApplNumberSoapIn" />
+      <wsdl:output message="tns:GetRSRSByApplNumberSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLECAbstractDistricts">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Report on LEC Absrtact in LoanCharge District, ProofofTenancy Must be 4 LEC,5 RMG,6 Certificate of Cultivation,7 Oral Tenancy,8 JLG,9 Others</wsdl:documentation>
+      <wsdl:input message="tns:GetLECAbstractDistrictsSoapIn" />
+      <wsdl:output message="tns:GetLECAbstractDistrictsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLECAbstractMandals">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Report on LEC Absrtact in LoanCharge Mandals, ProofofTenancy Must be 4 LEC,5 RMG,6 Certificate of Cultivation,7 Oral Tenancy,8 JLG,9 Others</wsdl:documentation>
+      <wsdl:input message="tns:GetLECAbstractMandalsSoapIn" />
+      <wsdl:output message="tns:GetLECAbstractMandalsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLECAbstractBanks">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Report on LEC Absrtact in LoanCharge Banks, ProofofTenancy Must be 4 LEC,5 RMG,6 Certificate of Cultivation,7 Oral Tenancy,8 JLG,9 Others</wsdl:documentation>
+      <wsdl:input message="tns:GetLECAbstractBanksSoapIn" />
+      <wsdl:output message="tns:GetLECAbstractBanksSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLECAbstractBranches">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Report on LEC Absrtact in LoanCharge Branches, ProofofTenancy Must be 4 LEC,5 RMG,6 Certificate of Cultivation,7 Oral Tenancy,8 JLG,9 Others</wsdl:documentation>
+      <wsdl:input message="tns:GetLECAbstractBranchesSoapIn" />
+      <wsdl:output message="tns:GetLECAbstractBranchesSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLECAbsrtacLoanDetails">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Report on LEC Absrtact in Loan Details, ProofofTenancy Must be 4 LEC,5 RMG,6 Certificate of Cultivation,7 Oral Tenancy,8 JLG,9 Others </wsdl:documentation>
+      <wsdl:input message="tns:GetLECAbsrtacLoanDetailsSoapIn" />
+      <wsdl:output message="tns:GetLECAbsrtacLoanDetailsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetETitleDeed">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">E-Titledeed District wise information</wsdl:documentation>
+      <wsdl:input message="tns:GetETitleDeedSoapIn" />
+      <wsdl:output message="tns:GetETitleDeedSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="isVROUserIdExistsXML">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Is VRO USER ID Exists in Webland Database for given Village Code, UserId, UPassword - XML format</wsdl:documentation>
+      <wsdl:input message="tns:isVROUserIdExistsXMLSoapIn" />
+      <wsdl:output message="tns:isVROUserIdExistsXMLSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLandHoldingsCount">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">GetLandholdings Count</wsdl:documentation>
+      <wsdl:input message="tns:GetLandHoldingsCountSoapIn" />
+      <wsdl:output message="tns:GetLandHoldingsCountSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CheckUserLogin">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Check Login working or not</wsdl:documentation>
+      <wsdl:input message="tns:CheckUserLoginSoapIn" />
+      <wsdl:output message="tns:CheckUserLoginSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLandDetailsRTG">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Returns  Land Details  for  given dates</wsdl:documentation>
+      <wsdl:input message="tns:GetLandDetailsRTGSoapIn" />
+      <wsdl:output message="tns:GetLandDetailsRTGSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CardGenerationAltDoc">
+      <wsdl:input message="tns:CardGenerationAltDocSoapIn" />
+      <wsdl:output message="tns:CardGenerationAltDocSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CensusToWebland_code">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">CensusToWebland_code</wsdl:documentation>
+      <wsdl:input message="tns:CensusToWebland_codeSoapIn" />
+      <wsdl:output message="tns:CensusToWebland_codeSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="AppStatusDetails">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">AppStatusDetails</wsdl:documentation>
+      <wsdl:input message="tns:AppStatusDetailsSoapIn" />
+      <wsdl:output message="tns:AppStatusDetailsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="BulkUpdateByReqId">
+      <wsdl:input message="tns:BulkUpdateByReqIdSoapIn" />
+      <wsdl:output message="tns:BulkUpdateByReqIdSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CardGenerationAltDoc_revised">
+      <wsdl:input message="tns:CardGenerationAltDoc_revisedSoapIn" />
+      <wsdl:output message="tns:CardGenerationAltDoc_revisedSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SadabainamaSROIndex">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Returns SROIndexing</wsdl:documentation>
+      <wsdl:input message="tns:SadabainamaSROIndexSoapIn" />
+      <wsdl:output message="tns:SadabainamaSROIndexSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Uidinfo">
+      <wsdl:input message="tns:UidinfoSoapIn" />
+      <wsdl:output message="tns:UidinfoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SmsOtp">
+      <wsdl:input message="tns:SmsOtpSoapIn" />
+      <wsdl:output message="tns:SmsOtpSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="MeeSevaPhotoUpdation">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">MeeSevaPhotoUpdation</wsdl:documentation>
+      <wsdl:input message="tns:MeeSevaPhotoUpdationSoapIn" />
+      <wsdl:output message="tns:MeeSevaPhotoUpdationSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="MeeSevaMissingPhotoUpdationinWebland">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">MeeSevaMissingPhotoUpdation</wsdl:documentation>
+      <wsdl:input message="tns:MeeSevaMissingPhotoUpdationinWeblandSoapIn" />
+      <wsdl:output message="tns:MeeSevaMissingPhotoUpdationinWeblandSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="WSPahaniSoap" type="tns:WSPahaniSoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="GetWebLandBankLoanDetails">
+      <soap:operation soapAction="http://localhost/uatwebland/GetWebLandBankLoanDetails" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetPahaniDetailsAadharLatLong">
+      <soap:operation soapAction="http://localhost/uatwebland/GetPahaniDetailsAadharLatLong" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCurrentPahaniDetails">
+      <soap:operation soapAction="http://localhost/uatwebland/GetCurrentPahaniDetails" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetSurveyNumberDetails">
+      <soap:operation soapAction="http://localhost/uatwebland/GetSurveyNumberDetails" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetRORDetails">
+      <soap:operation soapAction="http://localhost/uatwebland/GetRORDetails" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAADHARBasedLandDetails">
+      <soap:operation soapAction="http://localhost/uatwebland/GetAADHARBasedLandDetails" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMutationStatusdetails">
+      <soap:operation soapAction="http://localhost/uatwebland/GetMutationStatusdetails" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetRevokedSurveyNoInfo">
+      <soap:operation soapAction="http://localhost/uatwebland/GetRevokedSurveyNoInfo" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAdangalCorrectionsCountInfo">
+      <soap:operation soapAction="http://localhost/uatwebland/GetAdangalCorrectionsCountInfo" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAdangalCorrectionSummary">
+      <soap:operation soapAction="http://localhost/uatwebland/GetAdangalCorrectionSummary" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMIMBPetitions">
+      <soap:operation soapAction="http://localhost/uatwebland/GetMIMBPetitions" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMIMBPetitionsDistrict">
+      <soap:operation soapAction="http://localhost/uatwebland/GetMIMBPetitionsDistrict" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMIMBPetitionsDistrictRejectedReasons">
+      <soap:operation soapAction="http://localhost/uatwebland/GetMIMBPetitionsDistrictRejectedReasons" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMIMBPetitionsMandalRejectedReasons">
+      <soap:operation soapAction="http://localhost/uatwebland/GetMIMBPetitionsMandalRejectedReasons" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMIMBPetitionsVillageRejectedReasons">
+      <soap:operation soapAction="http://localhost/uatwebland/GetMIMBPetitionsVillageRejectedReasons" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMIMBPetitionsDistricts">
+      <soap:operation soapAction="http://localhost/uatwebland/GetMIMBPetitionsDistricts" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMIMBPetitionsMandals">
+      <soap:operation soapAction="http://localhost/uatwebland/GetMIMBPetitionsMandals" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMIMBPetitionsVillages">
+      <soap:operation soapAction="http://localhost/uatwebland/GetMIMBPetitionsVillages" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMIMBPetitionsByApplNumber">
+      <soap:operation soapAction="http://localhost/uatwebland/GetMIMBPetitionsByApplNumber" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCropImage">
+      <soap:operation soapAction="http://localhost/uatwebland/GetCropImage" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetBankFinancialYearTotals">
+      <soap:operation soapAction="http://localhost/uatwebland/GetBankFinancialYearTotals" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetBankFinancialYearTotalsWithMandals">
+      <soap:operation soapAction="http://localhost/uatwebland/GetBankFinancialYearTotalsWithMandals" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetBankFinancialYearTotalsWithParticularDistMandals">
+      <soap:operation soapAction="http://localhost/uatwebland/GetBankFinancialYearTotalsWithParticularDistMandals" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetBankFinancialYearTotalsWithParticularDistMandalBanks">
+      <soap:operation soapAction="http://localhost/uatwebland/GetBankFinancialYearTotalsWithParticularDistMandalBanks" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetBankFinancialYearTotalsWithParticularDistMandalBankBranches">
+      <soap:operation soapAction="http://localhost/uatwebland/GetBankFinancialYearTotalsWithParticularDistMandalBankBranches" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetBankFinancialYearTotalsWithLoanDetails">
+      <soap:operation soapAction="http://localhost/uatwebland/GetBankFinancialYearTotalsWithLoanDetails" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetDeemedMutation">
+      <soap:operation soapAction="http://localhost/uatwebland/GetDeemedMutation" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CheckUser">
+      <soap:operation soapAction="http://localhost/uatwebland/CheckUser" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="InsertDetailsUser">
+      <soap:operation soapAction="http://localhost/uatwebland/InsertDetailsUser" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetRSRSAbstractDistricts">
+      <soap:operation soapAction="http://localhost/uatwebland/GetRSRSAbstractDistricts" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetRSRSAbstractMandals">
+      <soap:operation soapAction="http://localhost/uatwebland/GetRSRSAbstractMandals" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetRSRSAbstractVillages">
+      <soap:operation soapAction="http://localhost/uatwebland/GetRSRSAbstractVillages" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetRSRSByApplNumber">
+      <soap:operation soapAction="http://localhost/uatwebland/GetRSRSByApplNumber" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLECAbstractDistricts">
+      <soap:operation soapAction="http://localhost/uatwebland/GetLECAbstractDistricts" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLECAbstractMandals">
+      <soap:operation soapAction="http://localhost/uatwebland/GetLECAbstractMandals" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLECAbstractBanks">
+      <soap:operation soapAction="http://localhost/uatwebland/GetLECAbstractBanks" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLECAbstractBranches">
+      <soap:operation soapAction="http://localhost/uatwebland/GetLECAbstractBranches" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLECAbsrtacLoanDetails">
+      <soap:operation soapAction="http://localhost/uatwebland/GetLECAbsrtacLoanDetails" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetETitleDeed">
+      <soap:operation soapAction="http://localhost/uatwebland/GetETitleDeed" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="isVROUserIdExistsXML">
+      <soap:operation soapAction="http://localhost/uatwebland/isVROUserIdExistsXML" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLandHoldingsCount">
+      <soap:operation soapAction="http://localhost/uatwebland/GetLandHoldingsCount" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CheckUserLogin">
+      <soap:operation soapAction="http://localhost/uatwebland/CheckUserLogin" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLandDetailsRTG">
+      <soap:operation soapAction="http://localhost/uatwebland/GetLandDetailsRTG" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CardGenerationAltDoc">
+      <soap:operation soapAction="http://localhost/uatwebland/CardGenerationAltDoc" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CensusToWebland_code">
+      <soap:operation soapAction="http://localhost/uatwebland/CensusToWebland_code" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AppStatusDetails">
+      <soap:operation soapAction="http://localhost/uatwebland/AppStatusDetails" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BulkUpdateByReqId">
+      <soap:operation soapAction="http://localhost/uatwebland/BulkUpdateByReqId" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CardGenerationAltDoc_revised">
+      <soap:operation soapAction="http://localhost/uatwebland/CardGenerationAltDoc_revised" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SadabainamaSROIndex">
+      <soap:operation soapAction="http://localhost/uatwebland/SadabainamaSROIndex" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Uidinfo">
+      <soap:operation soapAction="http://localhost/uatwebland/Uidinfo" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SmsOtp">
+      <soap:operation soapAction="http://localhost/uatwebland/SmsOtp" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="MeeSevaPhotoUpdation">
+      <soap:operation soapAction="http://localhost/uatwebland/MeeSevaPhotoUpdation" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="MeeSevaMissingPhotoUpdationinWebland">
+      <soap:operation soapAction="http://localhost/uatwebland/MeeSevaMissingPhotoUpdationinWebland" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="WSPahaniSoap12" type="tns:WSPahaniSoap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="GetWebLandBankLoanDetails">
+      <soap12:operation soapAction="http://localhost/uatwebland/GetWebLandBankLoanDetails" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetPahaniDetailsAadharLatLong">
+      <soap12:operation soapAction="http://localhost/uatwebland/GetPahaniDetailsAadharLatLong" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCurrentPahaniDetails">
+      <soap12:operation soapAction="http://localhost/uatwebland/GetCurrentPahaniDetails" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetSurveyNumberDetails">
+      <soap12:operation soapAction="http://localhost/uatwebland/GetSurveyNumberDetails" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetRORDetails">
+      <soap12:operation soapAction="http://localhost/uatwebland/GetRORDetails" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAADHARBasedLandDetails">
+      <soap12:operation soapAction="http://localhost/uatwebland/GetAADHARBasedLandDetails" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMutationStatusdetails">
+      <soap12:operation soapAction="http://localhost/uatwebland/GetMutationStatusdetails" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetRevokedSurveyNoInfo">
+      <soap12:operation soapAction="http://localhost/uatwebland/GetRevokedSurveyNoInfo" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAdangalCorrectionsCountInfo">
+      <soap12:operation soapAction="http://localhost/uatwebland/GetAdangalCorrectionsCountInfo" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAdangalCorrectionSummary">
+      <soap12:operation soapAction="http://localhost/uatwebland/GetAdangalCorrectionSummary" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMIMBPetitions">
+      <soap12:operation soapAction="http://localhost/uatwebland/GetMIMBPetitions" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMIMBPetitionsDistrict">
+      <soap12:operation soapAction="http://localhost/uatwebland/GetMIMBPetitionsDistrict" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMIMBPetitionsDistrictRejectedReasons">
+      <soap12:operation soapAction="http://localhost/uatwebland/GetMIMBPetitionsDistrictRejectedReasons" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMIMBPetitionsMandalRejectedReasons">
+      <soap12:operation soapAction="http://localhost/uatwebland/GetMIMBPetitionsMandalRejectedReasons" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMIMBPetitionsVillageRejectedReasons">
+      <soap12:operation soapAction="http://localhost/uatwebland/GetMIMBPetitionsVillageRejectedReasons" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMIMBPetitionsDistricts">
+      <soap12:operation soapAction="http://localhost/uatwebland/GetMIMBPetitionsDistricts" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMIMBPetitionsMandals">
+      <soap12:operation soapAction="http://localhost/uatwebland/GetMIMBPetitionsMandals" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMIMBPetitionsVillages">
+      <soap12:operation soapAction="http://localhost/uatwebland/GetMIMBPetitionsVillages" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMIMBPetitionsByApplNumber">
+      <soap12:operation soapAction="http://localhost/uatwebland/GetMIMBPetitionsByApplNumber" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCropImage">
+      <soap12:operation soapAction="http://localhost/uatwebland/GetCropImage" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetBankFinancialYearTotals">
+      <soap12:operation soapAction="http://localhost/uatwebland/GetBankFinancialYearTotals" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetBankFinancialYearTotalsWithMandals">
+      <soap12:operation soapAction="http://localhost/uatwebland/GetBankFinancialYearTotalsWithMandals" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetBankFinancialYearTotalsWithParticularDistMandals">
+      <soap12:operation soapAction="http://localhost/uatwebland/GetBankFinancialYearTotalsWithParticularDistMandals" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetBankFinancialYearTotalsWithParticularDistMandalBanks">
+      <soap12:operation soapAction="http://localhost/uatwebland/GetBankFinancialYearTotalsWithParticularDistMandalBanks" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetBankFinancialYearTotalsWithParticularDistMandalBankBranches">
+      <soap12:operation soapAction="http://localhost/uatwebland/GetBankFinancialYearTotalsWithParticularDistMandalBankBranches" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetBankFinancialYearTotalsWithLoanDetails">
+      <soap12:operation soapAction="http://localhost/uatwebland/GetBankFinancialYearTotalsWithLoanDetails" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetDeemedMutation">
+      <soap12:operation soapAction="http://localhost/uatwebland/GetDeemedMutation" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CheckUser">
+      <soap12:operation soapAction="http://localhost/uatwebland/CheckUser" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="InsertDetailsUser">
+      <soap12:operation soapAction="http://localhost/uatwebland/InsertDetailsUser" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetRSRSAbstractDistricts">
+      <soap12:operation soapAction="http://localhost/uatwebland/GetRSRSAbstractDistricts" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetRSRSAbstractMandals">
+      <soap12:operation soapAction="http://localhost/uatwebland/GetRSRSAbstractMandals" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetRSRSAbstractVillages">
+      <soap12:operation soapAction="http://localhost/uatwebland/GetRSRSAbstractVillages" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetRSRSByApplNumber">
+      <soap12:operation soapAction="http://localhost/uatwebland/GetRSRSByApplNumber" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLECAbstractDistricts">
+      <soap12:operation soapAction="http://localhost/uatwebland/GetLECAbstractDistricts" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLECAbstractMandals">
+      <soap12:operation soapAction="http://localhost/uatwebland/GetLECAbstractMandals" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLECAbstractBanks">
+      <soap12:operation soapAction="http://localhost/uatwebland/GetLECAbstractBanks" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLECAbstractBranches">
+      <soap12:operation soapAction="http://localhost/uatwebland/GetLECAbstractBranches" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLECAbsrtacLoanDetails">
+      <soap12:operation soapAction="http://localhost/uatwebland/GetLECAbsrtacLoanDetails" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetETitleDeed">
+      <soap12:operation soapAction="http://localhost/uatwebland/GetETitleDeed" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="isVROUserIdExistsXML">
+      <soap12:operation soapAction="http://localhost/uatwebland/isVROUserIdExistsXML" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLandHoldingsCount">
+      <soap12:operation soapAction="http://localhost/uatwebland/GetLandHoldingsCount" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CheckUserLogin">
+      <soap12:operation soapAction="http://localhost/uatwebland/CheckUserLogin" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLandDetailsRTG">
+      <soap12:operation soapAction="http://localhost/uatwebland/GetLandDetailsRTG" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CardGenerationAltDoc">
+      <soap12:operation soapAction="http://localhost/uatwebland/CardGenerationAltDoc" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CensusToWebland_code">
+      <soap12:operation soapAction="http://localhost/uatwebland/CensusToWebland_code" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AppStatusDetails">
+      <soap12:operation soapAction="http://localhost/uatwebland/AppStatusDetails" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BulkUpdateByReqId">
+      <soap12:operation soapAction="http://localhost/uatwebland/BulkUpdateByReqId" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CardGenerationAltDoc_revised">
+      <soap12:operation soapAction="http://localhost/uatwebland/CardGenerationAltDoc_revised" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SadabainamaSROIndex">
+      <soap12:operation soapAction="http://localhost/uatwebland/SadabainamaSROIndex" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Uidinfo">
+      <soap12:operation soapAction="http://localhost/uatwebland/Uidinfo" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SmsOtp">
+      <soap12:operation soapAction="http://localhost/uatwebland/SmsOtp" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="MeeSevaPhotoUpdation">
+      <soap12:operation soapAction="http://localhost/uatwebland/MeeSevaPhotoUpdation" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="MeeSevaMissingPhotoUpdationinWebland">
+      <soap12:operation soapAction="http://localhost/uatwebland/MeeSevaMissingPhotoUpdationinWebland" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="WSPahani">
+    <wsdl:port name="WSPahaniSoap" binding="tns:WSPahaniSoap">
+      <soap:address location="http://webland.ap.gov.in/wspahani.asmx" />
+    </wsdl:port>
+    <wsdl:port name="WSPahaniSoap12" binding="tns:WSPahaniSoap12">
+      <soap12:address location="http://webland.ap.gov.in/wspahani.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

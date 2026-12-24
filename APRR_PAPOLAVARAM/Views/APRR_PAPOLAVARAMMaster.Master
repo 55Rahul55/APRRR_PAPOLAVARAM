@@ -1,0 +1,545 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="APRR_PAPOLAVARAMMaster.Master.cs" Inherits="APRR_PAPOLAVARAM.Views.APRR_PAPOLAVARAMMaster" %>
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta name="description" content="" />
+    <meta name="keywords" content="" />
+
+    <meta name="HandheldFriendly"content="true" />
+    <meta name="viewport" content="width=device-width, maximum-scale=1.0" />
+ 
+    <link rel="icon" href="/APRRPACK/assets/images/favicon.png" sizes="72x58" type="image/png" />
+    <title>Land Acquisition and R&R Management</title>
+    <link rel="stylesheet" href="/APRRPACK/assets/css/all.min.css" />
+    <link rel="stylesheet" href="/APRRPACK/assets/css/flaticon.css" />
+    <link rel="stylesheet" href="/APRRPACK/assets/css/animate.min.css" />
+    <%-- <link rel="stylesheet" href="/APRRPACK/assets/css/bootstrap.min.css"/>--%>
+    <link href="/APRRPACK/assets/bootstrap/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="/APRRPACK/assets/css/jquery.fancybox.min.css" />
+    <link rel="stylesheet" href="/APRRPACK/assets/css/perfect-scrollbar.css" />
+    <link rel="stylesheet" href="/APRRPACK/assets/css/slick.css" />
+    <link rel="stylesheet" href="/APRRPACK/assets/css/style.css" />
+    <link rel="stylesheet" href="/APRRPACK/assets/css/responsive.css" />
+    <link rel="stylesheet" href="/APRRPACK/assets/css/color.css" />
+    <%--<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.2/css/font-awesome.min.css"
+        integrity="sha384-aNUYGqSUL9wG/vP7+cWZ5QOM4gsQou3sBfWRr/8S3R1Lv0rysEmnwsRKMbhiQX/O" crossorigin="anonymous" />--%>
+    <link href="../assets/bootstrap/font-awesome.min.css" rel="stylesheet" />
+    <!--------------------------datatable----------------------------------------->
+    <link href="/APRRPACK/assets/DataTables/datatables.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="/APRRPACK/assets/css/buttons.dataTables.min.css" />
+     <%-- <link rel="stylesheet" href="/APRRPACK/assets/css/jquery.dataTables.min.css" />
+    <link href="/APRRPACK/assets/assets/libs/datatables.net-bs4/css/dataTables.bootstrap4.min.css" rel="stylesheet" />--%>
+    <script language="javascript" type="text/javascript">        window.onback = history.forward();</script>
+
+    <link href="/APRRPACK/assets/assets/libs/sweetalert2/sweetalert2.min.css" rel="stylesheet" />
+    <link href="../assets/css/latest-style.css" rel="stylesheet" />
+    <script src="/APRRPACK/assets/assets/libs/sweetalert2/sweetalert2.min.js"></script>
+      <link href="../Styles/signstyle.css" rel="stylesheet" />
+    <script type="text/javascript">
+        function Message(title, msg, type) {
+            Swal.fire(
+                         {
+                             title: title,
+                           
+                             text: msg,
+                             icon: type,
+
+                         }
+                     )
+        };
+
+        function ConfirmMessage1(msg) {
+            Swal.fire({
+                title: 'Are you sure?',
+                text: msg,
+                icon: 'warning',
+                showCancelButton: true,
+                timerProgressBar: true,
+                confirmButtonColor: '#3085d6',
+                cancelButtonColor: '#d33',
+                confirmButtonText: 'Yes'
+            }).then((result) => {
+                if (result.isConfirmed) {
+                    return true; // Post the surrounding form
+
+                }
+                else {
+                    return false;
+                }
+            });
+
+            //swal({
+            //    title: "Are you sure?",
+            //    text: msg,
+            //    icon: "warning",
+            //    buttons: [
+            //      'No',
+            //      'Yes'
+            //    ],
+
+            //}).then(function (isConfirm) {
+            //    if (isConfirm) {
+            //        return true;
+            //    } else {
+            //        return false;
+            //    }
+            //});
+            return false;
+        }
+
+    </script>
+    <style>
+        .form-control {
+            background: #f9f9f9 !important;
+        }
+
+        body {
+            background: #fff;
+        }
+
+        header {
+            background: #fff !important;
+        }
+
+        .bg-white {
+            background: #fff !important;
+        }
+
+        .p10 {
+            padding: 10px;
+        }
+
+        .mainsection {
+            position: relative;
+            height: 100%;
+            min-height: 100vh;
+        }
+
+        .footerdiv {
+            position: absolute;
+            bottom: 0px;
+            width: 100%;
+        }
+
+        .contact-box {
+            min-height: calc(100vh - 234px);
+        }
+    </style>
+
+    <style type="text/css">
+        @media (min-width: 1200px) {        
+            .container {
+                padding: 0px;
+                width: 1280px !important;
+                max-width: 1280px !important;
+                min-width: 1280px !important;
+            }
+             .logo-info-bar-wrap {
+                height: 80px !important;
+            }
+        }
+        .fixed-table-toolbar .columns label {
+            padding: 3px 5px !important;
+            font-size: 11px !important;
+        }
+
+        .export .dropdown-menu > li > a {
+            padding: 3px 5px !important;
+            font-size: 12px !important;
+        }
+         
+        nav > div ul ul {
+            min-width: 270px !important;
+        } 
+        /*.menu-wrap {
+            display: none;
+        }*/
+        .menu-wrap nav {
+            height: auto !important;
+        }
+        nav >div > ul > li {
+            line-height: 1.875rem;
+        }
+        .paginate_button {
+            color: #fff !important;
+        }
+
+        .paging_simple_numbers {
+            background-color: #e0d4d4 !important;
+            /*background-color: #003f6f !important;*/
+            border-radius: 20px !important;
+            padding: 2px !important;
+            /* newly added */
+            font-size:13px;
+            font-weight:bold;
+        }
+
+        .paginate_button.current {
+            background-color: #fff !important;
+        }       
+
+        .paginate_button {
+            padding: 8px !important;
+            line-height: 10px !important;
+        }
+        /*.paging_simple_numbers *,
+       .paging_simple_numbers a {
+        color: #fff !important;
+       }*/
+       
+        .menu-wrap {
+            background-color: #aba6a62b !important;
+            margin-top: 0px;
+            padding: 3px;
+        }
+        .header-right-btns {
+            margin-top: 0px !important;
+        }
+        nav > div > ul > li {
+            margin-right: 2px !important;
+            background-color: #245076 !important;
+            padding: 3px !important;
+            border-radius: 5px !important;
+        }
+        .headertoggle i {
+            font-size: 14px !important;
+            background-color: #fff;
+            padding: 3px;
+            color: #245076;
+            margin-right: 1px;
+            border-radius: 20px;
+            height: 20px;
+            width: 20px;
+            text-align: center;
+        }
+        table.table.table-bordered {
+            margin-bottom: 5px;
+        }
+        .formmainheading {
+            display: inline-block;
+            border-radius: 20px;
+            font-size: 12px;
+            padding: 8px 14px;
+        }
+        @media (max-width: 920px) {
+            .md-mb-2 {
+                margin-bottom: 10px;
+            }
+        }
+        /*.aspNetDisabled {*/
+    /*pointer-events: none;*/ 
+    /*opacity: 0.65;*/
+         
+        /*}*/
+          .modalmaster {
+        position: fixed;
+        z-index: 998;
+        height: 100% !important;
+        width: 100% !important;
+        top: 0;
+        display: block;
+        background-color: Black !important;
+        filter: grayscale(100%);
+        opacity: 0.6;
+    }
+
+    .loadingmaster {
+        font-family: Arial;
+        font-size: 10pt;
+        border: 5px solid #245076;
+        width: 200px;
+        height: 100px;
+        display: none;
+        position: fixed;
+        background-color: #fff;
+        z-index: 999;
+    }
+    </style>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+      <div class="loadingmaster" align="center">
+    <b>Processing. Please wait..</b><br />
+    <br />
+        <img src="../assets/images/loader.gif" />
+   
+</div>
+    <form id="form1" runat="server">
+        <div class="mainsection">
+            <header class='stick style1 w-100'>
+                <div class='topbar bg-color1 w-100'>
+                    <div class='container'>
+                        <div class='topbar-inner d-flex flex-wrap justify-content-between align-items-center w-100'>
+                            <ul class='topbar-info-list mb-0 list-unstyled d-inline-flex'>
+                                <li><i class='thm-clr fa fa-map-marker'></i>
+                                    <%-- Special Commissioner, R&R, Water Resources Department.--%>
+                                    <asp:Label ID="lblUserName" runat="server" Font-Bold="true"></asp:Label>
+                                </li>
+
+                                <%--<li><i class='thm-clr fa fa-envelope'></i>Email: <a href='javascript:void(0);' title=''><span class='__cf_email__'>commrr16@gmail.com</span></a></li>--%>
+                            </ul>
+                            <ul class='topbar-links mb-0 list-unstyled d-inline-flex'>
+                                <li><b>Last Login Information : </b>
+                                    <asp:Label ID="lblLastLoginInfo" runat="server" Font-Bold="true"></asp:Label></li>
+                                <%--<li><a href='#' title=''>Contact Us</a></li>
+                                <li><a href='javascript:void(0);' title=''>Help Desk</a></li>--%>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class='logo-info-bar-wrap w-100'>
+                    <div class='container'>
+                        <%--<div class='row'>
+                            <div class='col-md-8'>
+                                <div class='logo'>
+                                    <h1 class='mb-0'><a href='#' title='Dashboard'>
+                                        <img class='img-fluid' src='/APRRPACK/assets/images/logo1.png' alt='Logo' srcset='/APRRPACK/assets/images/logo1.png' /></a>                         </h1>
+                                </div>
+                            </div>
+                            <div class='col-md-4'>
+                                <div class='cm'>
+                                    <img src='/APRRPACK/assets/images/cm.png' />
+                                </div>
+                            </div>
+                        </div>--%>
+                        <div class="row">
+                             <%-- <div class="col-md-2 w-12">                                                                                                                         
+                              <a href="#" title="G20"><img src="/APRRPACK/assets/images/g20.png" / ></a>
+                              </div>--%>
+                              <div class="col-md-1">
+                              <a href="#" title="APLOGO"><img src="/APRRPACK/assets/images/aplogo-shadow.png" /></a>
+                              </div>
+                              <div class="col-md-6">
+                              <div class="logo">
+                              <div class="mb-0 logotext">                              
+                              <a href="#" title="Home"><span class="fs-35">e-LARRM</span> <br /><span class="fs-18">Land Acquisition and R&R Management</span> <br /> <span class="fs-12">Commissioner Rehabilitation and Resettlement</span> <br> <span class="fs-11">Government of Andhra Pradesh</span></a>
+                              </div>
+                              </div>
+                              </div>
+                              <div class="col-md-5">
+                              <div class="cm bluetext" style="line-height: 18px;"> 
+                              <a href="#" title="Home" style="float: left;margin-top: 10px;margin-right: 20px; text-align:center"><span class="fs-14">Sri N. Chandrababu Naidu</span> <br /><span class="fs-12">Hon'ble Chief Minister</span> <br /> <span class="fs-12">Government of Andhra Pradesh</span></a>
+                                    <img src="/APRRPACK/assets/images/apcm.png">                                                                                                       
+                              </div>                                                                                                                                     
+                              </div>                                                                                                                                         
+                        </div> 
+                    </div>
+                </div>
+
+                <div class='menu-wrap stickyheadernew '>
+
+
+                    <div class='container md-p-0'>
+                        <nav class='d-inline-flex justify-content-between align-items-center w-100'>
+                            <span class='rspn-mnu-btn mobiletoggle'><i class='fa fa-list-ul'></i></span>
+                            <div class='header-left headertoggle'>
+                                <ul class='mb-0 list-unstyled d-inline-flex'>
+
+                                    <asp:Literal ID="lblmultilevelmenu" runat="server"></asp:Literal>
+
+                                </ul>
+                            </div>
+                            <div class='header-right-btns headertoggle'>
+                                <ul class='mb-0 list-unstyled d-inline-flex'>
+                                    <li class='menu-item-has-children'><a href='javascript:void(0);' title=''><i class='fa fa-user fa-2x'></i></a>
+                                        <ul class='mb-0 list-unstyled' id="rightmenuul">
+                                            <li><a href="/APRRPACK/Views/UserTokenRegistration.aspx" title='' class="text-warning"><i class='fa fa-home'></i> Token Registration</a></li>
+                                            <li><a href="/APRRPACK/Views/ChangePassword.aspx" class="text-success"><i class='fa fa-lock'></i>Change Password</a></li>
+                                            <li><a href='/APRRPACK/Views/Logout.aspx' title='' class="text-danger"><i class='fa fa-power-off'></i>Logout</a></li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                            </div>
+
+                        </nav>
+                    </div>
+                </div>
+
+
+
+            </header>
+
+            <div class="mainbodysec">
+                <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                </asp:ContentPlaceHolder>
+            </div>
+
+            <div class="footerdiv">
+                <script src="/APRRPACK/assets/js/login_footer.js"></script>
+            </div>
+        </div>
+    </form>
+
+    <script src="/APRRPACK/assets/js/jquery.min.js"></script>
+    <script src="/APRRPACK/assets/js/bootstrap.min.js"></script>
+
+    <%--   <script src="/APRRPACK/assets/bootstrap/jquery.min.js"></script>--%>
+    <script src="/APRRPACK/assets/bootstrap/bootstrap.bundle.min.js"></script>
+
+
+    <%--<script src="https://cdn.amcharts.com/lib/5/index.js"></script>
+<script src="https://cdn.amcharts.com/lib/5/xy.js"></script>
+<script src="https://cdn.amcharts.com/lib/5/themes/Animated.js"></script>--%>
+
+    <!-- Chart code -->
+
+    <script src="/APRRPACK/assets/js/popper.min.js"></script>
+
+
+    <%--<script src="/APRRPACK//js/wow.min.js"></script>--%>
+    <script src="/APRRPACK/assets/js/counterup.min.js"></script>
+    <script src="/APRRPACK/assets/js/jquery.fancybox.min.js"></script>
+    <script src="/APRRPACK/assets/js/perfect-scrollbar.min.js"></script>
+    <%-- <script src="assets/js/slick.min.js"></script>
+    <script async defer src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCYc537bQom7ajFpWE5sQaVyz1SQa9_tuY&callback=initMap"></script>
+    <script src="/APRRPACK/assets/js/google-map-int.js"></script>
+    <script src="/APRRPACK/assets/js/particles.min.js"></script>
+    <script src="/APRRPACK/assets/js/particle-int.js"></script>--%>
+    <script src="/APRRPACK/assets/js/custom-scripts.js"></script>
+
+    <!--------------------------datatable----------------------------------------->
+
+   <%-- <script src="/APRRPACK/assets/js/datatable/buttons.flash.min.js"></script>
+    <script src="/APRRPACK/assets/js/datatable/buttons.html5.min.js"></script>
+    <script src="/APRRPACK/assets/js/datatable/buttons.print.min.js"></script>
+    <script src="/APRRPACK/assets/js/datatable/dataTables.buttons.min.js"></script>
+    <script src="/APRRPACK/assets/js/datatable/jszip.min.js"></script>
+    <script src="/APRRPACK/assets/js/datatable/pdfmake.min.js"></script>
+    <script src="/APRRPACK/assets/js/datatable/vfs_fonts.js"></script>
+    <script src="/APRRPACK/assets/js/datatable/jquery.dataTables.min.js"></script>--%>
+
+<%--    <script src="/APRRPACK/assets/DataTables/datatables.min.js"></script>--%>
+    <%--<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-multiselect/0.9.13/css/bootstrap-multiselect.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-multiselect/0.9.13/js/bootstrap-multiselect.js"></script>--%>
+
+    <script type="text/javascript">
+        $(document).ready(function () {
+
+            $('.tbldatatable').dataTable({
+                "oLanguage": {
+                    "sEmptyTable": "No Records Found"
+                },
+                bPaginate: true,
+
+            });
+            //$('.tbldatatable').DataTable();
+
+            $("input[type='search']").wrap("<form>");
+            $("input[type='search']").closest("form").attr("autocomplete", "off");
+        });
+
+
+    </script>
+
+    <!--------------------------New Datatables Files----------------------------------------->
+  
+    <script src="/APRRPACK/Styles/Datatables/jquery-3.5.1.js"></script>
+    <script src="/APRRPACK/Styles/Datatables/jquery.dataTables.min.js"></script>
+    <script src="/APRRPACK/Styles/Datatables/dataTables.buttons.min.js"></script>
+    <script src="/APRRPACK/Styles/Datatables/jszip.min.js"></script>
+    <script src="/APRRPACK/Styles/Datatables/pdfmake.min.js"></script>
+    <script src="/APRRPACK/Styles/Datatables/buttons.html5.min.js"></script>
+   
+      
+ 
+    <script src="/APRRPACK/Styles/Datatables/vfs_fonts.js"></script>
+    <script src="/APRRPACK/Styles/Datatables/buttons.html5.min.js"></script>
+    <script src="/APRRPACK/Styles/Datatables/buttons.colVis.min.js"></script>
+    <script src="/APRRPACK/Styles/Datatables/buttons.print.min.js"></script>
+    <script src="/APRRPACK/Styles/Datatables/dataTables.fixedHeader.min.js"></script>
+                 
+    <script src="/APRRPACK/Styles/Datatables/jquery.table2excel.min.js"></script>
+
+   
+    
+
+
+    <%--<script src="http://ajax.googleapis.com/ajax/libs/jquery/1.9.0/jquery.min.js"></script>--%>
+    <%--<script src="../assets/multiselect/jquery.sumoselect.min.js"></script>
+    <link href="../assets/multiselect/sumoselect.css" rel="stylesheet" />--%>
+    <script src="../assets/multiselect/jquery.sumoselect.js"></script>
+    <link href="../assets/multiselect/sumoselect.min.css" rel="stylesheet" />
+    <script type="text/javascript">
+        $(document).ready(function () {
+
+            $('.Slect').SumoSelect({ placeholder: "Selete Here", selectAll: true });
+            //$('.Slect').SumoSelect({ selectAll: true });
+        });
+    </script>
+    <script type="text/javascript">
+        var modal, loading;
+        function ShowProgressmaster() {
+            modal = document.createElement("DIV");
+            modal.className = "modalmaster";
+            document.body.appendChild(modal);
+            loading = document.getElementsByClassName("loadingmaster")[0];
+            loading.style.display = "block";
+            var top = Math.max(window.innerHeight / 2 - loading.offsetHeight / 2, 0);
+            var left = Math.max(window.innerWidth / 2 - loading.offsetWidth / 2, 0);
+            loading.style.top = top + "px";
+            loading.style.left = left + "px";
+        };
+
+        function HideProgressmaster() {
+            document.body.removeChild(modal);
+            loading.style.display = "none";
+        };
+      
+    </script>
+    <%--<script type="text/javascript">
+        $(function () {
+            $('.LandParcel').multiselect({
+                includeSelectAllOption: true
+            });
+        });
+    </script>--%>
+ <%--   <style>
+        /*data table css starts*/
+        table.dataTable thead th,
+        table.dataTable tfoot th,
+        table.dataTable tbody td,
+        .table thead th,
+        .table tbody td {
+            font-weight: 100;
+            font-size: 12px;
+        }
+/*data table css ends*/
+    </style>--%>
+
+    <link href="/APRRPACK/assets/assets/libs/select2/css/select2.min.css" rel="stylesheet" />
+
+    <script src="/APRRPACK/assets/assets/libs/select2/js/select2.min.js"></script>
+
+
+    <script>
+        $(document).ready(function () {
+            $(".select2").select2({
+                placeholder: "Select",
+               
+
+            });
+        });
+
+
+    </script>
+
+
+    <script type="text/javascript">
+        $('.mobiletoggle').click(function (e) {
+            //alert('hi');
+            e.preventDefault();
+            //$('.headertoggle').css('display', 'block');
+            $('.headertoggle').toggleClass('visiblemenu');
+            //$('');
+        });
+    </script>
+    <style type="text/css">
+        
+    </style>
+</body>
+</html>

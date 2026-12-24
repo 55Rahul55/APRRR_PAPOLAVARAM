@@ -1,0 +1,22 @@
+.outer{
+    width: 200px;
+    height: 15px;
+    background: red;
+}
+.inner{
+    width: 0;
+    height: 15px;
+    background: Green;
+}
+
+
+
+
+
+
+
+
+
+
+
+

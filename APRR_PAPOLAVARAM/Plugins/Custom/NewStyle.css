@@ -1,0 +1,76 @@
+﻿
+        .Body-Shadow
+        {
+            -webkit-box-shadow: #aaaaaa 0px 2px 3px;
+            border-left: 1px #2498b4 solid;
+            border-right: 1px #2498b4 solid;
+            -moz-box-shadow: #aaaaaa 0px 2px 3px;
+            box-shadow: #aaaaaa 0px 0px 3px;
+            background-color: #ffffff;
+            width: 1000px;
+        }
+        
+        .SpaceUder
+        {
+            padding-bottom: 1em;
+        }
+        
+        .grn-hd-txt
+        {
+            background: #30b9ce;
+            background: -webkit-gradient(linear, 0 0, 0 bottom, from(#30b9ce), to(#0096ad));
+            background: -webkit-linear-gradient(#30b9ce, #0096ad);
+            background: -moz-linear-gradient(#30b9ce, #0096ad);
+            background: -ms-linear-gradient(#30b9ce, #0096ad);
+            background: -o-linear-gradient(#30b9ce, #0096ad);
+            background: linear-gradient(#30b9ce, #0096ad);
+            -pie-background: linear-gradient(#30b9ce, #0096ad);
+            background-repeat: repeat-x;
+            border-bottom: 1px #fff soild;
+            border-right: 1px #fff soild;
+            background-position: top;
+            font-family: Verdana, Geneva, sans-serif;
+            font-size: 12px;
+            font-weight: bold;
+            color: #fff;
+            line-height: 18px;
+            height: 31px;
+            padding-left: 6px;
+            text-align: center;
+            vertical-align: middle;
+        }
+        
+        .grn-hd-txt-1
+        {
+            background-color: #44b69f;
+            background-repeat: repeat-x;
+            border-bottom: 1px #fff soild;
+            border-right: 1px #fff soild;
+            background-position: top;
+            font-family: Verdana, Geneva, sans-serif;
+            font-size: 12px;
+            font-weight: bold;
+            color: #fff;
+            line-height: 18px;
+            height: 31px;
+            padding-left: 6px;
+            text-align: center;
+        }
+        
+        .label1
+        {
+            padding-left: 6px;
+            text-align: left;
+            vertical-align: middle;
+            font-size: 14px;
+            font-weight: 700;
+            height: 20px;
+            color: #024457; /*font-family: Arial, sans-serif;*/
+            font-family: Lucida Sans Unicode , Lucida Grande , sans-serif;
+        }
+        
+        
+        .theader
+        {
+            background-color: #cddc39;
+        }
